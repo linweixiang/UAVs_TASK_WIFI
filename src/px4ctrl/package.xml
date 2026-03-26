@@ -1,0 +1,33 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>px4ctrl</name>
+  <version>0.1.0</version>
+  <description>PX4 offboard control node with state machine</description>
+  <maintainer email="your_email@example.com">Your Name</maintainer>
+  <license>BSD-3-Clause</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- 核心依赖 -->
+  <depend>rclcpp</depend>
+  <depend>mavros_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>sensor_msgs</depend>
+  <depend>px4_msgs</depend>
+  <!-- 自定义消息包（请确保已创建） -->
+  <depend>quadrotor_msgs</depend>
+  
+  <!-- 工具库（若存在） -->
+  <depend>uav_utils</depend>
+  
+  <!-- Eigen3 是纯头文件库，无需在 package.xml 中声明，但需在 CMake 中 find_package -->
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

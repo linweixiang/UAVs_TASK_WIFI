@@ -1,0 +1,4 @@
+Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator -- -j16 -l16
+Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator -- -j16 -l16
+Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator
+Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator

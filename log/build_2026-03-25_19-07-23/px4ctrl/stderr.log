@@ -1,0 +1,5 @@
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:[m[K In member function ‘[01m[Kvoid PX4CtrlFSM::set_start_pose_for_takeoff_land(const Odom_Data_t&)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:495:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kodom[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  495 | id PX4CtrlFSM::set_start_pose_for_takeoff_land([01;35m[Kconst Odom_Data_t &odom[m[K)
+      |                                                [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~[m[K
+

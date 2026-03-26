@@ -4,6 +4,7 @@ project(rosmsg_tcp_bridge)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_BUILD_TYPE "Release")
+set(CMAKE_MODULE_PATH ${CMAKE_MODULE_PATH} "${CMAKE_CURRENT_SOURCE_DIR}/cmake")
 
 add_compile_options(-Wall -O3 -g)
 
@@ -19,8 +20,10 @@ find_package(geometry_msgs REQUIRED)
 find_package(nav_msgs REQUIRED)
 find_package(traj_utils REQUIRED)
 find_package(Boost REQUIRED COMPONENTS thread)
-
+# find_package(PkgConfig REQUIRED)
+find_package(ZeroMQ REQUIRED)
 find_package(Eigen3 REQUIRED)
+find_package(cbba_interfaces REQUIRED)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
@@ -39,13 +42,14 @@ include_directories(
   include
   ${Boost_INCLUDE_DIRS}
   ${EIGEN3_INCLUDE_DIR}
+  ${cbba_interfaces_INCLUDE_DIRS} 
 )
 
 add_executable(bridge_node
   src/bridge_node.cpp 
 )
-
-ament_target_dependencies(bridge_node rclcpp std_msgs geometry_msgs nav_msgs traj_utils Eigen3 Boost)
+target_link_libraries(bridge_node zmq)
+ament_target_dependencies(bridge_node rclcpp std_msgs geometry_msgs nav_msgs traj_utils Eigen3 cbba_interfaces Boost)
 
 # Install targets
 install(

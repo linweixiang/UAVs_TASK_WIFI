@@ -18,7 +18,7 @@ def generate_launch_description():
     target_y = LaunchConfiguration('target_y', default=20.0)
     target_z = LaunchConfiguration('target_z', default=1.0)
     drone_id = LaunchConfiguration('drone_id', default=0)
-    odom_topic = LaunchConfiguration('odom_topic', default='visual_slam/odom')
+    odom_topic = LaunchConfiguration('odom_topic', default='visual_slam/odom')   ###???
     obj_num = LaunchConfiguration('obj_num', default=10)
 
     # DeclareLaunchArgument definitions
@@ -35,7 +35,7 @@ def generate_launch_description():
     odom_topic_cmd = DeclareLaunchArgument('odom_topic', default_value=odom_topic, description='Odometry topic')
     obj_num_cmd = DeclareLaunchArgument('obj_num', default_value=obj_num, description='Number of moving objects')
 
-    use_dynamic = LaunchConfiguration('use_dynamic', default=True)  
+    use_dynamic = LaunchConfiguration('use_dynamic', default=false)  
     use_dynamic_cmd = DeclareLaunchArgument('use_dynamic', default_value=use_dynamic, description='Use Drone Simulation Considering Dynamics or Not')
 
     # Include advanced parameters
@@ -99,21 +99,21 @@ def generate_launch_description():
         ]
     )
 
-    # Include simulator 
-    simulator_include = IncludeLaunchDescription(PythonLaunchDescriptionSource(
-        os.path.join(get_package_share_directory('ego_planner'), 'launch', 'simulator.launch.py')),
-        launch_arguments={
-            'use_dynamic_cmd': use_dynamic,
-            'drone_id': drone_id,
-            'map_size_x_': map_size_x,
-            'map_size_y_': map_size_y,
-            'map_size_z_': map_size_z,
-            'init_x_': init_x,
-            'init_y_': init_y,
-            'init_z_': init_z,
-            'odometry_topic': odom_topic
-        }.items()
-    )
+    # # Include simulator 
+    # simulator_include = IncludeLaunchDescription(PythonLaunchDescriptionSource(
+    #     os.path.join(get_package_share_directory('ego_planner'), 'launch', 'simulator.launch.py')),
+    #     launch_arguments={
+    #         'use_dynamic_cmd': use_dynamic,
+    #         'drone_id': drone_id,
+    #         'map_size_x_': map_size_x,
+    #         'map_size_y_': map_size_y,
+    #         'map_size_z_': map_size_z,
+    #         'init_x_': init_x,
+    #         'init_y_': init_y,
+    #         'init_z_': init_z,
+    #         'odometry_topic': odom_topic
+    #     }.items()
+    # )
 
     # Object generator node
     obj_generator_node = Node(

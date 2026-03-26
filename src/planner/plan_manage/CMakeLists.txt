@@ -16,17 +16,17 @@ find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(quadrotor_msgs REQUIRED)
-find_package(visualization_msgs REQUIRED)
+# find_package(visualization_msgs REQUIRED)
 find_package(nav_msgs REQUIRED)
-find_package(plan_env REQUIRED)
-find_package(path_searching REQUIRED)
-find_package(bspline_opt REQUIRED)
-find_package(traj_utils REQUIRED COMPONENTS traj_utils_lib)
-find_package(cv_bridge REQUIRED)
-
+# find_package(plan_env REQUIRED)
+# find_package(path_searching REQUIRED)
+# find_package(bspline_opt REQUIRED)
+# find_package(traj_utils REQUIRED COMPONENTS traj_utils_lib)
+find_package(cv_bridge REQUIRED) 
 find_package(Eigen3 REQUIRED)
 find_package(PCL REQUIRED)
 find_package(pcl_conversions REQUIRED)
+find_package(px4_msgs REQUIRED)
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
@@ -47,41 +47,40 @@ include_directories(
   ${PCL_INCLUDE_DIRS}
 )
 
-add_executable(ego_planner_node
-  src/ego_planner_node.cpp 
-  src/ego_replan_fsm.cpp
-  src/planner_manager.cpp
+add_executable(simple_waypoint_planner
+ 
+  src/way_choose.cpp
 )
 
 # target_link_libraries(ego_planner_node
 #   traj_utils_lib
 # )
 
-ament_target_dependencies(ego_planner_node 
-                          rclcpp nav_msgs visualization_msgs 
+# ament_target_dependencies(ego_planner_node 
+#                           rclcpp nav_msgs visualization_msgs 
+#                           geometry_msgs quadrotor_msgs 
+#                           plan_env path_searching 
+#                           bspline_opt traj_utils 
+#                           cv_bridge pcl_conversions )
+
+ament_target_dependencies(simple_waypoint_planner 
+                          rclcpp nav_msgs  
                           geometry_msgs quadrotor_msgs 
-                          plan_env path_searching 
-                          bspline_opt traj_utils 
                           cv_bridge pcl_conversions )
 
 find_library(TRAJ_UTILS_LIB traj_utils_lib PATHS ${traj_utils_LIBRARY_DIRS})
 
-target_link_libraries(ego_planner_node
+target_link_libraries(simple_waypoint_planner
     ${TRAJ_UTILS_LIB}
 )
 
-add_executable(traj_server src/traj_server.cpp)
+# add_executable(traj_server src/traj_server.cpp)
 
-ament_target_dependencies(traj_server 
-                          rclcpp nav_msgs 
-                          visualization_msgs geometry_msgs 
-                          quadrotor_msgs plan_env 
-                          path_searching bspline_opt 
-                          traj_utils cv_bridge pcl_conversions)
+ 
 
 # Install targets
 install(
-  TARGETS ego_planner_node traj_server
+  TARGETS simple_waypoint_planner
   DESTINATION lib/${PROJECT_NAME}
 )
 

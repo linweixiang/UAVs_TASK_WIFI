@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from cbba_interfaces/msg/CoverCheckbooking.msg
+// generated code does not contain a copyright notice
+
+
+module cbba_interfaces {
+  module msg {
+    struct CoverCheckbooking {
+      @verbatim (language="comment", text=
+        "which step of checkbooking")
+      int32 seq_id;
+
+      int32 uav_id;
+
+      double timestamp;
+
+      sequence<int32> grid_indices;
+    };
+  };
+};

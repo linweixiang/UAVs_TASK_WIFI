@@ -1,0 +1,54 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from cbba_interfaces/msg/Task.msg
+// generated code does not contain a copyright notice
+
+
+module cbba_interfaces {
+  module msg {
+    struct Task {
+      @verbatim (language="comment", text=
+        "任务ID")
+      int32 id;
+
+      @verbatim (language="comment", text=
+        "1：点任务，2：区域任务")
+      int32 area_type;
+
+      @verbatim (language="comment", text=
+        "分辨率要求约束（0：无要求，1：旋翼，2：固定翼），反映的是分辨率需求")
+      int32 uav_type;
+
+      @verbatim (language="comment", text=
+        "载荷需求约束，0：无要求，1:光学侦察，2：光学红外")
+      int32 load_type;
+
+      @verbatim (language="comment", text=
+        "优先级：1,2,3...")
+      int32 temporal_type;
+
+      @verbatim (language="comment", text=
+        "前置任务ID列表")
+      sequence<int32> task_pre;
+
+      @verbatim (language="comment", text=
+        "后置任务ID列表")
+      sequence<int32> task_after;
+
+      @verbatim (language="comment", text=
+        "位置 [x, y, z],区域任务则为[x1,y1,z1,x2,y2,z2.......],东北天坐标系")
+      sequence<double> pos;
+
+      @verbatim (language="comment", text=
+        "基础收益")
+      double reward;
+
+      @verbatim (language="comment", text=
+        "点目标：任务持续时间   区域目标：回访时长")
+      double duration;
+
+      @verbatim (language="comment", text=
+        "截止时间")
+      double start_deadline;
+    };
+  };
+};

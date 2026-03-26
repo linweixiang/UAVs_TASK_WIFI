@@ -1,0 +1,172 @@
+[0.023s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/map_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/map_generator -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/map_generator
+[0.076s] -- The C compiler identification is GNU 11.4.0
+[0.143s] -- The CXX compiler identification is GNU 11.4.0
+[0.148s] -- Detecting C compiler ABI info
+[0.208s] -- Detecting C compiler ABI info - done
+[0.215s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.216s] -- Detecting C compile features
+[0.216s] -- Detecting C compile features - done
+[0.219s] -- Detecting CXX compiler ABI info
+[0.293s] -- Detecting CXX compiler ABI info - done
+[0.303s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.303s] -- Detecting CXX compile features
+[0.304s] -- Detecting CXX compile features - done
+[0.306s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.484s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.597s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[0.632s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.635s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.641s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.650s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.662s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.693s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.696s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.713s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.720s] -- Looking for pthread.h
+[0.782s] -- Looking for pthread.h - found
+[0.782s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.860s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.861s] -- Found Threads: TRUE  
+[0.917s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[0.919s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.949s] -- Checking for module 'eigen3'
+[0.964s] --   Found eigen3, version 3.4.0
+[0.998s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.002s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.019s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[1.036s] -- Checking for module 'flann'
+[1.050s] --   Found flann, version 1.9.1
+[1.096s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.096s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.127s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[1.135s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[1.268s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[1.269s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[1.271s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[1.286s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[1.305s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+[1.317s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[1.416s] -- Found X11: /usr/include   
+[1.417s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.477s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.477s] -- Looking for gethostbyname
+[1.540s] -- Looking for gethostbyname - found
+[1.541s] -- Looking for connect
+[1.609s] -- Looking for connect - found
+[1.609s] -- Looking for remove
+[1.680s] -- Looking for remove - found
+[1.680s] -- Looking for shmat
+[1.743s] -- Looking for shmat - found
+[1.743s] -- Looking for IceConnectionNumber in ICE
+[1.823s] -- Looking for IceConnectionNumber in ICE - found
+[1.928s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+[1.930s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[1.934s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+[1.936s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+[1.952s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[1.962s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+[1.967s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[1.973s] -- Found utf8cpp: /usr/include/utf8cpp  
+[2.062s] -- Checking for module 'libusb-1.0'
+[2.077s] --   Found libusb-1.0, version 1.0.25
+[2.112s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.115s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[2.115s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.192s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[2.192s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.196s] [0m** WARNING ** io features related to pcap will be disabled[0m
+[2.389s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.394s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.400s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.570s] -- Found Qhull version 8.0.2
+[2.784s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.020s] -- looking for PCL_COMMON
+[3.021s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[3.021s] -- looking for PCL_KDTREE
+[3.022s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[3.023s] -- looking for PCL_OCTREE
+[3.024s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[3.024s] -- looking for PCL_SEARCH
+[3.025s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[3.025s] -- looking for PCL_SAMPLE_CONSENSUS
+[3.027s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[3.027s] -- looking for PCL_FILTERS
+[3.029s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[3.029s] -- looking for PCL_2D
+[3.031s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[3.031s] -- looking for PCL_GEOMETRY
+[3.031s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[3.032s] -- looking for PCL_IO
+[3.032s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[3.032s] -- looking for PCL_FEATURES
+[3.034s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[3.035s] -- looking for PCL_ML
+[3.035s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[3.035s] -- looking for PCL_SEGMENTATION
+[3.036s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[3.036s] -- looking for PCL_VISUALIZATION
+[3.037s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[3.037s] -- looking for PCL_SURFACE
+[3.039s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[3.039s] -- looking for PCL_REGISTRATION
+[3.040s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[3.041s] -- looking for PCL_KEYPOINTS
+[3.042s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[3.043s] -- looking for PCL_TRACKING
+[3.044s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[3.044s] -- looking for PCL_RECOGNITION
+[3.046s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[3.046s] -- looking for PCL_STEREO
+[3.049s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[3.049s] -- looking for PCL_APPS
+[3.050s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[3.050s] -- looking for PCL_IN_HAND_SCANNER
+[3.051s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[3.051s] -- looking for PCL_MODELER
+[3.051s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[3.051s] -- looking for PCL_POINT_CLOUD_EDITOR
+[3.052s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[3.052s] -- looking for PCL_OUTOFCORE
+[3.054s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[3.054s] -- looking for PCL_PEOPLE
+[3.055s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[3.057s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  
+[3.058s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[3.126s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.158s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.285s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.285s] -- Configured cppcheck include dirs: 
+[3.286s] -- Configured cppcheck exclude dirs and/or files: 
+[3.286s] -- Added test 'lint_cmake' to check CMake code style
+[3.287s] -- Added test 'uncrustify' to check C / C++ code style
+[3.287s] -- Configured uncrustify additional arguments: 
+[3.288s] -- Added test 'xmllint' to check XML markup files
+[3.291s] -- Configuring done
+[3.350s] -- Generating done
+[3.370s] -- Build files have been written to: /home/goodfly/swarm/ego-planner-swarm/build/map_generator
+[3.407s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/map_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/map_generator -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/map_generator
+[3.409s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/map_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/map_generator -- -j16 -l16
+[3.512s] [ 50%] [32mBuilding CXX object CMakeFiles/random_forest.dir/src/random_forest_sensing.cpp.o[0m
+[47.438s] [100%] [32m[1mLinking CXX executable random_forest[0m
+[48.258s] [100%] Built target random_forest
+[48.317s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/map_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/map_generator -- -j16 -l16
+[48.322s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/map_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/map_generator
+[48.349s] -- Install configuration: "Release"
+[48.349s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/lib/map_generator/random_forest
+[48.350s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/map_generator/lib/map_generator/random_forest" to ""
+[48.350s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/ament_index/resource_index/package_run_dependencies/map_generator
+[48.351s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/ament_index/resource_index/parent_prefix_path/map_generator
+[48.351s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/environment/ament_prefix_path.sh
+[48.351s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/environment/ament_prefix_path.dsv
+[48.356s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/environment/path.sh
+[48.356s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/environment/path.dsv
+[48.363s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/local_setup.bash
+[48.364s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/local_setup.sh
+[48.366s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/local_setup.zsh
+[48.368s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/local_setup.dsv
+[48.370s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/package.dsv
+[48.373s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/ament_index/resource_index/packages/map_generator
+[48.374s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/cmake/map_generatorConfig.cmake
+[48.374s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/cmake/map_generatorConfig-version.cmake
+[48.374s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/map_generator/share/map_generator/package.xml
+[48.380s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/map_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/map_generator

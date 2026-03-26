@@ -5,14 +5,14 @@
 #include <geometry_msgs/msg/vector3.hpp>
 #include <geometry_msgs/msg/point.hpp>
 #include <geometry_msgs/msg/quaternion.hpp>
-
+#include <px4_msgs/msg/vehicle_odometry.hpp>
 #include <Eigen/Dense>
 #include <Eigen/Geometry>
 #include <cmath>
 
 namespace uav_utils {
 
-inline void extract_odometry(const nav_msgs::msg::Odometry::ConstPtr msg, Eigen::Vector3d& p, 
+inline void extract_odometry(const std::shared_ptr<const nav_msgs::msg::Odometry> &msg, Eigen::Vector3d& p, 
                         Eigen::Vector3d& v, Eigen::Quaterniond& q)
 {
     p(0) = msg->pose.pose.position.x;
@@ -29,7 +29,8 @@ inline void extract_odometry(const nav_msgs::msg::Odometry::ConstPtr msg, Eigen:
     q.z() = msg->pose.pose.orientation.z;
 }
 
-inline void extract_odometry(const nav_msgs::msg::Odometry::ConstPtr msg, Eigen::Vector3d& p,
+
+inline void extract_odometry(const std::shared_ptr<const nav_msgs::msg::Odometry> &msg, Eigen::Vector3d& p,
                       Eigen::Vector3d& v, Eigen::Quaterniond& q, Eigen::Vector3d& w)
 {
     extract_odometry(msg, p, v, q);
@@ -37,6 +38,49 @@ inline void extract_odometry(const nav_msgs::msg::Odometry::ConstPtr msg, Eigen:
     w(0) = msg->twist.twist.angular.x;
     w(1) = msg->twist.twist.angular.y;
     w(2) = msg->twist.twist.angular.z;
+    
+}
+
+// 向量转换：ENU → NED
+inline Eigen::Vector3d enu_to_ned(const Eigen::Vector3d& enu){
+    return Eigen::Vector3d(enu.y(), enu.x(), -enu.z());
+}
+
+// 四元数转换：ENU → NED
+inline Eigen::Quaterniond enu_to_ned_q(const Eigen::Quaterniond& enu){
+    return Eigen::Quaterniond(enu.w(), enu.y(), enu.x(), -enu.z());
+}
+
+inline Eigen::Vector3d ned_to_enu(const Eigen::Vector3d& ned){
+    return Eigen::Vector3d(ned.y(),ned.x(),-ned.z());
+}
+
+
+inline Eigen::Quaterniond ned_to_enu_q(const Eigen::Quaterniond& ned){
+    return Eigen::Quaterniond(
+        ned.w(),
+        ned.y(),
+        ned.x(),
+        -ned.z()
+    );
+}
+
+inline void extract_px4odometry(const std::shared_ptr<const px4_msgs::msg::VehicleOdometry> &msg, Eigen::Vector3d& p, 
+                        Eigen::Vector3d& v, Eigen::Quaterniond& q)
+{
+    p << msg->position[0], msg->position[1], msg->position[2];
+    
+    v << msg->velocity[0], msg->velocity[1], msg->velocity[2];
+
+    q = Eigen::Quaterniond(msg->q[0],  msg->q[1], msg->q[2], msg->q[3]);
+}
+
+inline void extract_px4odometry(const std::shared_ptr<const px4_msgs::msg::VehicleOdometry> &msg, Eigen::Vector3d& p,
+                      Eigen::Vector3d& v, Eigen::Quaterniond& q, Eigen::Vector3d& w)
+{
+    extract_px4odometry(msg, p, v, q);
+
+    w << msg->angular_velocity[0], msg->angular_velocity[1], msg->angular_velocity[2];
 }
 
 template <typename Scalar_t = double>

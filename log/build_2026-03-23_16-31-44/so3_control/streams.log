@@ -1,0 +1,163 @@
+[0.051s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/so3_control
+[3.410s] -- The C compiler identification is GNU 11.4.0
+[3.410s] -- The CXX compiler identification is GNU 11.4.0
+[3.410s] -- Detecting C compiler ABI info
+[3.411s] -- Detecting C compiler ABI info - done
+[3.411s] -- Check for working C compiler: /usr/bin/cc - skipped
+[3.411s] -- Detecting C compile features
+[3.411s] -- Detecting C compile features - done
+[3.411s] -- Detecting CXX compiler ABI info
+[3.415s] -- Detecting CXX compiler ABI info - done
+[3.415s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.415s] -- Detecting CXX compile features
+[3.415s] -- Detecting CXX compile features - done
+[3.415s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.415s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.415s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[3.415s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[3.415s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[3.415s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[3.418s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.418s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.418s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.418s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[3.418s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[3.418s] -- Looking for pthread.h
+[3.418s] -- Looking for pthread.h - found
+[3.418s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[3.419s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[3.419s] -- Found Threads: TRUE  
+[3.419s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[3.419s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[3.419s] -- Found quadrotor_msgs: 0.0.0 (/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake)
+[3.419s] -- Found tf2: 0.25.18 (/opt/ros/humble/share/tf2/cmake)
+[3.419s] -- Found tf2_geometry_msgs: 0.25.18 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[3.419s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[3.419s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[3.419s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.419s] -- Found cmake_utils: 0.0.0 (/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils/share/cmake_utils/cmake)
+[3.419s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.419s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.419s] -- Configured cppcheck include dirs: /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/include
+[3.420s] -- Configured cppcheck exclude dirs and/or files: 
+[3.420s] -- Added test 'lint_cmake' to check CMake code style
+[3.420s] -- Added test 'uncrustify' to check C / C++ code style
+[3.420s] -- Configured uncrustify additional arguments: 
+[3.420s] -- Added test 'xmllint' to check XML markup files
+[3.420s] -- Configuring done
+[3.421s] -- Generating done
+[3.423s] -- Build files have been written to: /home/goodfly/swarm/ego-planner-swarm/build/so3_control
+[3.444s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control' returned '0': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/so3_control
+[3.445s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/so3_control -- -j16 -l16
+[8.543s] [ 12%] [32mBuilding CXX object CMakeFiles/control_example.dir/src/control_example.cpp.o[0m
+[8.543s] [ 25%] [32mBuilding CXX object CMakeFiles/SO3Control.dir/src/SO3Control.cpp.o[0m
+[8.543s] [ 37%] [32mBuilding CXX object CMakeFiles/so3_control_component_node.dir/rclcpp_components/node_main_so3_control_component_node.cpp.o[0m
+[10.152s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/SO3Control.cpp:[m[K In member function ‘[01m[Kvoid SO3Control::calculateControl(const Vector3d&, const Vector3d&, const Vector3d&, double, double, const Vector3d&, const Vector3d&)[m[K’:
+[10.152s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/SO3Control.cpp:38:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdes_yaw_dot[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[10.153s]    38 |                                   const double des_yaw, [01;35m[Kconst double des_yaw_dot[m[K,
+[10.153s]       |                                                         [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[13.352s] [ 50%] [32m[1mLinking CXX static library libSO3Control.a[0m
+[13.543s] [ 50%] Built target SO3Control
+[13.570s] [ 62%] [32mBuilding CXX object CMakeFiles/so3_control_component.dir/src/so3_control_component.cpp.o[0m
+[14.067s] [ 75%] [32m[1mLinking CXX executable so3_control_component_node[0m
+[14.421s] [ 75%] Built target so3_control_component_node
+[18.450s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:30:89:[m[K [01;35m[Kwarning: [m[K‘[01m[Kquadrotor_msgs::msg::PositionCommand_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.450s]    30 |     void position_cmd_callback(const quadrotor_msgs::msg::PositionCommand::ConstPtr &cmd[01;35m[K)[m[K;
+[18.450s]       |                                                                                         [01;35m[K^[m[K
+[18.450s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/position_command.hpp:7[m[K,
+[18.450s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:5[m[K:
+[18.450s] [01m[K/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__struct.hpp:241:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.450s]   241 |     [01;36m[KConstPtr[m[K;
+[18.450s]       |     [01;36m[K^~~~~~~~[m[K
+[18.450s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:31:69:[m[K [01;35m[Kwarning: [m[K‘[01m[Knav_msgs::msg::Odometry_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.450s]    31 |     void odom_callback(const nav_msgs::msg::Odometry::ConstPtr &odom[01;35m[K)[m[K;
+[18.450s]       |                                                                     [01;35m[K^[m[K
+[18.451s] In file included from [01m[K/opt/ros/humble/include/nav_msgs/nav_msgs/msg/odometry.hpp:7[m[K,
+[18.451s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:2[m[K:
+[18.451s] [01m[K/opt/ros/humble/include/nav_msgs/nav_msgs/msg/detail/odometry__struct.hpp:147:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.451s]   147 |     [01;36m[KConstPtr[m[K;
+[18.451s]       |     [01;36m[K^~~~~~~~[m[K
+[18.451s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:32:73:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstd_msgs::msg::Bool_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.451s]    32 |     void enable_motors_callback(const std_msgs::msg::Bool::ConstPtr &msg[01;35m[K)[m[K;
+[18.451s]       |                                                                         [01;35m[K^[m[K
+[18.451s] In file included from [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/bool.hpp:7[m[K,
+[18.451s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:10[m[K:
+[18.451s] [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/bool__struct.hpp:106:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.451s]   106 |     [01;36m[KConstPtr[m[K;
+[18.451s]       |     [01;36m[K^~~~~~~~[m[K
+[18.452s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:33:84:[m[K [01;35m[Kwarning: [m[K‘[01m[Kquadrotor_msgs::msg::Corrections_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.452s]    33 |     void corrections_callback(const quadrotor_msgs::msg::Corrections::ConstPtr &msg[01;35m[K)[m[K;
+[18.452s]       |                                                                                    [01;35m[K^[m[K
+[18.452s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/corrections.hpp:7[m[K,
+[18.452s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:4[m[K:
+[18.452s] [01m[K/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__struct.hpp:117:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.452s]   117 |     [01;36m[KConstPtr[m[K;
+[18.452s]       |     [01;36m[K^~~~~~~~[m[K
+[18.843s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:97:106:[m[K [01;35m[Kwarning: [m[K‘[01m[Kquadrotor_msgs::msg::PositionCommand_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.843s]    97 | void SO3ControlComponent::position_cmd_callback(const quadrotor_msgs::msg::PositionCommand::ConstPtr &cmd[01;35m[K)[m[K
+[18.843s]       |                                                                                                          [01;35m[K^[m[K
+[18.843s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/position_command.hpp:7[m[K,
+[18.843s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:5[m[K:
+[18.843s] [01m[K/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__struct.hpp:241:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.843s]   241 |     [01;36m[KConstPtr[m[K;
+[18.843s]       |     [01;36m[K^~~~~~~~[m[K
+[18.846s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:121:86:[m[K [01;35m[Kwarning: [m[K‘[01m[Knav_msgs::msg::Odometry_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.847s]   121 | void SO3ControlComponent::odom_callback(const nav_msgs::msg::Odometry::ConstPtr &odom[01;35m[K)[m[K
+[18.847s]       |                                                                                      [01;35m[K^[m[K
+[18.847s] In file included from [01m[K/opt/ros/humble/include/nav_msgs/nav_msgs/msg/odometry.hpp:7[m[K,
+[18.847s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:2[m[K:
+[18.847s] [01m[K/opt/ros/humble/include/nav_msgs/nav_msgs/msg/detail/odometry__struct.hpp:147:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.847s]   147 |     [01;36m[KConstPtr[m[K;
+[18.847s]       |     [01;36m[K^~~~~~~~[m[K
+[18.850s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:172:90:[m[K [01;35m[Kwarning: [m[K‘[01m[Kstd_msgs::msg::Bool_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.850s]   172 | void SO3ControlComponent::enable_motors_callback(const std_msgs::msg::Bool::ConstPtr &msg[01;35m[K)[m[K
+[18.850s]       |                                                                                          [01;35m[K^[m[K
+[18.851s] In file included from [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/bool.hpp:7[m[K,
+[18.851s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:10[m[K:
+[18.851s] [01m[K/opt/ros/humble/include/std_msgs/std_msgs/msg/detail/bool__struct.hpp:106:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.851s]   106 |     [01;36m[KConstPtr[m[K;
+[18.851s]       |     [01;36m[K^~~~~~~~[m[K
+[18.854s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:183:58:[m[K [01;35m[Kwarning: [m[K‘[01m[Kquadrotor_msgs::msg::Corrections_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.854s]   183 |     const quadrotor_msgs::msg::Corrections::ConstPtr &msg[01;35m[K)[m[K
+[18.854s]       |                                                          [01;35m[K^[m[K
+[18.854s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/corrections.hpp:7[m[K,
+[18.854s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/so3_control/src/so3_control_component.cpp:4[m[K:
+[18.855s] [01m[K/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__struct.hpp:117:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.855s]   117 |     [01;36m[KConstPtr[m[K;
+[18.855s]       |     [01;36m[K^~~~~~~~[m[K
+[19.288s] [ 87%] [32m[1mLinking CXX executable control_example[0m
+[19.530s] [ 87%] Built target control_example
+[59.428s] [100%] [32m[1mLinking CXX shared library libso3_control_component.so[0m
+[60.004s] [100%] Built target so3_control_component
+[60.016s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control' returned '0': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/so3_control -- -j16 -l16
+[60.017s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/so3_control
+[60.025s] -- Install configuration: "Release"
+[60.026s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib/so3_control/so3_control_component_node
+[60.027s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib/so3_control/so3_control_component_node" to ""
+[60.027s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib/so3_control/control_example
+[60.030s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib/so3_control/control_example" to ""
+[60.030s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib/libso3_control_component.so
+[60.062s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib/libso3_control_component.so" to ""
+[60.062s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config
+[60.062s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/gains_hummingbird.yaml
+[60.062s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/corrections_hummingbird.yaml
+[60.062s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/gains_pelican.yaml
+[60.062s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/gains.yaml
+[60.063s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/corrections_pelican.yaml
+[60.063s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/ament_index/resource_index/package_run_dependencies/so3_control
+[60.063s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/ament_index/resource_index/parent_prefix_path/so3_control
+[60.063s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/environment/ament_prefix_path.sh
+[60.063s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/environment/ament_prefix_path.dsv
+[60.064s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/environment/path.sh
+[60.064s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/environment/path.dsv
+[60.064s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/local_setup.bash
+[60.064s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/local_setup.sh
+[60.064s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/local_setup.zsh
+[60.064s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/local_setup.dsv
+[60.064s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/package.dsv
+[60.065s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/ament_index/resource_index/packages/so3_control
+[60.065s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/ament_index/resource_index/rclcpp_components/so3_control
+[60.065s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/cmake/so3_controlConfig.cmake
+[60.065s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/cmake/so3_controlConfig-version.cmake
+[60.065s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/package.xml
+[60.067s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control' returned '0': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/so3_control

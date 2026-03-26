@@ -1,0 +1,22 @@
+[0.040s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator -- -j16 -l16
+[0.132s] [100%] Built target waypoint_generator
+[0.184s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator -- -j16 -l16
+[0.185s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator
+[0.207s] -- Install configuration: ""
+[0.207s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/lib/waypoint_generator/waypoint_generator
+[0.208s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/ament_index/resource_index/package_run_dependencies/waypoint_generator
+[0.208s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/ament_index/resource_index/parent_prefix_path/waypoint_generator
+[0.208s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/environment/ament_prefix_path.sh
+[0.208s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/environment/ament_prefix_path.dsv
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/environment/path.sh
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/environment/path.dsv
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/local_setup.bash
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/local_setup.sh
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/local_setup.zsh
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/local_setup.dsv
+[0.209s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/package.dsv
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/ament_index/resource_index/packages/waypoint_generator
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/cmake/waypoint_generatorConfig.cmake
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/cmake/waypoint_generatorConfig-version.cmake
+[0.209s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator/share/waypoint_generator/package.xml
+[0.261s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/waypoint_generator

@@ -1,0 +1,33 @@
+[0.027s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/drone_detect -- -j16 -l16
+[0.094s] [100%] Built target drone_detect
+[0.168s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/drone_detect -- -j16 -l16
+[0.177s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/drone_detect
+[0.186s] -- Install configuration: "Release"
+[0.187s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/lib/drone_detect/drone_detect
+[0.187s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/include/drone_detect
+[0.187s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/include/drone_detect/drone_detector.h
+[0.187s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/doc
+[0.187s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/doc/demo.jpg
+[0.187s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/doc/example.jpg
+[0.187s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/launch
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/launch/drone_detect.launch.py
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/launch/ros_package_template_overlying_params.launch.py
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/config
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/config/camera.yaml
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/config/default.yaml
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/ament_index/resource_index/package_run_dependencies/drone_detect
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/ament_index/resource_index/parent_prefix_path/drone_detect
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/environment/ament_prefix_path.sh
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/environment/ament_prefix_path.dsv
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/environment/path.sh
+[0.188s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/environment/path.dsv
+[0.189s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/local_setup.bash
+[0.189s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/local_setup.sh
+[0.189s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/local_setup.zsh
+[0.189s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/local_setup.dsv
+[0.189s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/package.dsv
+[0.189s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/ament_index/resource_index/packages/drone_detect
+[0.189s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/cmake/drone_detectConfig.cmake
+[0.189s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/cmake/drone_detectConfig-version.cmake
+[0.189s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/package.xml
+[0.252s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/drone_detect

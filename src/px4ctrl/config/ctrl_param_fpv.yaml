@@ -1,0 +1,177 @@
+px4ctrl:
+  ros__parameters:
+    mass: 1.2
+    gra: 9.81
+    pose_solver: 1
+    ctrl_freq_max: 100.0
+    use_bodyrate_ctrl: false
+    use_speed_ctrl: false
+    use_position_ctrl: false
+    max_manual_vel: 1.0
+    max_angle: 30.0
+    low_voltage: 13.2
+
+    rc_reverse.roll: false
+    rc_reverse.pitch: false
+    rc_reverse.yaw: false
+    rc_reverse.throttle: false
+
+    auto_takeoff_land.enable: true
+    auto_takeoff_land.enable_auto_arm: true
+    auto_takeoff_land.no_RC: true
+    auto_takeoff_land.takeoff_height: -1.0
+    auto_takeoff_land.takeoff_land_speed: 0.3
+
+    thrust_model.print_value: false
+    thrust_model.accurate_thrust_model: false
+    thrust_model.K1: 0.7583
+    thrust_model.K2: 1.6942
+    thrust_model.K3: 0.6786
+    thrust_model.hover_percentage: 0.30
+
+    gain.Kp0: 1.5
+    gain.Kp1: 1.5
+    gain.Kp2: 1.5
+    gain.Kv0: 1.5
+    gain.Kv1: 1.5
+    gain.Kv2: 1.5
+    gain.Kvi0: 0.0
+    gain.Kvi1: 0.0
+    gain.Kvi2: 0.0
+    gain.Kvd0: 0.0
+    gain.Kvd1: 0.0
+    gain.Kvd2: 0.0
+    gain.KAngR: 20.0
+    gain.KAngP: 20.0
+    gain.KAngY: 20.0
+
+    rotor_drag.x: 0.0
+    rotor_drag.y: 0.0
+    rotor_drag.z: 0.0
+    rotor_drag.k_thrust_horz: 0.0
+
+    msg_timeout.odom: 0.5
+    msg_timeout.rc: 0.5
+    msg_timeout.cmd: 0.5
+    msg_timeout.imu: 0.5
+    msg_timeout.bat: 0.5
+# /**:
+#   ros__parameters:
+#     mass: 1.2
+#     gra: 9.81
+#     pose_solver: 1
+#     ctrl_freq_max: 100.0
+#     use_bodyrate_ctrl: false
+#     use_speed_ctrl: false
+#     use_position_ctrl: false
+#     max_manual_vel: 1.0
+#     max_angle: 30.0
+#     low_voltage: 13.2
+#     rc_reverse:
+#       roll: false
+#       pitch: false
+#       yaw: false
+#       throttle: false
+#     auto_takeoff_land:
+#       enable: true
+#       enable_auto_arm: true
+#       no_RC: true
+#       takeoff_height: -1.0
+#       takeoff_land_speed: 0.3
+#     thrust_model:
+#       print_value: false
+#       accurate_thrust_model: false
+#       K1: 0.7583
+#       K2: 1.6942
+#       K3: 0.6786
+#       hover_percentage: 0.30
+#     gain:
+#       Kp0: 1.5
+#       Kp1: 1.5
+#       Kp2: 1.5
+#       Kv0: 1.5
+#       Kv1: 1.5
+#       Kv2: 1.5
+#       Kvi0: 0.0
+#       Kvi1: 0.0
+#       Kvi2: 0.0
+#       Kvd0: 0.0
+#       Kvd1: 0.0
+#       Kvd2: 0.0
+#       KAngR: 20.0
+#       KAngP: 20.0
+#       KAngY: 20.0
+#     rotor_drag:
+#       x: 0.0
+#       y: 0.0
+#       z: 0.0
+#       k_thrust_horz: 0.0
+#     msg_timeout:
+#       odom: 0.5
+#       rc: 0.5
+#       cmd: 0.5
+#       imu: 0.5
+#       bat: 0.5
+# px4ctrl:
+#   ros__parameters:
+#     mass        : 1.2
+#     gra         : 9.81
+#     pose_solver : 1
+#     ctrl_freq_max   : 100.0
+#     use_bodyrate_ctrl: false
+#     use_speed_ctrl: false
+#     use_position_ctrl: false
+#     max_manual_vel: 1.0
+#     max_angle: 30.0
+#     low_voltage: 13.2
+
+#     rc_reverse:
+#         roll: false
+#         pitch: false
+#         yaw: false
+#         throttle: false
+
+#     auto_takeoff_land:
+#         enable: true
+#         enable_auto_arm: true
+#         no_RC: true
+#         takeoff_height: -1.0
+#         takeoff_land_speed: 0.3
+
+#     thrust_model:
+#         print_value: false
+#         accurate_thrust_model: false
+#         K1: 0.7583
+#         K2: 1.6942
+#         K3: 0.6786
+#         hover_percentage: 0.30
+
+#     gain:
+#         Kp0: 1.5
+#         Kp1: 1.5 
+#         Kp2: 1.5
+#         Kv0: 1.5
+#         Kv1: 1.5
+#         Kv2: 1.5
+#         Kvi0: 0.0
+#         Kvi1: 0.0
+#         Kvi2: 0.0
+#         Kvd0: 0.0
+#         Kvd1: 0.0
+#         Kvd2: 0.0
+#         KAngR: 20.0
+#         KAngP: 20.0
+#         KAngY: 20.0
+
+#     rotor_drag:  
+#         x: 0.0
+#         y: 0.0
+#         z: 0.0
+#         k_thrust_horz: 0.0
+
+#     msg_timeout:
+#         odom: 0.5
+#         rc:   0.5
+#         cmd:  0.5
+#         imu:  0.5
+#         bat:  0.5

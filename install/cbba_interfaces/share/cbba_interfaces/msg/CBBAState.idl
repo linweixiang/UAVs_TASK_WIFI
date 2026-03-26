@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from cbba_interfaces/msg/CBBAState.msg
+// generated code does not contain a copyright notice
+
+#include "cbba_interfaces/msg/CBBATaskBid.idl"
+#include "cbba_interfaces/msg/CBBATimeStamp.idl"
+
+module cbba_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "发送者的身份信息")
+    struct CBBAState {
+      @verbatim (language="comment", text=
+        "无人机ID")
+      int32 agent_id;
+
+      @verbatim (language="comment", text=
+        "发送时的本地时钟 (用于判断消息新鲜度)")
+      double timestamp;
+
+      @verbatim (language="comment", text=
+        "当前结果是否收敛")
+      boolean is_converged;
+
+      sequence<cbba_interfaces::msg::CBBATaskBid> task_bid_list;
+
+      sequence<cbba_interfaces::msg::CBBATimeStamp> uav_timestamp_list;
+    };
+  };
+};

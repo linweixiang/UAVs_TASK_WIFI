@@ -17,7 +17,7 @@ def generate_launch_description():
     map_size_x = LaunchConfiguration('map_size_x', default = 50.0)
     map_size_y = LaunchConfiguration('map_size_y', default = 25.0)
     map_size_z = LaunchConfiguration('map_size_z', default = 2.0)
-    odom_topic = LaunchConfiguration('odom_topic', default = 'visual_slam/odom')
+    odom_topic = LaunchConfiguration('odom_topic', default = 'visual_slam/odom') ### ???
     
     
     # 声明全局参数
@@ -154,20 +154,20 @@ def generate_launch_description():
     )
     
     # Include simulator 
-    simulator_include = IncludeLaunchDescription(PythonLaunchDescriptionSource(
-        os.path.join(get_package_share_directory('ego_planner'), 'launch', 'simulator.launch.py')),
-        launch_arguments={
-            'use_dynamic': use_dynamic,
-            'drone_id': drone_id,
-            'map_size_x_': map_size_x,
-            'map_size_y_': map_size_y,
-            'map_size_z_': map_size_z,
-            'init_x_': str(-15.0),
-            'init_y_': str(0.0),
-            'init_z_': str(0.1),
-            'odometry_topic': odom_topic
-        }.items()
-    )
+    # simulator_include = IncludeLaunchDescription(PythonLaunchDescriptionSource(
+    #     os.path.join(get_package_share_directory('ego_planner'), 'launch', 'simulator.launch.py')),
+    #     launch_arguments={
+    #         'use_dynamic': use_dynamic,
+    #         'drone_id': drone_id,
+    #         'map_size_x_': map_size_x,
+    #         'map_size_y_': map_size_y,
+    #         'map_size_z_': map_size_z,
+    #         'init_x_': str(-15.0),
+    #         'init_y_': str(0.0),
+    #         'init_z_': str(0.1),
+    #         'odometry_topic': odom_topic
+    #     }.items()
+    # )
     
     ld = LaunchDescription()
         
@@ -177,7 +177,7 @@ def generate_launch_description():
     ld.add_action(odom_topic_cmd)
     ld.add_action(obj_num_cmd)
     ld.add_action(drone_id_cmd)
-    ld.add_action(use_dynamic_cmd)
+    # ld.add_action(use_dynamic_cmd)
     ld.add_action(use_mockamap_cmd)
 
     # 添加 Map Generator 节点
@@ -185,6 +185,6 @@ def generate_launch_description():
     ld.add_action(mockamap_node)
     ld.add_action(advanced_param_include)
     ld.add_action(traj_server_node)
-    ld.add_action(simulator_include)
+    # ld.add_action(simulator_include)
 
     return ld

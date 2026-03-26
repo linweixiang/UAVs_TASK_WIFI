@@ -1,0 +1,12 @@
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:[m[K In member function ‘[01m[Kvoid State_Data_t::feed(std::shared_ptr<const px4_msgs::msg::VehicleStatus_<std::allocator<void> > >, rclcpp::Node::SharedPtr)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:228:114:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  228 | void State_Data_t::feed(const std::shared_ptr<const px4_msgs::msg::VehicleStatus>  pMsg, [01;35m[Krclcpp::Node::SharedPtr node[m[K)
+      |                                                                                          [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:[m[K In member function ‘[01m[Kvoid ExtendedState_Data_t::feed(std::shared_ptr<const px4_msgs::msg::VehicleLandDetected_<std::allocator<void> > >, rclcpp::Node::SharedPtr)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:237:127:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  237 | void ExtendedState_Data_t::feed(const std::shared_ptr<const px4_msgs::msg::VehicleLandDetected> pMsg, [01;35m[Krclcpp::Node::SharedPtr node[m[K) //
+      |                                                                                                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:[m[K In member function ‘[01m[Kvoid Command_Data_srv::feed(std::shared_ptr<const px4_msgs::msg::VehicleCommandAck_<std::allocator<void> > >, rclcpp::Node::SharedPtr)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:281:121:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  281 | void Command_Data_srv::feed(const std::shared_ptr<const px4_msgs::msg::VehicleCommandAck> pMsg, [01;35m[Krclcpp::Node::SharedPtr node[m[K)
+      |                                                                                                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K

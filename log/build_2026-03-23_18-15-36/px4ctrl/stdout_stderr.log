@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target px4ctrl_node[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/px4ctrl_node.dir/src/px4ctrl_node.cpp.o[0m
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/px4ctrl_node.cpp:[m[K In function ‘[01m[Kint main(int, char**)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/px4ctrl_node.cpp:10:22:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::NodeOptions::arguments(int&, char**&)[m[K’
+   10 |     [01;31m[Koptions.arguments(argc, argv)[m[K;   // 关键：传递命令行参数
+      |     [01;31m[K~~~~~~~~~~~~~~~~~^~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:60[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/px4ctrl_node.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_options.hpp:105:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kconst std::vector<std::__cxx11::basic_string<char> >& rclcpp::NodeOptions::arguments() const[m[K’
+  105 |   [01;36m[Karguments[m[K() const;
+      |   [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_options.hpp:105:3:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 2 provided
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_options.hpp:116:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Krclcpp::NodeOptions& rclcpp::NodeOptions::arguments(const std::vector<std::__cxx11::basic_string<char> >&)[m[K’
+  116 |   [01;36m[Karguments[m[K(const std::vector<std::string> & arguments);
+      |   [01;36m[K^~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_options.hpp:116:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+gmake[2]: *** [CMakeFiles/px4ctrl_node.dir/build.make:76：CMakeFiles/px4ctrl_node.dir/src/px4ctrl_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/px4ctrl_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

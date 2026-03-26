@@ -16,9 +16,11 @@ find_package(rclcpp REQUIRED)
 find_package(rclpy REQUIRED)
 find_package(nav_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
+find_package(px4_msgs REQUIRED)
 find_package(cmake_utils REQUIRED)
 find_package(ament_cmake_gtest REQUIRED)
 find_package(Eigen3 REQUIRED)
+
 
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
@@ -37,7 +39,8 @@ include_directories(
   ${EIGEN3_INCLUDE_DIR}
 )
 
-ament_export_include_directories(include)
+ament_export_include_directories(
+  include)
 
 install(DIRECTORY include/${PROJECT_NAME}/
   DESTINATION include/${PROJECT_NAME}
@@ -48,7 +51,7 @@ install(DIRECTORY include/${PROJECT_NAME}/
 ament_add_gtest(${PROJECT_NAME}_test src/${PROJECT_NAME}_test.cpp)
 if(TARGET ${PROJECT_NAME}_test)
   # target_link_libraries(${PROJECT_NAME}_test ${PROJECT_NAME} )
-  ament_target_dependencies(${PROJECT_NAME}_test rclcpp nav_msgs geometry_msgs Eigen3)
+  ament_target_dependencies(${PROJECT_NAME}_test rclcpp nav_msgs geometry_msgs Eigen3 px4_msgs)
 endif()
 
 ament_package()

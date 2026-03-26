@@ -1,0 +1,30 @@
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:[m[K In function ‘[01m[Kint serializeStop(const std::shared_ptr<const std_msgs::msg::Empty_<std::allocator<void> > >&)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:270:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  270 | int serializeStop([01;35m[Kconst std::shared_ptr<const std_msgs::msg::Empty> &msg[m[K) {
+      |                   [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:[m[K In function ‘[01m[Kint deserializeStop(std::shared_ptr<std_msgs::msg::Empty_<std::allocator<void> > >&)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:276:60:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kmsg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  276 | int deserializeStop([01;35m[Kstd::shared_ptr<std_msgs::msg::Empty> &msg[m[K) {
+      |                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:[m[K In function ‘[01m[Kvoid zmq_recv_thread()[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:602:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  602 |         if ([01;35m[Krecv_msg.size() == deserializeMultiBsplines(bsplines_msg_)[m[K) {
+      |             [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:609:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  609 |         if ([01;35m[Krecv_msg.size() == deserializeOdom(odom_msg_)[m[K) {
+      |             [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:619:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  619 |         if ([01;35m[Krecv_msg.size() == deserializeOneTraj(bspline_msg_)[m[K) {
+      |             [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:626:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  626 |         if ([01;35m[Krecv_msg.size() == deserializeStop(stop_msg_)[m[K) {
+      |             [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:633:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  633 |         if ([01;35m[Krecv_msg.size() == deserializeTaskPayload(task_msg_)[m[K) {
+      |             [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:640:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  640 |         if ([01;35m[Krecv_msg.size() == deserializeCBBAAgentStatus(CBBA_State_msg_)[m[K) {
+      |             [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/rosmsg_tcp_bridge/src/bridge_node.cpp:647:29:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kint[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  647 |         if ([01;35m[Krecv_msg.size() == deserializeCPPStatePayload(CPPS_State_msg_)[m[K) {
+      |             [01;35m[K~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K

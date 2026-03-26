@@ -1,0 +1,16 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from cbba_interfaces/msg/TaskArray.msg
+// generated code does not contain a copyright notice
+
+#include "cbba_interfaces/msg/Task.idl"
+
+module cbba_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      " cbba_interfaces/msg/TaskArray.msg" "\n"
+      "任务列表信息")
+    struct TaskArray {
+      sequence<cbba_interfaces::msg::Task> tasks;
+    };
+  };
+};

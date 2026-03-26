@@ -1,0 +1,363 @@
+[0.059s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/multi_map_server -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server
+[0.183s] -- The C compiler identification is GNU 11.4.0
+[0.288s] -- The CXX compiler identification is GNU 11.4.0
+[0.299s] -- Detecting C compiler ABI info
+[0.428s] -- Detecting C compiler ABI info - done
+[0.448s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.449s] -- Detecting C compile features
+[0.450s] -- Detecting C compile features - done
+[0.455s] -- Detecting CXX compiler ABI info
+[0.622s] -- Detecting CXX compiler ABI info - done
+[0.636s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.637s] -- Detecting CXX compile features
+[0.641s] -- Detecting CXX compile features - done
+[0.660s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.013s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.261s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[1.355s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.367s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.389s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.426s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.466s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.584s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.607s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[1.792s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.056s] -- Looking for pthread.h
+[2.398s] -- Looking for pthread.h - found
+[2.398s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.529s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.530s] -- Found Threads: TRUE  
+[2.724s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[2.800s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[2.891s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[2.927s] -- Found pose_utils: 0.0.0 (/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/share/pose_utils/cmake)
+[2.931s] -- Found tf2: 0.25.18 (/opt/ros/humble/share/tf2/cmake)
+[2.951s] -- Found tf2_geometry_msgs: 0.25.18 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[2.987s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[2.989s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[2.989s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[3.195s] -- Found quadrotor_msgs: 0.0.0 (/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake)
+[3.266s] -- Found laser_geometry: 2.4.1 (/opt/ros/humble/share/laser_geometry/cmake)
+[3.287s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[3.309s] -- Found Armadillo: /usr/include (found version "10.8.2") 
+[4.036s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[5.343s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.890s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.958s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[5.968s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[6.051s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[6.051s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[6.051s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[6.051s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[6.111s] -- Found PythonExtra: .so  
+[6.325s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[6.372s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[6.374s] -- Configured cppcheck include dirs: /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/multi_map_server/include
+[6.374s] -- Configured cppcheck exclude dirs and/or files: 
+[6.377s] -- Added test 'lint_cmake' to check CMake code style
+[6.379s] -- Added test 'uncrustify' to check C / C++ code style
+[6.379s] -- Configured uncrustify additional arguments: 
+[6.382s] -- Added test 'xmllint' to check XML markup files
+[6.387s] -- Configuring done
+[6.495s] -- Generating done
+[6.525s] -- Build files have been written to: /home/goodfly/swarm/ego-planner-swarm/build/multi_map_server
+[6.559s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server' returned '0': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/multi_map_server -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server
+[6.562s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/multi_map_server -- -j16 -l16
+[9.030s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[9.030s] [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[9.030s] [  3%] Built target ament_cmake_python_copy_multi_map_server
+[9.030s] [  5%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_generator_c.dir/rosidl_generator_c/multi_map_server/msg/detail/multi_occupancy_grid__functions.c.o[0m
+[9.030s] [  7%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_generator_c.dir/rosidl_generator_c/multi_map_server/msg/detail/sparse_map3_d__functions.c.o[0m
+[9.032s] [  8%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_generator_c.dir/rosidl_generator_c/multi_map_server/msg/detail/multi_sparse_map3_d__functions.c.o[0m
+[9.032s] [ 10%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_generator_c.dir/rosidl_generator_c/multi_map_server/msg/detail/vertical_occupancy_grid_list__functions.c.o[0m
+[9.032s] [ 10%] Built target multi_map_server__cpp
+[9.032s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[9.032s] [ 14%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[9.033s] [ 15%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[9.033s] [ 17%] [32m[1mLinking C shared library libmulti_map_server__rosidl_generator_c.so[0m
+[9.033s] running egg_info
+[9.033s] creating multi_map_server.egg-info
+[9.033s] writing multi_map_server.egg-info/PKG-INFO
+[9.033s] writing dependency_links to multi_map_server.egg-info/dependency_links.txt
+[9.033s] writing top-level names to multi_map_server.egg-info/top_level.txt
+[9.033s] writing manifest file 'multi_map_server.egg-info/SOURCES.txt'
+[9.033s] [ 17%] Built target multi_map_server__rosidl_generator_c
+[9.033s] reading manifest file 'multi_map_server.egg-info/SOURCES.txt'
+[9.033s] writing manifest file 'multi_map_server.egg-info/SOURCES.txt'
+[9.033s] [ 19%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[9.033s] [ 21%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[9.034s] [ 22%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[9.034s] [ 22%] Built target ament_cmake_python_build_multi_map_server_egg
+[9.034s] [ 24%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/multi_map_server/msg/multi_occupancy_grid__type_support.cpp.o[0m
+[9.034s] [ 28%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/multi_map_server/msg/sparse_map3_d__type_support.cpp.o[0m
+[9.034s] [ 28%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/multi_map_server/msg/multi_sparse_map3_d__type_support.cpp.o[0m
+[9.034s] [ 29%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/multi_map_server/msg/vertical_occupancy_grid_list__type_support.cpp.o[0m
+[9.034s] [ 31%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/multi_map_server/msg/detail/dds_fastrtps/multi_sparse_map3_d__type_support.cpp.o[0m
+[9.034s] [ 33%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/multi_map_server/msg/detail/dds_fastrtps/vertical_occupancy_grid_list__type_support.cpp.o[0m
+[9.034s] [ 35%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/multi_map_server/msg/detail/dds_fastrtps/multi_occupancy_grid__type_support.cpp.o[0m
+[9.034s] [ 36%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/multi_map_server/msg/detail/dds_fastrtps/sparse_map3_d__type_support.cpp.o[0m
+[9.034s] [ 38%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/multi_map_server/msg/detail/multi_sparse_map3_d__type_support.cpp.o[0m
+[9.034s] [ 40%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/multi_map_server/msg/detail/sparse_map3_d__type_support.cpp.o[0m
+[9.034s] [ 42%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/multi_map_server/msg/detail/multi_occupancy_grid__type_support.cpp.o[0m
+[9.035s] [ 43%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/multi_map_server/msg/detail/vertical_occupancy_grid_list__type_support.cpp.o[0m
+[9.035s] [ 45%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_c.dir/rosidl_typesupport_c/multi_map_server/msg/multi_occupancy_grid__type_support.cpp.o[0m
+[9.035s] [ 47%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_c.dir/rosidl_typesupport_c/multi_map_server/msg/multi_sparse_map3_d__type_support.cpp.o[0m
+[9.035s] [ 49%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_c.dir/rosidl_typesupport_c/multi_map_server/msg/vertical_occupancy_grid_list__type_support.cpp.o[0m
+[9.035s] [ 50%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_c.dir/rosidl_typesupport_c/multi_map_server/msg/sparse_map3_d__type_support.cpp.o[0m
+[9.035s] [ 52%] [32m[1mLinking CXX shared library libmulti_map_server__rosidl_typesupport_c.so[0m
+[9.109s] [ 52%] Built target multi_map_server__rosidl_typesupport_c
+[9.197s] [ 54%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/multi_map_server/msg/detail/multi_occupancy_grid__type_support_c.cpp.o[0m
+[9.284s] [ 56%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/multi_map_server/msg/detail/vertical_occupancy_grid_list__type_support_c.cpp.o[0m
+[9.345s] [ 59%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/multi_map_server/msg/detail/multi_sparse_map3_d__type_support_c.cpp.o[0m
+[9.867s] [ 61%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/multi_map_server/msg/detail/multi_sparse_map3_d__type_support.c.o[0m
+[9.926s] [ 63%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/multi_map_server/msg/detail/sparse_map3_d__type_support.c.o[0m
+[9.936s] [ 64%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/multi_map_server/msg/detail/vertical_occupancy_grid_list__type_support.c.o[0m
+[9.975s] [ 64%] [32mBuilding CXX object CMakeFiles/multi_map_server__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/multi_map_server/msg/detail/sparse_map3_d__type_support_c.cpp.o[0m
+[9.992s] [ 66%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/multi_map_server/msg/detail/multi_occupancy_grid__type_support.c.o[0m
+[10.376s] [ 68%] [32m[1mLinking C shared library libmulti_map_server__rosidl_typesupport_introspection_c.so[0m
+[10.459s] [ 68%] Built target multi_map_server__rosidl_typesupport_introspection_c
+[10.573s] [ 70%] [32m[1mLinking CXX shared library libmulti_map_server__rosidl_typesupport_cpp.so[0m
+[10.681s] [ 70%] Built target multi_map_server__rosidl_typesupport_cpp
+[10.736s] [ 71%] [32mBuilding CXX object CMakeFiles/multi_map_visualization.dir/src/multi_map_visualization.cc.o[0m
+[10.893s] [ 73%] [32m[1mLinking CXX shared library libmulti_map_server__rosidl_typesupport_fastrtps_cpp.so[0m
+[11.136s] [ 73%] Built target multi_map_server__rosidl_typesupport_fastrtps_cpp
+[11.313s] [ 75%] [32m[1mLinking CXX shared library libmulti_map_server__rosidl_typesupport_fastrtps_c.so[0m
+[11.541s] [ 75%] Built target multi_map_server__rosidl_typesupport_fastrtps_c
+[11.606s] [ 77%] [32m[1mLinking CXX shared library libmulti_map_server__rosidl_typesupport_introspection_cpp.so[0m
+[11.923s] [ 77%] Built target multi_map_server__rosidl_typesupport_introspection_cpp
+[11.983s] [ 77%] Built target multi_map_server
+[12.038s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[13.289s] [ 78%] Built target multi_map_server__py
+[13.325s] [ 80%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_generator_py.dir/rosidl_generator_py/multi_map_server/msg/_multi_occupancy_grid_s.c.o[0m
+[13.334s] [ 84%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_generator_py.dir/rosidl_generator_py/multi_map_server/msg/_multi_sparse_map3_d_s.c.o[0m
+[13.334s] [ 84%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_generator_py.dir/rosidl_generator_py/multi_map_server/msg/_sparse_map3_d_s.c.o[0m
+[13.336s] [ 85%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_generator_py.dir/rosidl_generator_py/multi_map_server/msg/_vertical_occupancy_grid_list_s.c.o[0m
+[13.755s] [ 87%] [32m[1mLinking C shared library rosidl_generator_py/multi_map_server/libmulti_map_server__rosidl_generator_py.so[0m
+[13.893s] [ 87%] Built target multi_map_server__rosidl_generator_py
+[13.953s] [ 89%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/multi_map_server/_multi_map_server_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[13.953s] [ 91%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/multi_map_server/_multi_map_server_s.ep.rosidl_typesupport_c.c.o[0m
+[13.964s] [ 92%] [32mBuilding C object CMakeFiles/multi_map_server__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/multi_map_server/_multi_map_server_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[14.251s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/multi_map_server/multi_map_server_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[14.264s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/multi_map_server/multi_map_server_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[14.339s] [ 96%] Built target multi_map_server__rosidl_typesupport_fastrtps_c__pyext
+[14.400s] [ 96%] Built target multi_map_server__rosidl_typesupport_introspection_c__pyext
+[14.406s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/multi_map_server/multi_map_server_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[14.500s] [ 98%] Built target multi_map_server__rosidl_typesupport_c__pyext
+[18.623s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/multi_map_server/src/multi_map_visualization.cc:18:84:[m[K [01;35m[Kwarning: [m[K‘[01m[Kmulti_map_server::msg::MultiOccupancyGrid_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.623s]    18 | void maps2d_callback(const multi_map_server::msg::MultiOccupancyGrid::ConstPtr &msg[01;35m[K)[m[K
+[18.623s]       |                                                                                    [01;35m[K^[m[K
+[18.623s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server/rosidl_generator_cpp/multi_map_server/msg/multi_occupancy_grid.hpp:7[m[K,
+[18.623s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/multi_map_server/src/multi_map_visualization.cc:5[m[K:
+[18.623s] [01m[K/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server/rosidl_generator_cpp/multi_map_server/msg/detail/multi_occupancy_grid__struct.hpp:113:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.623s]   113 |     [01;36m[KConstPtr[m[K;
+[18.623s]       |     [01;36m[K^~~~~~~~[m[K
+[18.628s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/multi_map_server/src/multi_map_visualization.cc:37:82:[m[K [01;35m[Kwarning: [m[K‘[01m[Kmulti_map_server::msg::MultiSparseMap3D_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[18.628s]    37 | void maps3d_callback(const multi_map_server::msg::MultiSparseMap3D::ConstPtr &msg[01;35m[K)[m[K
+[18.628s]       |                                                                                  [01;35m[K^[m[K
+[18.628s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server/rosidl_generator_cpp/multi_map_server/msg/multi_sparse_map3_d.hpp:7[m[K,
+[18.628s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/multi_map_server/src/multi_map_visualization.cc:6[m[K:
+[18.628s] [01m[K/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server/rosidl_generator_cpp/multi_map_server/msg/detail/multi_sparse_map3_d__struct.hpp:113:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[18.628s]   113 |     [01;36m[KConstPtr[m[K;
+[18.628s]       |     [01;36m[K^~~~~~~~[m[K
+[43.772s] [100%] [32m[1mLinking CXX executable multi_map_visualization[0m
+[44.277s] [100%] Built target multi_map_visualization
+[44.287s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server' returned '0': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/multi_map_server -- -j16 -l16
+[44.289s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/multi_map_server
+[44.296s] -- Install configuration: "Release"
+[44.296s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/ament_index/resource_index/rosidl_interfaces/multi_map_server
+[44.296s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server
+[44.296s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg
+[44.296s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/multi_sparse_map3_d.h
+[44.296s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/rosidl_generator_c__visibility_control.h
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/vertical_occupancy_grid_list.h
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/sparse_map3_d.h
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/multi_occupancy_grid.h
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__functions.c
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__functions.h
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__type_support.h
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__struct.h
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__functions.c
+[44.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__struct.h
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__type_support.h
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__struct.h
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__functions.h
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__type_support.h
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__functions.h
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__functions.c
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__type_support.h
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__functions.h
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__functions.c
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__struct.h
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/environment/library_path.sh
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/environment/library_path.dsv
+[44.298s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_generator_c.so
+[44.299s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_generator_c.so" to ""
+[44.299s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server
+[44.299s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg
+[44.299s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[44.299s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail
+[44.299s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__rosidl_typesupport_fastrtps_c.h
+[44.299s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__rosidl_typesupport_fastrtps_c.h
+[44.299s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__rosidl_typesupport_fastrtps_c.h
+[44.299s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__rosidl_typesupport_fastrtps_c.h
+[44.299s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_fastrtps_c.so
+[44.300s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_fastrtps_c.so" to ""
+[44.300s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server
+[44.300s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg
+[44.300s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/rosidl_generator_cpp__visibility_control.hpp
+[44.300s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/multi_occupancy_grid.hpp
+[44.300s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/sparse_map3_d.hpp
+[44.300s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/multi_sparse_map3_d.hpp
+[44.300s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/vertical_occupancy_grid_list.hpp
+[44.300s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail
+[44.300s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__type_support.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__traits.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__struct.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__builder.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__struct.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__type_support.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__traits.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__builder.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__struct.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__traits.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__builder.hpp
+[44.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__builder.hpp
+[44.302s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__type_support.hpp
+[44.302s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__type_support.hpp
+[44.302s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__traits.hpp
+[44.302s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__struct.hpp
+[44.302s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server
+[44.302s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg
+[44.302s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail
+[44.302s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__rosidl_typesupport_fastrtps_cpp.hpp
+[44.302s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/dds_fastrtps
+[44.302s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__rosidl_typesupport_fastrtps_cpp.hpp
+[44.302s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__rosidl_typesupport_fastrtps_cpp.hpp
+[44.303s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__rosidl_typesupport_fastrtps_cpp.hpp
+[44.303s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[44.303s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_fastrtps_cpp.so
+[44.303s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_fastrtps_cpp.so" to ""
+[44.304s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server
+[44.304s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg
+[44.304s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[44.304s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail
+[44.304s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__rosidl_typesupport_introspection_c.h
+[44.304s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__type_support.c
+[44.304s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__type_support.c
+[44.304s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__rosidl_typesupport_introspection_c.h
+[44.304s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__rosidl_typesupport_introspection_c.h
+[44.304s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__type_support.c
+[44.305s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__rosidl_typesupport_introspection_c.h
+[44.305s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__type_support.c
+[44.305s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_introspection_c.so
+[44.305s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_introspection_c.so" to ""
+[44.305s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_c.so
+[44.305s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_c.so" to ""
+[44.305s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server
+[44.306s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg
+[44.306s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail
+[44.306s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__rosidl_typesupport_introspection_cpp.hpp
+[44.306s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__rosidl_typesupport_introspection_cpp.hpp
+[44.306s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__type_support.cpp
+[44.306s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_sparse_map3_d__type_support.cpp
+[44.306s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__rosidl_typesupport_introspection_cpp.hpp
+[44.306s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/sparse_map3_d__type_support.cpp
+[44.306s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/vertical_occupancy_grid_list__type_support.cpp
+[44.306s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/include/multi_map_server/multi_map_server/msg/detail/multi_occupancy_grid__rosidl_typesupport_introspection_cpp.hpp
+[44.307s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_introspection_cpp.so
+[44.307s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_introspection_cpp.so" to ""
+[44.308s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_cpp.so
+[44.308s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_typesupport_cpp.so" to ""
+[44.308s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/environment/pythonpath.sh
+[44.308s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/environment/pythonpath.dsv
+[44.308s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server-0.0.0-py3.10.egg-info
+[44.308s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server-0.0.0-py3.10.egg-info/dependency_links.txt
+[44.308s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server-0.0.0-py3.10.egg-info/SOURCES.txt
+[44.308s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server-0.0.0-py3.10.egg-info/PKG-INFO
+[44.309s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server-0.0.0-py3.10.egg-info/top_level.txt
+[44.309s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server
+[44.309s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/multi_map_server_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[44.309s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/multi_map_server_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[44.309s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/__init__.py
+[44.309s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg
+[44.309s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_multi_sparse_map3_d_s.c
+[44.309s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_vertical_occupancy_grid_list.py
+[44.309s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_sparse_map3_d.py
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_multi_occupancy_grid_s.c
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/__init__.py
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_multi_occupancy_grid.py
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_vertical_occupancy_grid_list_s.c
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_sparse_map3_d_s.c
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_multi_sparse_map3_d.py
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/libmulti_map_server__rosidl_generator_py.so
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/_multi_map_server_s.ep.rosidl_typesupport_introspection_c.c
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/_multi_map_server_s.ep.rosidl_typesupport_fastrtps_c.c
+[44.310s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/_multi_map_server_s.ep.rosidl_typesupport_c.c
+[44.311s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/multi_map_server_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[44.363s] Listing '/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server'...
+[44.363s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/__init__.py'...
+[44.363s] Listing '/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg'...
+[44.363s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/__init__.py'...
+[44.363s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_multi_occupancy_grid.py'...
+[44.364s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_multi_sparse_map3_d.py'...
+[44.364s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_sparse_map3_d.py'...
+[44.364s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/msg/_vertical_occupancy_grid_list.py'...
+[44.370s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/multi_map_server_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[44.370s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/multi_map_server_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[44.371s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/multi_map_server_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[44.371s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/multi_map_server_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[44.371s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/multi_map_server_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[44.371s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/local/lib/python3.10/dist-packages/multi_map_server/multi_map_server_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[44.371s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_generator_py.so
+[44.372s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/libmulti_map_server__rosidl_generator_py.so" to ""
+[44.372s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/msg/MultiOccupancyGrid.idl
+[44.372s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/msg/MultiSparseMap3D.idl
+[44.372s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/msg/SparseMap3D.idl
+[44.372s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/msg/VerticalOccupancyGridList.idl
+[44.372s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/msg/MultiOccupancyGrid.msg
+[44.373s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/msg/MultiSparseMap3D.msg
+[44.373s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/msg/SparseMap3D.msg
+[44.373s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/msg/VerticalOccupancyGridList.msg
+[44.373s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/multi_map_server/multi_map_visualization
+[44.398s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib/multi_map_server/multi_map_visualization" to ""
+[44.398s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/ament_index/resource_index/package_run_dependencies/multi_map_server
+[44.398s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/ament_index/resource_index/parent_prefix_path/multi_map_server
+[44.398s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/environment/ament_prefix_path.sh
+[44.398s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/environment/ament_prefix_path.dsv
+[44.398s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/environment/path.sh
+[44.398s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/environment/path.dsv
+[44.399s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/local_setup.bash
+[44.399s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/local_setup.sh
+[44.399s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/local_setup.zsh
+[44.399s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/local_setup.dsv
+[44.399s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/package.dsv
+[44.399s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/ament_index/resource_index/packages/multi_map_server
+[44.399s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/export_multi_map_server__rosidl_generator_cExport.cmake
+[44.400s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/export_multi_map_server__rosidl_generator_cExport-release.cmake
+[44.400s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/export_multi_map_server__rosidl_typesupport_fastrtps_cExport.cmake
+[44.400s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/export_multi_map_server__rosidl_typesupport_fastrtps_cExport-release.cmake
+[44.400s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/export_multi_map_server__rosidl_generator_cppExport.cmake
+[44.400s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/export_multi_map_server__rosidl_typesupport_fastrtps_cppExport.cmake
+[44.400s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/export_multi_map_server__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[44.400s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_server__rosidl_typesupport_introspection_cExport.cmake
+[44.401s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_server__rosidl_typesupport_introspection_cExport-release.cmake
+[44.401s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_server__rosidl_typesupport_cExport.cmake
+[44.401s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_server__rosidl_typesupport_cExport-release.cmake
+[44.401s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_server__rosidl_typesupport_introspection_cppExport.cmake
+[44.401s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_server__rosidl_typesupport_introspection_cppExport-release.cmake
+[44.401s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_server__rosidl_typesupport_cppExport.cmake
+[44.402s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_server__rosidl_typesupport_cppExport-release.cmake
+[44.402s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/export_multi_map_server__rosidl_generator_pyExport.cmake
+[44.402s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/export_multi_map_server__rosidl_generator_pyExport-release.cmake
+[44.402s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/rosidl_cmake-extras.cmake
+[44.402s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/ament_cmake_export_dependencies-extras.cmake
+[44.402s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/ament_cmake_export_include_directories-extras.cmake
+[44.402s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/ament_cmake_export_libraries-extras.cmake
+[44.402s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/ament_cmake_export_targets-extras.cmake
+[44.403s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[44.403s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[44.403s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_serverConfig.cmake
+[44.403s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/cmake/multi_map_serverConfig-version.cmake
+[44.403s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/share/multi_map_server/package.xml
+[44.409s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/multi_map_server' returned '0': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/multi_map_server

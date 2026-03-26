@@ -1,0 +1,205 @@
+[0.023s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/drone_detect
+[0.082s] -- The C compiler identification is GNU 11.4.0
+[0.148s] -- The CXX compiler identification is GNU 11.4.0
+[0.154s] -- Detecting C compiler ABI info
+[0.222s] -- Detecting C compiler ABI info - done
+[0.233s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.233s] -- Detecting C compile features
+[0.233s] -- Detecting C compile features - done
+[0.237s] -- Detecting CXX compiler ABI info
+[0.322s] -- Detecting CXX compiler ABI info - done
+[0.329s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.329s] -- Detecting CXX compile features
+[0.329s] -- Detecting CXX compile features - done
+[0.331s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.507s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.613s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[0.659s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.664s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.673s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.688s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.709s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.760s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.763s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.784s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.790s] -- Looking for pthread.h
+[0.864s] -- Looking for pthread.h - found
+[0.864s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.921s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.922s] -- Found Threads: TRUE  
+[0.988s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.018s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.034s] -- Found std_srvs: 4.9.0 (/opt/ros/humble/share/std_srvs/cmake)
+[1.043s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[1.063s] -- Found OpenCV: /usr (found version "4.5.4") 
+[1.070s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")  
+[1.071s] -- Found message_filters: 4.3.11 (/opt/ros/humble/share/message_filters/cmake)
+[1.076s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.175s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.175s] -- Configured cppcheck include dirs: /home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include
+[1.175s] -- Configured cppcheck exclude dirs and/or files: 
+[1.176s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.177s] -- Added test 'lint_cmake' to check CMake code style
+[1.178s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.180s] -- Added test 'uncrustify' to check C / C++ code style
+[1.180s] -- Configured uncrustify additional arguments: 
+[1.181s] -- Added test 'xmllint' to check XML markup files
+[1.183s] -- Configuring done
+[1.199s] -- Generating done
+[1.205s] -- Build files have been written to: /home/goodfly/swarm/ego-planner-swarm/build/drone_detect
+[1.217s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/drone_detect
+[1.219s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/drone_detect -- -j16 -l16
+[1.263s] [ 66%] [32mBuilding CXX object CMakeFiles/drone_detect.dir/src/drone_detect_node.cpp.o[0m
+[1.263s] [ 66%] [32mBuilding CXX object CMakeFiles/drone_detect.dir/src/drone_detector.cpp.o[0m
+[15.002s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.002s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:69:69:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.002s]    69 |         const geometry_msgs::msg::PoseStamped::ConstPtr &camera_pose[01;35m[K)[m[K;
+[15.002s]       |                                                                     [01;35m[K^[m[K
+[15.002s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+[15.002s]                  from [01m[K/opt/ros/humble/include/cv_bridge/cv_bridge/cv_bridge.h:40[m[K,
+[15.002s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:26[m[K,
+[15.002s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.003s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:174:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.003s]   174 |     [01;36m[KConstPtr[m[K;
+[15.003s]       |     [01;36m[K^~~~~~~~[m[K
+[15.003s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.003s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:69:69:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.003s]    69 |         const geometry_msgs::msg::PoseStamped::ConstPtr &camera_pose[01;35m[K)[m[K;
+[15.003s]       |                                                                     [01;35m[K^[m[K
+[15.003s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+[15.003s]                  from [01m[K/opt/ros/humble/include/cv_bridge/cv_bridge/cv_bridge.h:40[m[K,
+[15.003s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:26[m[K,
+[15.003s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.003s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:174:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.003s]   174 |     [01;36m[KConstPtr[m[K;
+[15.003s]       |     [01;36m[K^~~~~~~~[m[K
+[15.004s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.004s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:69:69:[m[K [01;35m[Kwarning: [m[K‘[01m[Kgeometry_msgs::msg::PoseStamped_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.004s]    69 |         const geometry_msgs::msg::PoseStamped::ConstPtr &camera_pose[01;35m[K)[m[K;
+[15.004s]       |                                                                     [01;35m[K^[m[K
+[15.004s] In file included from [01m[K/opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/pose_stamped.hpp:7[m[K,
+[15.004s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:10[m[K,
+[15.004s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.004s] [01m[K/opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__struct.hpp:116:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.004s]   116 |     [01;36m[KConstPtr[m[K;
+[15.004s]       |     [01;36m[K^~~~~~~~[m[K
+[15.004s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.004s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:73:75:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.004s]    73 |         const geometry_msgs::msg::PoseStamped::ConstSharedPtr &camera_pose[01;35m[K)[m[K;
+[15.004s]       |                                                                           [01;35m[K^[m[K
+[15.005s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+[15.005s]                  from [01m[K/opt/ros/humble/include/cv_bridge/cv_bridge/cv_bridge.h:40[m[K,
+[15.005s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:26[m[K,
+[15.005s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.005s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:174:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.005s]   174 |     [01;36m[KConstPtr[m[K;
+[15.005s]       |     [01;36m[K^~~~~~~~[m[K
+[15.005s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.005s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:76:80:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.005s]    76 |     void rcvDepthImgCallback(const sensor_msgs::msg::Image::ConstPtr &depth_img[01;35m[K)[m[K;
+[15.005s]       |                                                                                [01;35m[K^[m[K
+[15.018s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+[15.019s]                  from [01m[K/opt/ros/humble/include/cv_bridge/cv_bridge/cv_bridge.h:40[m[K,
+[15.019s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:26[m[K,
+[15.019s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detect_node.cpp:2[m[K:
+[15.019s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:174:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.019s]   174 |     [01;36m[KConstPtr[m[K;
+[15.019s]       |     [01;36m[K^~~~~~~~[m[K
+[15.223s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.223s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:69:69:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.223s]    69 |         const geometry_msgs::msg::PoseStamped::ConstPtr &camera_pose[01;35m[K)[m[K;
+[15.223s]       |                                                                     [01;35m[K^[m[K
+[15.223s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+[15.223s]                  from [01m[K/opt/ros/humble/include/cv_bridge/cv_bridge/cv_bridge.h:40[m[K,
+[15.223s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:26[m[K,
+[15.224s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.224s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:174:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.224s]   174 |     [01;36m[KConstPtr[m[K;
+[15.224s]       |     [01;36m[K^~~~~~~~[m[K
+[15.224s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.224s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:69:69:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.224s]    69 |         const geometry_msgs::msg::PoseStamped::ConstPtr &camera_pose[01;35m[K)[m[K;
+[15.224s]       |                                                                     [01;35m[K^[m[K
+[15.224s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+[15.224s]                  from [01m[K/opt/ros/humble/include/cv_bridge/cv_bridge/cv_bridge.h:40[m[K,
+[15.224s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:26[m[K,
+[15.224s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.224s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:174:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.224s]   174 |     [01;36m[KConstPtr[m[K;
+[15.225s]       |     [01;36m[K^~~~~~~~[m[K
+[15.225s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.225s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:69:69:[m[K [01;35m[Kwarning: [m[K‘[01m[Kgeometry_msgs::msg::PoseStamped_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.225s]    69 |         const geometry_msgs::msg::PoseStamped::ConstPtr &camera_pose[01;35m[K)[m[K;
+[15.225s]       |                                                                     [01;35m[K^[m[K
+[15.225s] In file included from [01m[K/opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/pose_stamped.hpp:7[m[K,
+[15.225s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:10[m[K,
+[15.225s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.225s] [01m[K/opt/ros/humble/include/geometry_msgs/geometry_msgs/msg/detail/pose_stamped__struct.hpp:116:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.225s]   116 |     [01;36m[KConstPtr[m[K;
+[15.225s]       |     [01;36m[K^~~~~~~~[m[K
+[15.225s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.225s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:73:75:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.226s]    73 |         const geometry_msgs::msg::PoseStamped::ConstSharedPtr &camera_pose[01;35m[K)[m[K;
+[15.226s]       |                                                                           [01;35m[K^[m[K
+[15.226s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+[15.226s]                  from [01m[K/opt/ros/humble/include/cv_bridge/cv_bridge/cv_bridge.h:40[m[K,
+[15.226s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:26[m[K,
+[15.226s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.226s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:174:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.226s]   174 |     [01;36m[KConstPtr[m[K;
+[15.226s]       |     [01;36m[K^~~~~~~~[m[K
+[15.226s] In file included from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.239s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:76:80:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.239s]    76 |     void rcvDepthImgCallback(const sensor_msgs::msg::Image::ConstPtr &depth_img[01;35m[K)[m[K;
+[15.239s]       |                                                                                [01;35m[K^[m[K
+[15.239s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+[15.239s]                  from [01m[K/opt/ros/humble/include/cv_bridge/cv_bridge/cv_bridge.h:40[m[K,
+[15.239s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:26[m[K,
+[15.239s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.239s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:174:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.239s]   174 |     [01;36m[KConstPtr[m[K;
+[15.239s]       |     [01;36m[K^~~~~~~~[m[K
+[15.960s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:179:93:[m[K [01;35m[Kwarning: [m[K‘[01m[Ksensor_msgs::msg::Image_<std::allocator<void> >::ConstPtr[m[K’ is deprecated [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.960s]   179 |   void DroneDetector::rcvDepthImgCallback(const sensor_msgs::msg::Image::ConstPtr &depth_img[01;35m[K)[m[K
+[15.960s]       |                                                                                             [01;35m[K^[m[K
+[15.960s] In file included from [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/image.hpp:7[m[K,
+[15.960s]                  from [01m[K/opt/ros/humble/include/cv_bridge/cv_bridge/cv_bridge.h:40[m[K,
+[15.960s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/include/drone_detect/drone_detector.h:26[m[K,
+[15.961s]                  from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/drone_detect/src/drone_detector.cpp:1[m[K:
+[15.961s] [01m[K/opt/ros/humble/include/sensor_msgs/sensor_msgs/msg/detail/image__struct.hpp:174:5:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.961s]   174 |     [01;36m[KConstPtr[m[K;
+[15.961s]       |     [01;36m[K^~~~~~~~[m[K
+[52.107s] [100%] [32m[1mLinking CXX executable drone_detect[0m
+[52.942s] [100%] Built target drone_detect
+[52.982s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/drone_detect -- -j16 -l16
+[52.985s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/drone_detect
+[52.994s] -- Install configuration: "Release"
+[52.994s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/lib/drone_detect/drone_detect
+[53.017s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/drone_detect/lib/drone_detect/drone_detect" to ""
+[53.017s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/include/drone_detect
+[53.018s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/include/drone_detect/drone_detector.h
+[53.018s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/doc
+[53.018s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/doc/demo.jpg
+[53.018s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/doc/example.jpg
+[53.018s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/launch
+[53.018s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/launch/drone_detect.launch.py
+[53.018s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/launch/ros_package_template_overlying_params.launch.py
+[53.018s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/config
+[53.019s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/config/camera.yaml
+[53.019s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/config/default.yaml
+[53.019s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/ament_index/resource_index/package_run_dependencies/drone_detect
+[53.020s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/ament_index/resource_index/parent_prefix_path/drone_detect
+[53.020s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/environment/ament_prefix_path.sh
+[53.020s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/environment/ament_prefix_path.dsv
+[53.020s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/environment/path.sh
+[53.020s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/environment/path.dsv
+[53.021s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/local_setup.bash
+[53.021s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/local_setup.sh
+[53.021s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/local_setup.zsh
+[53.022s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/local_setup.dsv
+[53.022s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/package.dsv
+[53.022s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/ament_index/resource_index/packages/drone_detect
+[53.022s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/cmake/drone_detectConfig.cmake
+[53.022s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/cmake/drone_detectConfig-version.cmake
+[53.022s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/drone_detect/share/drone_detect/package.xml
+[53.026s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/drone_detect' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/drone_detect

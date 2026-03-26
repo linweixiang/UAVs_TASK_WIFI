@@ -1,0 +1,13 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from cbba_interfaces/msg/CPPStateArray.msg
+// generated code does not contain a copyright notice
+
+#include "cbba_interfaces/msg/CPPState.idl"
+
+module cbba_interfaces {
+  module msg {
+    struct CPPStateArray {
+      sequence<cbba_interfaces::msg::CPPState> cpp_states;
+    };
+  };
+};

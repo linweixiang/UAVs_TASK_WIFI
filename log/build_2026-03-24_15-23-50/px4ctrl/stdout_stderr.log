@@ -1,0 +1,10 @@
+[35m[1mConsolidate compiler generated dependencies of target px4ctrl_node[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/px4ctrl_node.dir/src/PX4CtrlFSM.cpp.o[0m
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:[m[K In member function ‘[01m[Kvoid PX4CtrlFSM::set_start_pose_for_takeoff_land(const Odom_Data_t&)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:484:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kodom[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  484 | id PX4CtrlFSM::set_start_pose_for_takeoff_land([01;35m[Kconst Odom_Data_t &odom[m[K)
+      |                                                [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+gmake[2]: *** [CMakeFiles/px4ctrl_node.dir/build.make:104: CMakeFiles/px4ctrl_node.dir/src/PX4CtrlFSM.cpp.o] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/px4ctrl_node.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

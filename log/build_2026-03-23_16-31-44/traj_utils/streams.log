@@ -1,0 +1,423 @@
+[0.024s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/traj_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/planner/traj_utils -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/traj_utils
+[0.071s] -- The C compiler identification is GNU 11.4.0
+[0.131s] -- The CXX compiler identification is GNU 11.4.0
+[0.142s] -- Detecting C compiler ABI info
+[0.217s] -- Detecting C compiler ABI info - done
+[0.227s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.227s] -- Detecting C compile features
+[0.227s] -- Detecting C compile features - done
+[0.230s] -- Detecting CXX compiler ABI info
+[0.314s] -- Detecting CXX compiler ABI info - done
+[0.324s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.324s] -- Detecting CXX compile features
+[0.325s] -- Detecting CXX compile features - done
+[0.327s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.500s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.608s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[0.642s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.646s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.652s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.661s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.673s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.706s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.708s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.734s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.741s] -- Looking for pthread.h
+[0.804s] -- Looking for pthread.h - found
+[0.804s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.875s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.876s] -- Found Threads: TRUE  
+[0.931s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.945s] -- Found visualization_msgs: 4.9.0 (/opt/ros/humble/share/visualization_msgs/cmake)
+[0.981s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.006s] -- Checking for module 'eigen3'
+[1.025s] --   Found eigen3, version 3.4.0
+[1.057s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1") 
+[1.057s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.073s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization 
+[1.087s] -- Checking for module 'flann'
+[1.104s] --   Found flann, version 1.9.1
+[1.142s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so  
+[1.142s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[1.185s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so  
+[1.194s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX 
+[1.328s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1") 
+[1.328s] -- Found MPI: TRUE (found version "3.1") found components: C 
+[1.330s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0") 
+[1.339s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11") 
+[1.355s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37") 
+[1.365s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0") 
+[1.459s] -- Found X11: /usr/include   
+[1.459s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.533s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.534s] -- Looking for gethostbyname
+[1.595s] -- Looking for gethostbyname - found
+[1.595s] -- Looking for connect
+[1.655s] -- Looking for connect - found
+[1.655s] -- Looking for remove
+[1.720s] -- Looking for remove - found
+[1.721s] -- Looking for shmat
+[1.791s] -- Looking for shmat - found
+[1.791s] -- Looking for IceConnectionNumber in ICE
+[1.867s] -- Looking for IceConnectionNumber in ICE - found
+[1.971s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7") 
+[1.975s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so  
+[1.978s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3") 
+[1.980s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5") 
+[1.999s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80") 
+[2.012s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")  
+[2.018s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1") 
+[2.025s] -- Found utf8cpp: /usr/include/utf8cpp  
+[2.120s] -- Checking for module 'libusb-1.0'
+[2.141s] --   Found libusb-1.0, version 1.0.25
+[2.192s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[2.195s] -- Found OpenNI: /usr/lib/libOpenNI.so;libusb::libusb (found version "1.5.4.0") 
+[2.195s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.280s] -- Found OpenNI2: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb (found version "2.2.0.33") 
+[2.281s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.281s] [0m** WARNING ** io features related to pcap will be disabled[0m
+[2.504s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[2.511s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[2.519s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[2.741s] -- Found Qhull version 8.0.2
+[2.995s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[3.172s] -- looking for PCL_COMMON
+[3.175s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[3.175s] -- looking for PCL_KDTREE
+[3.175s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[3.175s] -- looking for PCL_OCTREE
+[3.177s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[3.177s] -- looking for PCL_SEARCH
+[3.178s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[3.178s] -- looking for PCL_SAMPLE_CONSENSUS
+[3.179s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[3.180s] -- looking for PCL_FILTERS
+[3.181s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[3.182s] -- looking for PCL_2D
+[3.182s] -- Found PCL_2D: /usr/include/pcl-1.12  
+[3.182s] -- looking for PCL_GEOMETRY
+[3.182s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12  
+[3.182s] -- looking for PCL_IO
+[3.184s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[3.184s] -- looking for PCL_FEATURES
+[3.185s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[3.186s] -- looking for PCL_ML
+[3.187s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[3.188s] -- looking for PCL_SEGMENTATION
+[3.191s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[3.191s] -- looking for PCL_VISUALIZATION
+[3.191s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[3.192s] -- looking for PCL_SURFACE
+[3.193s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[3.194s] -- looking for PCL_REGISTRATION
+[3.195s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[3.195s] -- looking for PCL_KEYPOINTS
+[3.196s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[3.197s] -- looking for PCL_TRACKING
+[3.198s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[3.201s] -- looking for PCL_RECOGNITION
+[3.202s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[3.202s] -- looking for PCL_STEREO
+[3.202s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[3.202s] -- looking for PCL_APPS
+[3.203s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[3.203s] -- looking for PCL_IN_HAND_SCANNER
+[3.204s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.12  
+[3.204s] -- looking for PCL_MODELER
+[3.205s] -- Found PCL_MODELER: /usr/include/pcl-1.12  
+[3.205s] -- looking for PCL_POINT_CLOUD_EDITOR
+[3.206s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.12  
+[3.206s] -- looking for PCL_OUTOFCORE
+[3.207s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[3.207s] -- looking for PCL_PEOPLE
+[3.209s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[3.210s] -- Found PCL: pcl_common;pcl_kdtree;pcl_octree;pcl_search;pcl_sample_consensus;pcl_filters;pcl_io;pcl_features;pcl_ml;pcl_segmentation;pcl_visualization;pcl_surface;pcl_registration;pcl_keypoints;pcl_tracking;pcl_recognition;pcl_stereo;pcl_apps;pcl_outofcore;pcl_people;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;/usr/lib/libOpenNI.so;libusb::libusb;/usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN;QHULL::QHULL  
+[3.759s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[4.910s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.443s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.530s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[5.532s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[5.609s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[5.609s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[5.609s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[5.609s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[5.652s] -- Found PythonExtra: .so  
+[5.898s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.969s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.972s] -- Configured cppcheck include dirs: /home/goodfly/swarm/ego-planner-swarm/src/planner/traj_utils/include
+[5.972s] -- Configured cppcheck exclude dirs and/or files: 
+[5.972s] -- Added test 'lint_cmake' to check CMake code style
+[5.976s] -- Added test 'uncrustify' to check C / C++ code style
+[5.976s] -- Configured uncrustify additional arguments: 
+[5.981s] -- Added test 'xmllint' to check XML markup files
+[5.985s] -- Configuring done
+[6.280s] -- Generating done
+[6.402s] -- Build files have been written to: /home/goodfly/swarm/ego-planner-swarm/build/traj_utils
+[6.561s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/traj_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/planner/traj_utils -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/traj_utils
+[6.582s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/traj_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/traj_utils -- -j16 -l16
+[6.712s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[6.764s] [  4%] [32mBuilding CXX object CMakeFiles/traj_utils_lib.dir/src/planning_visualization.cpp.o[0m
+[6.765s] [  6%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[6.775s] [  8%] [32mBuilding CXX object CMakeFiles/traj_utils_lib.dir/src/polynomial_traj.cpp.o[0m
+[6.788s] [  8%] Built target ament_cmake_python_copy_traj_utils
+[7.716s] running egg_info
+[7.717s] creating traj_utils.egg-info
+[7.717s] writing traj_utils.egg-info/PKG-INFO
+[7.717s] writing dependency_links to traj_utils.egg-info/dependency_links.txt
+[7.717s] writing top-level names to traj_utils.egg-info/top_level.txt
+[7.718s] writing manifest file 'traj_utils.egg-info/SOURCES.txt'
+[7.720s] reading manifest file 'traj_utils.egg-info/SOURCES.txt'
+[7.721s] writing manifest file 'traj_utils.egg-info/SOURCES.txt'
+[7.812s] [  8%] Built target ament_cmake_python_build_traj_utils_egg
+[7.917s] [ 10%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_generator_c.dir/rosidl_generator_c/traj_utils/msg/detail/data_disp__functions.c.o[0m
+[7.921s] [ 12%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_generator_c.dir/rosidl_generator_c/traj_utils/msg/detail/bspline__functions.c.o[0m
+[7.942s] [ 14%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_generator_c.dir/rosidl_generator_c/traj_utils/msg/detail/multi_bsplines__functions.c.o[0m
+[8.334s] [ 16%] [32m[1mLinking C shared library libtraj_utils__rosidl_generator_c.so[0m
+[8.476s] [ 16%] Built target traj_utils__rosidl_generator_c
+[8.518s] [ 18%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[8.523s] [ 20%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[8.527s] [ 22%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[8.702s] [ 22%] Built target traj_utils__cpp
+[8.729s] [ 24%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[8.737s] [ 26%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[8.742s] [ 28%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[9.432s] [ 30%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_c.dir/rosidl_typesupport_c/traj_utils/msg/bspline__type_support.cpp.o[0m
+[9.451s] [ 32%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_c.dir/rosidl_typesupport_c/traj_utils/msg/data_disp__type_support.cpp.o[0m
+[9.467s] [ 34%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_c.dir/rosidl_typesupport_c/traj_utils/msg/multi_bsplines__type_support.cpp.o[0m
+[9.601s] [ 36%] [32m[1mLinking CXX shared library libtraj_utils__rosidl_typesupport_c.so[0m
+[9.617s] [ 38%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/traj_utils/msg/detail/bspline__type_support.c.o[0m
+[9.633s] [ 40%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/traj_utils/msg/detail/data_disp__type_support.c.o[0m
+[9.642s] [ 42%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/traj_utils/msg/detail/multi_bsplines__type_support.c.o[0m
+[9.776s] [ 42%] Built target traj_utils__rosidl_typesupport_c
+[9.800s] [ 44%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/traj_utils/msg/detail/dds_fastrtps/bspline__type_support.cpp.o[0m
+[9.801s] [ 46%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/traj_utils/msg/detail/dds_fastrtps/multi_bsplines__type_support.cpp.o[0m
+[9.807s] [ 48%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/traj_utils/msg/detail/dds_fastrtps/data_disp__type_support.cpp.o[0m
+[9.870s] [ 50%] [32m[1mLinking C shared library libtraj_utils__rosidl_typesupport_introspection_c.so[0m
+[9.988s] [ 52%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/traj_utils/msg/detail/bspline__type_support.cpp.o[0m
+[9.997s] [ 54%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/traj_utils/msg/detail/multi_bsplines__type_support.cpp.o[0m
+[9.999s] [ 56%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/traj_utils/msg/detail/data_disp__type_support.cpp.o[0m
+[10.007s] [ 56%] Built target traj_utils__rosidl_typesupport_introspection_c
+[10.127s] [ 60%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/traj_utils/msg/multi_bsplines__type_support.cpp.o[0m
+[10.127s] [ 60%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/traj_utils/msg/bspline__type_support.cpp.o[0m
+[10.137s] [ 62%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/traj_utils/msg/data_disp__type_support.cpp.o[0m
+[10.262s] [ 64%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/traj_utils/msg/detail/data_disp__type_support_c.cpp.o[0m
+[10.268s] [ 66%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/traj_utils/msg/detail/multi_bsplines__type_support_c.cpp.o[0m
+[10.270s] [ 68%] [32mBuilding CXX object CMakeFiles/traj_utils__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/traj_utils/msg/detail/bspline__type_support_c.cpp.o[0m
+[11.471s] [ 70%] [32m[1mLinking CXX shared library libtraj_utils__rosidl_typesupport_cpp.so[0m
+[11.634s] [ 70%] Built target traj_utils__rosidl_typesupport_cpp
+[12.024s] [ 72%] [32m[1mLinking CXX shared library libtraj_utils__rosidl_typesupport_fastrtps_c.so[0m
+[12.238s] [ 74%] [32m[1mLinking CXX shared library libtraj_utils__rosidl_typesupport_introspection_cpp.so[0m
+[12.391s] [ 76%] [32m[1mLinking CXX shared library libtraj_utils__rosidl_typesupport_fastrtps_cpp.so[0m
+[12.490s] [ 76%] Built target traj_utils__rosidl_typesupport_fastrtps_c
+[12.567s] [ 76%] Built target traj_utils__rosidl_typesupport_introspection_cpp
+[12.739s] [ 76%] Built target traj_utils__rosidl_typesupport_fastrtps_cpp
+[12.811s] [ 76%] Built target traj_utils
+[12.866s] [ 78%] [34m[1mGenerating Python code for ROS interfaces[0m
+[14.534s] [ 78%] Built target traj_utils__py
+[14.603s] [ 80%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_generator_py.dir/rosidl_generator_py/traj_utils/msg/_bspline_s.c.o[0m
+[14.615s] [ 82%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_generator_py.dir/rosidl_generator_py/traj_utils/msg/_multi_bsplines_s.c.o[0m
+[14.616s] [ 84%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_generator_py.dir/rosidl_generator_py/traj_utils/msg/_data_disp_s.c.o[0m
+[15.545s] [ 86%] [32m[1mLinking C shared library rosidl_generator_py/traj_utils/libtraj_utils__rosidl_generator_py.so[0m
+[15.697s] [ 86%] Built target traj_utils__rosidl_generator_py
+[15.748s] [ 88%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/traj_utils/_traj_utils_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[15.758s] [ 90%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/traj_utils/_traj_utils_s.ep.rosidl_typesupport_c.c.o[0m
+[15.774s] [ 92%] [32mBuilding C object CMakeFiles/traj_utils__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/traj_utils/_traj_utils_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[16.024s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/traj_utils/traj_utils_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.030s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/traj_utils/traj_utils_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.058s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/traj_utils/traj_utils_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[16.133s] [ 98%] Built target traj_utils__rosidl_typesupport_c__pyext
+[16.165s] [ 98%] Built target traj_utils__rosidl_typesupport_fastrtps_c__pyext
+[16.190s] [ 98%] Built target traj_utils__rosidl_typesupport_introspection_c__pyext
+[18.552s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/traj_utils/src/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::PlanningVisualization::displayMarkerList(rclcpp::Publisher<visualization_msgs::msg::Marker_<std::allocator<void> > >::SharedPtr&, const std::vector<Eigen::Matrix<double, 3, 1> >&, double, Eigen::Vector4d, int, bool)[m[K’:
+[18.553s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/traj_utils/src/planning_visualization.cpp:11:85:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kshow_sphere[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[18.553s]    11 |                                                 Eigen::Vector4d color, int id, [01;35m[Kbool show_sphere[m[K /* = true */)
+[18.553s]       |                                                                                [01;35m[K~~~~~^~~~~~~~~~~[m[K
+[18.567s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/traj_utils/src/planning_visualization.cpp:[m[K In member function ‘[01m[Kvoid ego_planner::PlanningVisualization::displayMultiInitPathList(std::vector<std::vector<Eigen::Matrix<double, 3, 1> > >, double)[m[K’:
+[18.567s] [01m[K/home/goodfly/swarm/ego-planner-swarm/src/planner/traj_utils/src/planning_visualization.cpp:177:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kstd::vector<std::vector<Eigen::Matrix<double, 3, 1> > >::size_type[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[18.567s]   177 |     for (int id = 0; [01;35m[Kid < init_trajs.size()[m[K; id++)
+[18.567s]       |                      [01;35m[K~~~^~~~~~~~~~~~~~~~~~~[m[K
+[51.060s] [100%] [32m[1mLinking CXX shared library libtraj_utils_lib.so[0m
+[51.786s] [100%] Built target traj_utils_lib
+[51.817s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/traj_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/traj_utils -- -j16 -l16
+[51.818s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/traj_utils': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/traj_utils
+[51.826s] -- Install configuration: "Release"
+[51.826s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/ament_index/resource_index/rosidl_interfaces/traj_utils
+[51.826s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils
+[51.826s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg
+[51.826s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_generator_c__visibility_control.h
+[51.826s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/bspline.h
+[51.827s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/multi_bsplines.h
+[51.827s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail
+[51.827s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__struct.h
+[51.827s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__struct.h
+[51.827s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__type_support.h
+[51.827s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__functions.c
+[51.827s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__functions.c
+[51.827s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__functions.h
+[51.828s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__struct.h
+[51.828s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__functions.h
+[51.828s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__functions.h
+[51.828s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__functions.c
+[51.828s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__type_support.h
+[51.828s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__type_support.h
+[51.829s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/data_disp.h
+[51.829s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/environment/library_path.sh
+[51.829s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/environment/library_path.dsv
+[51.829s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_generator_c.so
+[51.830s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_generator_c.so" to ""
+[51.830s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils
+[51.830s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg
+[51.830s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[51.830s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail
+[51.830s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__rosidl_typesupport_fastrtps_c.h
+[51.830s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__rosidl_typesupport_fastrtps_c.h
+[51.830s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__rosidl_typesupport_fastrtps_c.h
+[51.831s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_fastrtps_c.so
+[51.832s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_fastrtps_c.so" to ""
+[51.832s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils
+[51.832s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg
+[51.832s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_generator_cpp__visibility_control.hpp
+[51.832s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/data_disp.hpp
+[51.832s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail
+[51.832s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__builder.hpp
+[51.833s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__traits.hpp
+[51.833s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__struct.hpp
+[51.833s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__traits.hpp
+[51.833s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__traits.hpp
+[51.833s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__builder.hpp
+[51.833s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__builder.hpp
+[51.834s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__type_support.hpp
+[51.834s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__struct.hpp
+[51.834s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__struct.hpp
+[51.834s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__type_support.hpp
+[51.834s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__type_support.hpp
+[51.834s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/multi_bsplines.hpp
+[51.835s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/bspline.hpp
+[51.835s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils
+[51.835s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg
+[51.835s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail
+[51.835s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__rosidl_typesupport_fastrtps_cpp.hpp
+[51.835s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__rosidl_typesupport_fastrtps_cpp.hpp
+[51.835s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/dds_fastrtps
+[51.836s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__rosidl_typesupport_fastrtps_cpp.hpp
+[51.836s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[51.837s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_fastrtps_cpp.so
+[51.839s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_fastrtps_cpp.so" to ""
+[51.839s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils
+[51.839s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg
+[51.839s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[51.839s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail
+[51.840s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__rosidl_typesupport_introspection_c.h
+[51.840s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__type_support.c
+[51.840s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__type_support.c
+[51.840s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__type_support.c
+[51.840s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__rosidl_typesupport_introspection_c.h
+[51.840s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__rosidl_typesupport_introspection_c.h
+[51.840s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_introspection_c.so
+[51.841s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_introspection_c.so" to ""
+[51.841s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_c.so
+[51.843s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_c.so" to ""
+[51.843s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils
+[51.843s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg
+[51.843s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail
+[51.843s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__type_support.cpp
+[51.843s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__rosidl_typesupport_introspection_cpp.hpp
+[51.843s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/bspline__rosidl_typesupport_introspection_cpp.hpp
+[51.844s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/data_disp__type_support.cpp
+[51.844s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__type_support.cpp
+[51.844s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/msg/detail/multi_bsplines__rosidl_typesupport_introspection_cpp.hpp
+[51.844s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_introspection_cpp.so
+[51.846s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_introspection_cpp.so" to ""
+[51.846s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_cpp.so
+[51.848s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_typesupport_cpp.so" to ""
+[51.848s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/environment/pythonpath.sh
+[51.848s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/environment/pythonpath.dsv
+[51.849s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils-0.0.0-py3.10.egg-info
+[51.849s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils-0.0.0-py3.10.egg-info/dependency_links.txt
+[51.849s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils-0.0.0-py3.10.egg-info/SOURCES.txt
+[51.849s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils-0.0.0-py3.10.egg-info/PKG-INFO
+[51.849s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils-0.0.0-py3.10.egg-info/top_level.txt
+[51.850s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils
+[51.850s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/libtraj_utils__rosidl_generator_py.so
+[51.850s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/_traj_utils_s.ep.rosidl_typesupport_introspection_c.c
+[51.851s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/traj_utils_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[51.851s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/__init__.py
+[51.851s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/_traj_utils_s.ep.rosidl_typesupport_fastrtps_c.c
+[51.851s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg
+[51.851s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/_bspline.py
+[51.851s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/_multi_bsplines_s.c
+[51.851s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/__init__.py
+[51.852s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/_data_disp_s.c
+[51.852s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/_multi_bsplines.py
+[51.852s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/_bspline_s.c
+[51.852s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/_data_disp.py
+[51.852s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/traj_utils_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[51.852s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/_traj_utils_s.ep.rosidl_typesupport_c.c
+[51.852s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/traj_utils_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[51.887s] Listing '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils'...
+[51.887s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/__init__.py'...
+[51.887s] Listing '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg'...
+[51.887s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/__init__.py'...
+[51.887s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/_bspline.py'...
+[51.887s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/_data_disp.py'...
+[51.887s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/msg/_multi_bsplines.py'...
+[51.893s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/traj_utils_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[51.894s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/traj_utils_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[51.894s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/traj_utils_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[51.894s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/traj_utils_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[51.894s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/traj_utils_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[51.895s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages/traj_utils/traj_utils_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[51.895s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_generator_py.so
+[51.895s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils__rosidl_generator_py.so" to ""
+[51.895s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/msg/Bspline.idl
+[51.895s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/msg/DataDisp.idl
+[51.895s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/msg/MultiBsplines.idl
+[51.896s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/msg/Bspline.msg
+[51.896s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/msg/DataDisp.msg
+[51.896s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/msg/MultiBsplines.msg
+[51.896s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils_lib.so
+[51.932s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib/libtraj_utils_lib.so" to ""
+[51.932s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils
+[51.932s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/polynomial_traj.h
+[51.932s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/planning_visualization.h
+[51.932s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/include/traj_utils/traj_utils/plan_container.hpp
+[51.933s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/ament_index/resource_index/package_run_dependencies/traj_utils
+[51.933s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/ament_index/resource_index/parent_prefix_path/traj_utils
+[51.933s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/environment/ament_prefix_path.sh
+[51.933s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/environment/ament_prefix_path.dsv
+[51.934s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/environment/path.sh
+[51.934s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/environment/path.dsv
+[51.934s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/local_setup.bash
+[51.934s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/local_setup.sh
+[51.934s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/local_setup.zsh
+[51.935s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/local_setup.dsv
+[51.935s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/package.dsv
+[51.935s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/ament_index/resource_index/packages/traj_utils
+[51.935s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_cExport.cmake
+[51.935s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_cExport-release.cmake
+[51.935s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_typesupport_fastrtps_cExport.cmake
+[51.936s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_typesupport_fastrtps_cExport-release.cmake
+[51.936s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_cppExport.cmake
+[51.936s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_typesupport_fastrtps_cppExport.cmake
+[51.936s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_typesupport_fastrtps_cppExport-release.cmake
+[51.936s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_introspection_cExport.cmake
+[51.937s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_introspection_cExport-release.cmake
+[51.937s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_cExport.cmake
+[51.937s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_cExport-release.cmake
+[51.937s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_introspection_cppExport.cmake
+[51.937s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_introspection_cppExport-release.cmake
+[51.938s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_cppExport.cmake
+[51.938s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utils__rosidl_typesupport_cppExport-release.cmake
+[51.938s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_pyExport.cmake
+[51.938s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/export_traj_utils__rosidl_generator_pyExport-release.cmake
+[51.938s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/rosidl_cmake-extras.cmake
+[51.938s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/ament_cmake_export_dependencies-extras.cmake
+[51.939s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/ament_cmake_export_include_directories-extras.cmake
+[51.939s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/ament_cmake_export_libraries-extras.cmake
+[51.939s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/ament_cmake_export_targets-extras.cmake
+[51.940s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[51.940s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[51.940s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utilsConfig.cmake
+[51.940s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/cmake/traj_utilsConfig-version.cmake
+[51.940s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/traj_utils/share/traj_utils/package.xml
+[51.944s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/traj_utils' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/traj_utils

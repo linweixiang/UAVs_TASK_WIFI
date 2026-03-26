@@ -1,0 +1,24 @@
+[0.058s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/local_sensing': AMENT_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/local_sensing -- -j16 -l16
+[0.102s] [100%] Built target pcl_render_node
+[0.118s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/local_sensing' returned '0': AMENT_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/local_sensing -- -j16 -l16
+[0.119s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/local_sensing': AMENT_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/local_sensing
+[0.129s] -- Install configuration: "Release"
+[0.129s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/lib/local_sensing/pcl_render_node
+[0.129s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/config
+[0.129s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/config/camera.yaml
+[0.129s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/ament_index/resource_index/package_run_dependencies/local_sensing
+[0.129s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/ament_index/resource_index/parent_prefix_path/local_sensing
+[0.129s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/environment/ament_prefix_path.sh
+[0.129s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/environment/ament_prefix_path.dsv
+[0.129s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/environment/path.sh
+[0.129s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/environment/path.dsv
+[0.131s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/local_setup.bash
+[0.131s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/local_setup.sh
+[0.131s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/local_setup.zsh
+[0.131s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/local_setup.dsv
+[0.131s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/package.dsv
+[0.131s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/ament_index/resource_index/packages/local_sensing
+[0.131s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/cmake/local_sensingConfig.cmake
+[0.132s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/cmake/local_sensingConfig-version.cmake
+[0.132s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/local_sensing/share/local_sensing/package.xml
+[0.133s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/local_sensing' returned '0': AMENT_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/local_sensing

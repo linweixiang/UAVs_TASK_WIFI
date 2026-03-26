@@ -4,42 +4,42 @@ from launch.substitutions import LaunchConfiguration
 from launch_ros.actions import Node
 
 def generate_launch_description():
-    # 定义 LaunchConfiguration
-    drone_id = LaunchConfiguration('drone_id', default = 1)
-    
-    # 声明参数
-    drone_id_cmd = DeclareLaunchArgument(
+    # 1. 声明 drone_id 参数（默认值为字符串 '1'）
+    drone_id_arg = DeclareLaunchArgument(
         'drone_id',
-        default_value= drone_id,
+        default_value='1',  # ROS 2 launch 参数值应为字符串
         description='ID of the drone'
     )
+    drone_id = LaunchConfiguration('drone_id')
 
-    # 节点定义
+    # 2. 定义节点
     rosmsg_tcp_bridge_node = Node(
         package='rosmsg_tcp_bridge',
         executable='bridge_node',
-        name=['bridge_node_', drone_id],  # 动态生成节点名称
+        # 这里用列表拼接非常完美，最终会变成 bridge_node_1
+        name=['bridge_node_', drone_id],
         output='screen',
         parameters=[
             {'next_drone_ip': '127.0.0.1'},
             {'broadcast_ip': '127.0.0.255'},
-            {'drone_id': drone_id},
+            {'drone_id': drone_id},           
             {'odom_max_freq': 70.0}
         ],
         remappings=[
+            # 直接使用列表拼接！抛弃易错的 PythonExpression
+            # 最终结果: drone_1_planning/pos_cmd
             ('position_cmd', ['drone_', drone_id, '_planning/pos_cmd']),
-            ('planning/bspline', ['drone_', drone_id, '_planning/bspline']),
-            ('my_odom', '/vins_estimator/imu_propagate')
+            
+            # 注释掉的这一行如果需要放开，也是同样的改法
+            # ('planning/bspline', ['drone_', drone_id, '_planning/bspline']),
+            
+            # 最终结果: drone_1_planning/my_odom
+            ('my_odom', ['drone_', drone_id, '_planning/my_odom']) 
         ]
     )
 
-    # 定义 LaunchDescription
-    ld = LaunchDescription()
-
-    # 添加参数声明
-    ld.add_action(drone_id_cmd)
-
-    # 添加节点
-    ld.add_action(rosmsg_tcp_bridge_node)
-
-    return ld
+    # 3. 构建 LaunchDescription
+    return LaunchDescription([
+        drone_id_arg,
+        rosmsg_tcp_bridge_node,
+    ])

@@ -1,0 +1,34 @@
+[0.042s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control': AMENT_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/so3_control -- -j16 -l16
+[0.099s] [ 25%] Built target SO3Control
+[0.103s] [ 50%] Built target so3_control_component_node
+[0.106s] [ 75%] Built target control_example
+[0.147s] [100%] Built target so3_control_component
+[0.188s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control' returned '0': AMENT_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/so3_control -- -j16 -l16
+[0.189s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control': AMENT_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/so3_control
+[0.194s] -- Install configuration: "Release"
+[0.194s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib/so3_control/so3_control_component_node
+[0.194s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib/so3_control/control_example
+[0.194s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib/libso3_control_component.so
+[0.194s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config
+[0.194s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/gains_hummingbird.yaml
+[0.194s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/corrections_hummingbird.yaml
+[0.194s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/gains_pelican.yaml
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/gains.yaml
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/config/corrections_pelican.yaml
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/ament_index/resource_index/package_run_dependencies/so3_control
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/ament_index/resource_index/parent_prefix_path/so3_control
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/environment/ament_prefix_path.sh
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/environment/ament_prefix_path.dsv
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/environment/path.sh
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/environment/path.dsv
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/local_setup.bash
+[0.195s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/local_setup.sh
+[0.196s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/local_setup.zsh
+[0.196s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/local_setup.dsv
+[0.197s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/package.dsv
+[0.197s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/ament_index/resource_index/packages/so3_control
+[0.197s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/ament_index/resource_index/rclcpp_components/so3_control
+[0.197s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/cmake/so3_controlConfig.cmake
+[0.197s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/cmake/so3_controlConfig-version.cmake
+[0.197s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/so3_control/share/so3_control/package.xml
+[0.198s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/so3_control' returned '0': AMENT_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/so3_control

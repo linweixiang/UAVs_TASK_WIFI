@@ -1,0 +1,1 @@
+/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/launch/run_with_ctrl.launch.py

@@ -105,7 +105,8 @@ TEST(ConverterDouble, Equality) {
     nav_msgs::msg::Odometry odom_ = *pOdom;
 
     extract_odometry(pOdom, p, v, q, w);
-
+    
+    
     ASSERT_TRUE(v.isApprox(from_vector3_msg(pOdom->twist.twist.linear)));
     ASSERT_TRUE(w.isApprox(from_vector3_msg(pOdom->twist.twist.angular)));
     ASSERT_TRUE(p.isApprox(from_point_msg(pOdom->pose.pose.position)));

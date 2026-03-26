@@ -1,0 +1,31 @@
+[35m[1mConsolidate compiler generated dependencies of target px4ctrl_node[0m
+[ 16%] [32mBuilding CXX object CMakeFiles/px4ctrl_node.dir/src/px4ctrl_node.cpp.o[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/px4ctrl_node.dir/src/PX4CtrlFSM.cpp.o[0m
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:[m[K In member function ‘[01m[Kvoid PX4CtrlFSM::set_start_pose_for_takeoff_land(const Odom_Data_t&)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:484:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kodom[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  484 | void PX4CtrlFSM::set_start_pose_for_takeoff_land([01;35m[Kconst Odom_Data_t &odom[m[K)
+      |                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[ 50%] [32m[1mLinking CXX executable px4ctrl_node[0m
+[100%] Built target px4ctrl_node
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/lib/px4ctrl/px4ctrl_node
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/launch/run_ctrl.launch
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/launch/run_with_ctrl.launch.py
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/launch/thrust_calibrate.launch
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/config/ctrl_param_fpv.yaml
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/ament_index/resource_index/package_run_dependencies/px4ctrl
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/ament_index/resource_index/parent_prefix_path/px4ctrl
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/environment/path.sh
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/environment/path.dsv
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/local_setup.bash
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/local_setup.sh
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/local_setup.zsh
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/local_setup.dsv
+-- Symlinking: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.dsv
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/ament_index/resource_index/packages/px4ctrl
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/cmake/px4ctrlConfig.cmake
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/cmake/px4ctrlConfig-version.cmake
+-- Up-to-date symlink: /home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.xml

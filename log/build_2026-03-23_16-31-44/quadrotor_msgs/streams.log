@@ -1,0 +1,661 @@
+[0.031s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/quadrotor_msgs -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs
+[0.083s] -- The C compiler identification is GNU 11.4.0
+[0.155s] -- The CXX compiler identification is GNU 11.4.0
+[0.162s] -- Detecting C compiler ABI info
+[0.233s] -- Detecting C compiler ABI info - done
+[0.239s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.239s] -- Detecting C compile features
+[0.240s] -- Detecting C compile features - done
+[0.243s] -- Detecting CXX compiler ABI info
+[0.320s] -- Detecting CXX compiler ABI info - done
+[0.330s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.330s] -- Detecting CXX compile features
+[0.331s] -- Detecting CXX compile features - done
+[0.333s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.513s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.612s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.642s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.645s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.652s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.662s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.674s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.706s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[0.721s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[0.751s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.754s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.776s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.783s] -- Looking for pthread.h
+[0.853s] -- Looking for pthread.h - found
+[0.853s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.928s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.930s] -- Found Threads: TRUE  
+[0.976s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.434s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.965s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.207s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.235s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[2.237s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.276s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[2.276s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.276s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.276s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.310s] -- Found PythonExtra: .so  
+[2.435s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.464s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.466s] -- Configured cppcheck include dirs: /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/quadrotor_msgs/include
+[2.466s] -- Configured cppcheck exclude dirs and/or files: 
+[2.467s] -- Added test 'lint_cmake' to check CMake code style
+[2.469s] -- Added test 'uncrustify' to check C / C++ code style
+[2.469s] -- Configured uncrustify additional arguments: 
+[2.470s] -- Added test 'xmllint' to check XML markup files
+[2.474s] -- Configuring done
+[2.574s] -- Generating done
+[2.602s] -- Build files have been written to: /home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs
+[2.621s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/uav_simulator/Utils/quadrotor_msgs -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs
+[2.623s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs -- -j16 -l16
+[2.669s] [  0%] [34m[1mGenerating C code for ROS interfaces[0m
+[2.677s] [  1%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[2.686s] [  1%] Built target ament_cmake_python_copy_quadrotor_msgs
+[3.038s] running egg_info
+[3.039s] creating quadrotor_msgs.egg-info
+[3.039s] writing quadrotor_msgs.egg-info/PKG-INFO
+[3.040s] writing dependency_links to quadrotor_msgs.egg-info/dependency_links.txt
+[3.040s] writing top-level names to quadrotor_msgs.egg-info/top_level.txt
+[3.040s] writing manifest file 'quadrotor_msgs.egg-info/SOURCES.txt'
+[3.043s] reading manifest file 'quadrotor_msgs.egg-info/SOURCES.txt'
+[3.043s] writing manifest file 'quadrotor_msgs.egg-info/SOURCES.txt'
+[3.084s] [  1%] Built target ament_cmake_python_build_quadrotor_msgs_egg
+[4.975s] [  2%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/aux_command__functions.c.o[0m
+[4.982s] [  3%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/corrections__functions.c.o[0m
+[4.995s] [  3%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/position_command__functions.c.o[0m
+[4.997s] [  4%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/output_data__functions.c.o[0m
+[4.998s] [  3%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/gains__functions.c.o[0m
+[5.003s] [  5%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/ppr_output_data__functions.c.o[0m
+[5.003s] [  6%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/lqr_trajectory__functions.c.o[0m
+[5.009s] [  7%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/serial__functions.c.o[0m
+[5.025s] [  8%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/so3_command__functions.c.o[0m
+[5.026s] [  8%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/trpy_command__functions.c.o[0m
+[5.026s] [  9%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/polynomial_trajectory__functions.c.o[0m
+[5.026s] [  8%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/odometry__functions.c.o[0m
+[5.026s] [ 10%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/status_data__functions.c.o[0m
+[5.058s] [ 11%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/px4ctrl_debug__functions.c.o[0m
+[5.062s] [ 11%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_c.dir/rosidl_generator_c/quadrotor_msgs/msg/detail/takeoff_land__functions.c.o[0m
+[5.234s] [ 12%] [32m[1mLinking C shared library libquadrotor_msgs__rosidl_generator_c.so[0m
+[5.354s] [ 12%] Built target quadrotor_msgs__rosidl_generator_c
+[5.376s] [ 13%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[5.386s] [ 14%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[5.391s] [ 14%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[6.362s] [ 14%] Built target quadrotor_msgs__cpp
+[6.403s] [ 15%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[6.409s] [ 16%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[6.426s] [ 17%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[8.826s] [ 17%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/aux_command__type_support.cpp.o[0m
+[8.833s] [ 18%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/corrections__type_support.cpp.o[0m
+[8.833s] [ 19%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/output_data__type_support.cpp.o[0m
+[8.849s] [ 19%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/lqr_trajectory__type_support.cpp.o[0m
+[8.853s] [ 20%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/gains__type_support.cpp.o[0m
+[8.859s] [ 21%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/serial__type_support.cpp.o[0m
+[8.862s] [ 22%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/ppr_output_data__type_support.cpp.o[0m
+[8.867s] [ 22%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/position_command__type_support.cpp.o[0m
+[8.877s] [ 23%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/so3_command__type_support.cpp.o[0m
+[8.882s] [ 24%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/status_data__type_support.cpp.o[0m
+[8.898s] [ 24%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/trpy_command__type_support.cpp.o[0m
+[8.956s] [ 25%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/odometry__type_support.cpp.o[0m
+[8.974s] [ 25%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/px4ctrl_debug__type_support.cpp.o[0m
+[8.981s] [ 26%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/polynomial_trajectory__type_support.cpp.o[0m
+[8.982s] [ 27%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/quadrotor_msgs/msg/takeoff_land__type_support.cpp.o[0m
+[9.095s] [ 28%] [32m[1mLinking CXX shared library libquadrotor_msgs__rosidl_typesupport_c.so[0m
+[9.281s] [ 28%] Built target quadrotor_msgs__rosidl_typesupport_c
+[10.623s] [ 29%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/corrections__type_support_c.cpp.o[0m
+[10.624s] [ 30%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/aux_command__type_support_c.cpp.o[0m
+[10.631s] [ 30%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/gains__type_support_c.cpp.o[0m
+[10.633s] [ 30%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/position_command__type_support_c.cpp.o[0m
+[10.644s] [ 31%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/lqr_trajectory__type_support_c.cpp.o[0m
+[10.645s] [ 32%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/output_data__type_support_c.cpp.o[0m
+[10.646s] [ 33%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/ppr_output_data__type_support_c.cpp.o[0m
+[10.653s] [ 33%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/so3_command__type_support_c.cpp.o[0m
+[10.659s] [ 34%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/serial__type_support_c.cpp.o[0m
+[10.668s] [ 35%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/status_data__type_support_c.cpp.o[0m
+[10.676s] [ 36%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/trpy_command__type_support_c.cpp.o[0m
+[10.681s] [ 36%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/odometry__type_support_c.cpp.o[0m
+[11.545s] [ 37%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/polynomial_trajectory__type_support_c.cpp.o[0m
+[11.695s] [ 38%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/px4ctrl_debug__type_support_c.cpp.o[0m
+[11.703s] [ 38%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/aux_command__type_support.c.o[0m
+[11.709s] [ 39%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/corrections__type_support.c.o[0m
+[11.745s] [ 39%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/aux_command__type_support.cpp.o[0m
+[11.807s] [ 40%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/corrections__type_support.cpp.o[0m
+[11.824s] [ 41%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/gains__type_support.c.o[0m
+[11.859s] [ 42%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/gains__type_support.cpp.o[0m
+[11.860s] [ 42%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/lqr_trajectory__type_support.c.o[0m
+[11.926s] [ 42%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/quadrotor_msgs/msg/detail/takeoff_land__type_support_c.cpp.o[0m
+[11.982s] [ 43%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/output_data__type_support.c.o[0m
+[11.984s] [ 43%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/lqr_trajectory__type_support.cpp.o[0m
+[12.101s] [ 44%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/position_command__type_support.c.o[0m
+[12.105s] [ 44%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/ppr_output_data__type_support.c.o[0m
+[12.159s] [ 45%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/serial__type_support.c.o[0m
+[12.163s] [ 46%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/output_data__type_support.cpp.o[0m
+[12.191s] [ 46%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/aux_command__type_support.cpp.o[0m
+[12.202s] [ 47%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/corrections__type_support.cpp.o[0m
+[12.217s] [ 48%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/gains__type_support.cpp.o[0m
+[12.264s] [ 49%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/so3_command__type_support.c.o[0m
+[12.276s] [ 49%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/lqr_trajectory__type_support.cpp.o[0m
+[12.302s] [ 50%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/position_command__type_support.cpp.o[0m
+[12.305s] [ 50%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/status_data__type_support.c.o[0m
+[12.431s] [ 51%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/trpy_command__type_support.c.o[0m
+[12.432s] [ 51%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/ppr_output_data__type_support.cpp.o[0m
+[12.497s] [ 52%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/output_data__type_support.cpp.o[0m
+[12.564s] [ 54%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/odometry__type_support.c.o[0m
+[12.566s] [ 54%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/position_command__type_support.cpp.o[0m
+[12.589s] [ 55%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/so3_command__type_support.cpp.o[0m
+[12.592s] [ 56%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/serial__type_support.cpp.o[0m
+[12.670s] [ 57%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/polynomial_trajectory__type_support.c.o[0m
+[12.798s] [ 57%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/ppr_output_data__type_support.cpp.o[0m
+[12.827s] [ 57%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/px4ctrl_debug__type_support.c.o[0m
+[12.869s] [ 58%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/quadrotor_msgs/msg/detail/takeoff_land__type_support.c.o[0m
+[12.923s] [ 58%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/status_data__type_support.cpp.o[0m
+[12.982s] [ 59%] [32m[1mLinking CXX shared library libquadrotor_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[12.992s] [ 60%] [32m[1mLinking C shared library libquadrotor_msgs__rosidl_typesupport_introspection_c.so[0m
+[13.009s] [ 61%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/serial__type_support.cpp.o[0m
+[13.011s] [ 62%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/so3_command__type_support.cpp.o[0m
+[13.036s] [ 63%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/trpy_command__type_support.cpp.o[0m
+[13.089s] [ 63%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/status_data__type_support.cpp.o[0m
+[13.117s] [ 63%] Built target quadrotor_msgs__rosidl_typesupport_introspection_c
+[13.140s] [ 64%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/trpy_command__type_support.cpp.o[0m
+[13.218s] [ 65%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/aux_command__type_support.cpp.o[0m
+[13.219s] [ 65%] Built target quadrotor_msgs__rosidl_typesupport_fastrtps_c
+[13.237s] [ 66%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/odometry__type_support.cpp.o[0m
+[13.288s] [ 67%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/odometry__type_support.cpp.o[0m
+[13.313s] [ 67%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/polynomial_trajectory__type_support.cpp.o[0m
+[13.402s] [ 68%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/px4ctrl_debug__type_support.cpp.o[0m
+[13.419s] [ 69%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/quadrotor_msgs/msg/takeoff_land__type_support.cpp.o[0m
+[13.536s] [ 69%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/polynomial_trajectory__type_support.cpp.o[0m
+[13.578s] [ 69%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/corrections__type_support.cpp.o[0m
+[13.616s] [ 70%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/gains__type_support.cpp.o[0m
+[13.772s] [ 71%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/px4ctrl_debug__type_support.cpp.o[0m
+[13.929s] [ 72%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/quadrotor_msgs/msg/detail/takeoff_land__type_support.cpp.o[0m
+[13.936s] [ 73%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/lqr_trajectory__type_support.cpp.o[0m
+[13.999s] [ 74%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/output_data__type_support.cpp.o[0m
+[14.003s] [ 74%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/position_command__type_support.cpp.o[0m
+[14.080s] [ 75%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/ppr_output_data__type_support.cpp.o[0m
+[14.113s] [ 76%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/serial__type_support.cpp.o[0m
+[14.177s] [ 76%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/so3_command__type_support.cpp.o[0m
+[14.196s] [ 77%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/status_data__type_support.cpp.o[0m
+[14.334s] [ 78%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/trpy_command__type_support.cpp.o[0m
+[14.369s] [ 79%] [32m[1mLinking CXX shared library libquadrotor_msgs__rosidl_typesupport_cpp.so[0m
+[14.385s] [ 79%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/odometry__type_support.cpp.o[0m
+[14.406s] [ 80%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/polynomial_trajectory__type_support.cpp.o[0m
+[14.539s] [ 80%] Built target quadrotor_msgs__rosidl_typesupport_cpp
+[14.593s] [ 81%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/px4ctrl_debug__type_support.cpp.o[0m
+[14.614s] [ 81%] [32mBuilding CXX object CMakeFiles/decode_msgs.dir/src/decode_msgs.cpp.o[0m
+[14.768s] [ 81%] [32mBuilding CXX object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/quadrotor_msgs/msg/detail/dds_fastrtps/takeoff_land__type_support.cpp.o[0m
+[14.876s] [ 82%] [32mBuilding CXX object CMakeFiles/encode_msgs.dir/src/encode_msgs.cpp.o[0m
+[15.138s] [ 83%] [32m[1mLinking CXX shared library libquadrotor_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[15.340s] [ 83%] Built target quadrotor_msgs__rosidl_typesupport_introspection_cpp
+[16.162s] [ 84%] [32m[1mLinking CXX shared library libquadrotor_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[16.435s] [ 84%] Built target quadrotor_msgs__rosidl_typesupport_fastrtps_cpp
+[16.482s] [ 84%] Built target quadrotor_msgs
+[16.521s] [ 84%] [32m[1mLinking CXX shared library libencode_msgs.so[0m
+[16.545s] [ 85%] [34m[1mGenerating Python code for ROS interfaces[0m
+[16.833s] [ 85%] Built target encode_msgs
+[17.870s] [ 86%] [32m[1mLinking CXX shared library libdecode_msgs.so[0m
+[18.202s] [ 86%] Built target decode_msgs
+[21.425s] [ 86%] Built target quadrotor_msgs__py
+[21.454s] [ 87%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_corrections_s.c.o[0m
+[21.458s] [ 88%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_aux_command_s.c.o[0m
+[21.466s] [ 88%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_gains_s.c.o[0m
+[21.467s] [ 89%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_serial_s.c.o[0m
+[21.468s] [ 90%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_lqr_trajectory_s.c.o[0m
+[21.468s] [ 90%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_position_command_s.c.o[0m
+[21.471s] [ 91%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_output_data_s.c.o[0m
+[21.473s] [ 91%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_so3_command_s.c.o[0m
+[21.475s] [ 92%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_ppr_output_data_s.c.o[0m
+[21.483s] [ 93%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_status_data_s.c.o[0m
+[21.484s] [ 94%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_polynomial_trajectory_s.c.o[0m
+[21.490s] [ 95%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_trpy_command_s.c.o[0m
+[21.492s] [ 95%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_odometry_s.c.o[0m
+[21.499s] [ 96%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_px4ctrl_debug_s.c.o[0m
+[21.500s] [ 96%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_generator_py.dir/rosidl_generator_py/quadrotor_msgs/msg/_takeoff_land_s.c.o[0m
+[22.350s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/quadrotor_msgs/libquadrotor_msgs__rosidl_generator_py.so[0m
+[22.487s] [ 97%] Built target quadrotor_msgs__rosidl_generator_py
+[22.599s] [ 97%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/quadrotor_msgs/_quadrotor_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[22.603s] [ 98%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/quadrotor_msgs/_quadrotor_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[22.632s] [ 98%] [32mBuilding C object CMakeFiles/quadrotor_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/quadrotor_msgs/_quadrotor_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[22.928s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[22.940s] [ 99%] [32m[1mLinking C shared library rosidl_generator_py/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[22.966s] [100%] [32m[1mLinking C shared library rosidl_generator_py/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[23.011s] [100%] Built target quadrotor_msgs__rosidl_typesupport_fastrtps_c__pyext
+[23.028s] [100%] Built target quadrotor_msgs__rosidl_typesupport_introspection_c__pyext
+[23.062s] [100%] Built target quadrotor_msgs__rosidl_typesupport_c__pyext
+[23.103s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs -- -j16 -l16
+[23.163s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs
+[23.191s] -- Install configuration: ""
+[23.191s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/ament_index/resource_index/rosidl_interfaces/quadrotor_msgs
+[23.201s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs
+[23.201s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg
+[23.201s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/so3_command.h
+[23.224s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/rosidl_generator_c__visibility_control.h
+[23.225s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/polynomial_trajectory.h
+[23.228s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/status_data.h
+[23.249s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/odometry.h
+[23.249s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/ppr_output_data.h
+[23.259s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/px4ctrl_debug.h
+[23.259s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/position_command.h
+[23.276s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/lqr_trajectory.h
+[23.297s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/gains.h
+[23.320s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/trpy_command.h
+[23.321s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail
+[23.321s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__type_support.h
+[23.321s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__struct.h
+[23.321s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__struct.h
+[23.321s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__functions.c
+[23.329s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__functions.c
+[23.330s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__struct.h
+[23.332s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__struct.h
+[23.332s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__type_support.h
+[23.333s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__type_support.h
+[23.333s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__type_support.h
+[23.333s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__functions.c
+[23.346s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__functions.c
+[23.362s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__type_support.h
+[23.363s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__struct.h
+[23.365s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__functions.h
+[23.365s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__functions.c
+[23.365s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__type_support.h
+[23.366s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__functions.c
+[23.385s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__struct.h
+[23.385s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__functions.c
+[23.396s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__struct.h
+[23.396s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__functions.c
+[23.396s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__struct.h
+[23.397s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__functions.h
+[23.397s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__struct.h
+[23.397s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__functions.h
+[23.397s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__functions.h
+[23.397s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__functions.h
+[23.397s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__type_support.h
+[23.397s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__functions.h
+[23.397s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__functions.c
+[23.407s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__functions.c
+[23.407s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__functions.h
+[23.407s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__struct.h
+[23.407s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__functions.c
+[23.427s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__functions.h
+[23.427s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__functions.c
+[23.427s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__functions.c
+[23.434s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__functions.h
+[23.434s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__type_support.h
+[23.434s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__functions.h
+[23.434s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__struct.h
+[23.434s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__type_support.h
+[23.434s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__functions.h
+[23.434s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__functions.h
+[23.434s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__functions.h
+[23.435s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__type_support.h
+[23.435s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__struct.h
+[23.437s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__type_support.h
+[23.437s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__type_support.h
+[23.437s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__struct.h
+[23.438s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__functions.h
+[23.439s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__struct.h
+[23.439s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__functions.c
+[23.439s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__functions.c
+[23.439s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__type_support.h
+[23.439s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__functions.h
+[23.439s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__type_support.h
+[23.439s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__struct.h
+[23.439s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__type_support.h
+[23.439s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/corrections.h
+[23.462s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/aux_command.h
+[23.482s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/takeoff_land.h
+[23.482s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/output_data.h
+[23.493s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/serial.h
+[23.496s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/environment/library_path.sh
+[23.511s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/environment/library_path.dsv
+[23.535s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_generator_c.so
+[23.535s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_generator_c.so" to ""
+[23.535s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs
+[23.535s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg
+[23.535s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[23.536s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__rosidl_typesupport_fastrtps_c.h
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__rosidl_typesupport_fastrtps_c.h
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__rosidl_typesupport_fastrtps_c.h
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__rosidl_typesupport_fastrtps_c.h
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__rosidl_typesupport_fastrtps_c.h
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__rosidl_typesupport_fastrtps_c.h
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__rosidl_typesupport_fastrtps_c.h
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__rosidl_typesupport_fastrtps_c.h
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__rosidl_typesupport_fastrtps_c.h
+[23.536s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__rosidl_typesupport_fastrtps_c.h
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__rosidl_typesupport_fastrtps_c.h
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__rosidl_typesupport_fastrtps_c.h
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__rosidl_typesupport_fastrtps_c.h
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__rosidl_typesupport_fastrtps_c.h
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__rosidl_typesupport_fastrtps_c.h
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_fastrtps_c.so
+[23.537s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[23.537s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs
+[23.537s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/takeoff_land.hpp
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/lqr_trajectory.hpp
+[23.537s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/polynomial_trajectory.hpp
+[23.538s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/trpy_command.hpp
+[23.538s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/output_data.hpp
+[23.541s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/corrections.hpp
+[23.546s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/so3_command.hpp
+[23.546s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/px4ctrl_debug.hpp
+[23.546s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/position_command.hpp
+[23.579s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/serial.hpp
+[23.579s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/status_data.hpp
+[23.579s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail
+[23.579s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__struct.hpp
+[23.579s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__traits.hpp
+[23.582s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__struct.hpp
+[23.583s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__struct.hpp
+[23.597s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__builder.hpp
+[23.597s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__type_support.hpp
+[23.602s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__builder.hpp
+[23.604s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__builder.hpp
+[23.626s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__builder.hpp
+[23.626s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__type_support.hpp
+[23.627s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__type_support.hpp
+[23.627s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__type_support.hpp
+[23.627s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__struct.hpp
+[23.628s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__type_support.hpp
+[23.629s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__builder.hpp
+[23.629s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__type_support.hpp
+[23.633s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__traits.hpp
+[23.640s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__traits.hpp
+[23.641s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__type_support.hpp
+[23.641s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__traits.hpp
+[23.641s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__traits.hpp
+[23.652s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__struct.hpp
+[23.653s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__traits.hpp
+[23.653s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__struct.hpp
+[23.653s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__type_support.hpp
+[23.670s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__builder.hpp
+[23.671s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__struct.hpp
+[23.671s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__traits.hpp
+[23.672s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__struct.hpp
+[23.676s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__builder.hpp
+[23.693s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__type_support.hpp
+[23.694s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__struct.hpp
+[23.695s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__type_support.hpp
+[23.714s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__struct.hpp
+[23.715s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__struct.hpp
+[23.715s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__traits.hpp
+[23.715s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__traits.hpp
+[23.717s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__type_support.hpp
+[23.717s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__builder.hpp
+[23.717s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__traits.hpp
+[23.717s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__struct.hpp
+[23.717s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__type_support.hpp
+[23.717s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__traits.hpp
+[23.730s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__type_support.hpp
+[23.731s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__builder.hpp
+[23.731s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__traits.hpp
+[23.732s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__builder.hpp
+[23.733s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__builder.hpp
+[23.733s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__struct.hpp
+[23.733s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__struct.hpp
+[23.735s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__traits.hpp
+[23.735s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__builder.hpp
+[23.738s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__type_support.hpp
+[23.738s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__traits.hpp
+[23.740s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__builder.hpp
+[23.741s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__builder.hpp
+[23.741s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__traits.hpp
+[23.741s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__struct.hpp
+[23.741s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__builder.hpp
+[23.742s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__type_support.hpp
+[23.744s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/odometry.hpp
+[23.744s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/aux_command.hpp
+[23.746s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/ppr_output_data.hpp
+[23.746s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/gains.hpp
+[23.747s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs
+[23.747s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg
+[23.747s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail
+[23.748s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__rosidl_typesupport_fastrtps_cpp.hpp
+[23.748s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__rosidl_typesupport_fastrtps_cpp.hpp
+[23.748s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__rosidl_typesupport_fastrtps_cpp.hpp
+[23.748s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__rosidl_typesupport_fastrtps_cpp.hpp
+[23.748s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[23.749s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__rosidl_typesupport_fastrtps_cpp.hpp
+[23.750s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__rosidl_typesupport_fastrtps_cpp.hpp
+[23.750s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__rosidl_typesupport_fastrtps_cpp.hpp
+[23.752s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__rosidl_typesupport_fastrtps_cpp.hpp
+[23.752s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/dds_fastrtps
+[23.752s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__rosidl_typesupport_fastrtps_cpp.hpp
+[23.752s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__rosidl_typesupport_fastrtps_cpp.hpp
+[23.753s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__rosidl_typesupport_fastrtps_cpp.hpp
+[23.753s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__rosidl_typesupport_fastrtps_cpp.hpp
+[23.753s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__rosidl_typesupport_fastrtps_cpp.hpp
+[23.753s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__rosidl_typesupport_fastrtps_cpp.hpp
+[23.753s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[23.753s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_fastrtps_cpp.so
+[23.753s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[23.753s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs
+[23.753s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg
+[23.753s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[23.753s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail
+[23.753s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__type_support.c
+[23.753s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__type_support.c
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__type_support.c
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__rosidl_typesupport_introspection_c.h
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__rosidl_typesupport_introspection_c.h
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__type_support.c
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__rosidl_typesupport_introspection_c.h
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__type_support.c
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__type_support.c
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__rosidl_typesupport_introspection_c.h
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__type_support.c
+[23.754s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__rosidl_typesupport_introspection_c.h
+[23.757s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__type_support.c
+[23.757s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__type_support.c
+[23.758s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__type_support.c
+[23.758s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__type_support.c
+[23.758s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__type_support.c
+[23.758s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__rosidl_typesupport_introspection_c.h
+[23.758s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__type_support.c
+[23.758s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__rosidl_typesupport_introspection_c.h
+[23.758s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__type_support.c
+[23.758s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__rosidl_typesupport_introspection_c.h
+[23.759s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__rosidl_typesupport_introspection_c.h
+[23.759s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__type_support.c
+[23.759s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__rosidl_typesupport_introspection_c.h
+[23.760s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__rosidl_typesupport_introspection_c.h
+[23.760s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__rosidl_typesupport_introspection_c.h
+[23.760s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__rosidl_typesupport_introspection_c.h
+[23.760s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__rosidl_typesupport_introspection_c.h
+[23.761s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__rosidl_typesupport_introspection_c.h
+[23.761s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_introspection_c.so
+[23.762s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_introspection_c.so" to ""
+[23.763s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_c.so
+[23.763s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_c.so" to ""
+[23.764s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs
+[23.764s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg
+[23.764s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail
+[23.764s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__rosidl_typesupport_introspection_cpp.hpp
+[23.765s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__type_support.cpp
+[23.765s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__type_support.cpp
+[23.765s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__type_support.cpp
+[23.765s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__type_support.cpp
+[23.765s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__rosidl_typesupport_introspection_cpp.hpp
+[23.765s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/ppr_output_data__rosidl_typesupport_introspection_cpp.hpp
+[23.767s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__type_support.cpp
+[23.770s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/takeoff_land__rosidl_typesupport_introspection_cpp.hpp
+[23.770s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[23.770s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/status_data__type_support.cpp
+[23.770s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__type_support.cpp
+[23.770s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__type_support.cpp
+[23.770s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__type_support.cpp
+[23.770s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/aux_command__rosidl_typesupport_introspection_cpp.hpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__rosidl_typesupport_introspection_cpp.hpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/serial__rosidl_typesupport_introspection_cpp.hpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__type_support.cpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/gains__rosidl_typesupport_introspection_cpp.hpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/lqr_trajectory__rosidl_typesupport_introspection_cpp.hpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__rosidl_typesupport_introspection_cpp.hpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/position_command__type_support.cpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__type_support.cpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/trpy_command__rosidl_typesupport_introspection_cpp.hpp
+[23.771s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/so3_command__type_support.cpp
+[23.772s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/corrections__rosidl_typesupport_introspection_cpp.hpp
+[23.772s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/output_data__rosidl_typesupport_introspection_cpp.hpp
+[23.772s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/px4ctrl_debug__type_support.cpp
+[23.772s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/polynomial_trajectory__type_support.cpp
+[23.772s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/include/quadrotor_msgs/quadrotor_msgs/msg/detail/odometry__rosidl_typesupport_introspection_cpp.hpp
+[23.772s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_introspection_cpp.so
+[23.772s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[23.772s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_cpp.so
+[23.772s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_typesupport_cpp.so" to ""
+[23.772s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/environment/pythonpath.sh
+[23.773s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/environment/pythonpath.dsv
+[23.781s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs-0.0.0-py3.10.egg-info
+[23.781s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[23.783s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[23.792s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[23.793s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[23.793s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs
+[23.793s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/libquadrotor_msgs__rosidl_generator_py.so
+[23.793s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[23.793s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/__init__.py
+[23.793s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/_quadrotor_msgs_s.ep.rosidl_typesupport_c.c
+[23.793s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg
+[23.793s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_aux_command.py
+[23.793s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_px4ctrl_debug.py
+[23.794s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_gains.py
+[23.794s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_so3_command.py
+[23.794s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_aux_command_s.c
+[23.794s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_takeoff_land.py
+[23.795s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_status_data_s.c
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_odometry.py
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_output_data_s.c
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_output_data.py
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_position_command.py
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_position_command_s.c
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/__init__.py
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_takeoff_land_s.c
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_serial_s.c
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_gains_s.c
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_trpy_command.py
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_so3_command_s.c
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_odometry_s.c
+[23.796s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_trpy_command_s.c
+[23.797s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_polynomial_trajectory_s.c
+[23.797s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_corrections.py
+[23.797s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_ppr_output_data.py
+[23.797s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_serial.py
+[23.797s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_polynomial_trajectory.py
+[23.797s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_lqr_trajectory.py
+[23.797s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_ppr_output_data_s.c
+[23.797s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_lqr_trajectory_s.c
+[23.799s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_corrections_s.c
+[23.800s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_status_data.py
+[23.801s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_px4ctrl_debug_s.c
+[23.802s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[23.802s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/_quadrotor_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[23.802s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[23.802s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/_quadrotor_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[24.245s] Listing '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs'...
+[24.245s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/__init__.py'...
+[24.245s] Listing '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg'...
+[24.245s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/__init__.py'...
+[24.245s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_aux_command.py'...
+[24.245s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_corrections.py'...
+[24.245s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_gains.py'...
+[24.245s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_lqr_trajectory.py'...
+[24.245s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_odometry.py'...
+[24.245s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_output_data.py'...
+[24.246s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_polynomial_trajectory.py'...
+[24.246s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_position_command.py'...
+[24.246s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_ppr_output_data.py'...
+[24.246s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_px4ctrl_debug.py'...
+[24.248s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_serial.py'...
+[24.248s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_so3_command.py'...
+[24.248s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_status_data.py'...
+[24.248s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_takeoff_land.py'...
+[24.248s] Compiling '/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/msg/_trpy_command.py'...
+[24.259s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[24.259s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[24.259s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[24.261s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[24.261s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[24.261s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages/quadrotor_msgs/quadrotor_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[24.261s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_generator_py.so
+[24.262s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libquadrotor_msgs__rosidl_generator_py.so" to ""
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/AuxCommand.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Corrections.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Gains.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/LQRTrajectory.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/OutputData.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/PositionCommand.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/PPROutputData.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Serial.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/SO3Command.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/StatusData.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/TRPYCommand.idl
+[24.265s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Odometry.idl
+[24.266s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/PolynomialTrajectory.idl
+[24.266s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Px4ctrlDebug.idl
+[24.266s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/TakeoffLand.idl
+[24.266s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/AuxCommand.msg
+[24.271s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Corrections.msg
+[24.284s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Gains.msg
+[24.296s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/LQRTrajectory.msg
+[24.301s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/OutputData.msg
+[24.306s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/PositionCommand.msg
+[24.317s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/PPROutputData.msg
+[24.332s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Serial.msg
+[24.333s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/SO3Command.msg
+[24.349s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/StatusData.msg
+[24.358s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/TRPYCommand.msg
+[24.358s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Odometry.msg
+[24.364s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/PolynomialTrajectory.msg
+[24.373s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/Px4ctrlDebug.msg
+[24.384s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/msg/TakeoffLand.msg
+[24.387s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libdecode_msgs.so
+[24.388s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libdecode_msgs.so" to ""
+[24.388s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libencode_msgs.so
+[24.388s] -- Set runtime path of "/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib/libencode_msgs.so" to ""
+[24.388s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/ament_index/resource_index/package_run_dependencies/quadrotor_msgs
+[24.400s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/ament_index/resource_index/parent_prefix_path/quadrotor_msgs
+[24.410s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/environment/ament_prefix_path.sh
+[24.410s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/environment/ament_prefix_path.dsv
+[24.422s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/environment/path.sh
+[24.422s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/environment/path.dsv
+[24.434s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/local_setup.bash
+[24.443s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/local_setup.sh
+[24.452s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/local_setup.zsh
+[24.453s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/local_setup.dsv
+[24.453s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/package.dsv
+[24.454s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/ament_index/resource_index/packages/quadrotor_msgs
+[24.454s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/export_quadrotor_msgs__rosidl_generator_cExport.cmake
+[24.456s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/export_quadrotor_msgs__rosidl_generator_cExport-noconfig.cmake
+[24.456s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/export_quadrotor_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[24.457s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/export_quadrotor_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[24.457s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/export_quadrotor_msgs__rosidl_generator_cppExport.cmake
+[24.457s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/export_quadrotor_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[24.458s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/export_quadrotor_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[24.458s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgs__rosidl_typesupport_introspection_cExport.cmake
+[24.459s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[24.459s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgs__rosidl_typesupport_cExport.cmake
+[24.459s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[24.462s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[24.463s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[24.463s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgs__rosidl_typesupport_cppExport.cmake
+[24.463s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[24.463s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/export_quadrotor_msgs__rosidl_generator_pyExport.cmake
+[24.463s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/export_quadrotor_msgs__rosidl_generator_pyExport-noconfig.cmake
+[24.463s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/rosidl_cmake-extras.cmake
+[24.463s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[24.464s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[24.464s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[24.464s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[24.465s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[24.466s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[24.466s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgsConfig.cmake
+[24.467s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/cmake/quadrotor_msgsConfig-version.cmake
+[24.468s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/share/quadrotor_msgs/package.xml
+[24.480s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/quadrotor_msgs

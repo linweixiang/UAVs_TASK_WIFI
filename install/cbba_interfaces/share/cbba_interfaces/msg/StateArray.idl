@@ -1,0 +1,15 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from cbba_interfaces/msg/StateArray.msg
+// generated code does not contain a copyright notice
+
+#include "cbba_interfaces/msg/State.idl"
+
+module cbba_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "无人机的状态信息")
+    struct StateArray {
+      sequence<cbba_interfaces::msg::State> states;
+    };
+  };
+};

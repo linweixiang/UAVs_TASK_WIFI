@@ -31,8 +31,22 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/TRPYCommand.msg"
   "msg/Odometry.msg"
   "msg/PolynomialTrajectory.msg"
+  "msg/Px4ctrlDebug.msg"
+  "msg/TakeoffLand.msg"
   DEPENDENCIES geometry_msgs nav_msgs std_msgs rclcpp
 )
+#  GoalSet.msg
+#   OptimalTimeAllocator.msg
+#   TrajectoryMatrix.msg
+#   ReplanCheck.msg
+#   SpatialTemporalTrajectory.msg
+#   Bspline.msg
+#   SwarmCommand.msg
+#   Replan.msg
+#   SwarmOdometry.msg
+ #  SwarmInfo.msg
+#   Px4ctrlDebug.msg
+#   TakeoffLand.msg
 
 # 将该包对应的依赖导出，其他包在调用是会自动依赖
 ament_export_dependencies(rosidl_default_runtime geometry_msgs nav_msgs std_msgs rclcpp) 

@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from cbba_interfaces/msg/CBBATaskBid.msg
+// generated code does not contain a copyright notice
+
+
+module cbba_interfaces {
+  module msg {
+    struct CBBATaskBid {
+      @verbatim (language="comment", text=
+        "任务id")
+      int32 task_id;
+
+      @verbatim (language="comment", text=
+        "任务获胜者id")
+      sequence<int32> zj;
+
+      @verbatim (language="comment", text=
+        "获胜者出价，和zj一一对应")
+      sequence<double> yj;
+
+      @verbatim (language="comment", text=
+        "获胜者的任务执行时间")
+      sequence<double> dtj;
+    };
+  };
+};

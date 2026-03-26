@@ -1,0 +1,29 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from cbba_interfaces/msg/CBBAResult.msg
+// generated code does not contain a copyright notice
+
+#include "cbba_interfaces/msg/CBBATaskBid.idl"
+
+module cbba_interfaces {
+  module msg {
+    @verbatim (language="comment", text=
+      "发送者的身份信息")
+    struct CBBAResult {
+      @verbatim (language="comment", text=
+        "无人机ID")
+      int32 agent_id;
+
+      @verbatim (language="comment", text=
+        "算法是否收敛")
+      boolean is_converge;
+
+      @verbatim (language="comment", text=
+        "任务分配结果")
+      sequence<cbba_interfaces::msg::CBBATaskBid> task_bid_list;
+
+      @verbatim (language="comment", text=
+        "按执行顺序排序的任务执行队列")
+      sequence<int32> pi;
+    };
+  };
+};

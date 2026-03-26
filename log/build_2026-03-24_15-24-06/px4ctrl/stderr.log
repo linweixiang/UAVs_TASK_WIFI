@@ -1,0 +1,15 @@
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:[m[K In member function ‘[01m[Kvoid PX4CtrlFSM::process()[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:29:9:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kif[m[K’
+   29 |         [01;31m[Kif[m[K (rc_data.enter_hover_mode) // Try to jump to AUTO_HOVER
+      |         [01;31m[K^~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:54:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kelse[m[K’ without a previous ‘[01m[Kif[m[K’
+   54 |         [01;31m[Kelse[m[K if (param.takeoff_land.enable && takeoff_land_data.triggered && takeoff_land_data.takeoff_land_cmd == quadrotor_msgs::msg::TakeoffLand::TAKEOFF) // Try to jump to AUTO_TAKEOFF
+      |         [01;31m[K^~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:[m[K In member function ‘[01m[Kvoid PX4CtrlFSM::set_start_pose_for_takeoff_land(const Odom_Data_t&)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:485:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kodom[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  485 | void PX4CtrlFSM::set_start_pose_for_takeoff_land([01;35m[Kconst Odom_Data_t &odom[m[K)
+      |                                                  [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~[m[K
+gmake[2]: *** [CMakeFiles/px4ctrl_node.dir/build.make:104：CMakeFiles/px4ctrl_node.dir/src/PX4CtrlFSM.cpp.o] 错误 1
+gmake[2]: *** 正在等待未完成的任务....
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/px4ctrl_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

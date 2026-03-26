@@ -1,0 +1,31 @@
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:[m[K In member function ‘[01m[Kvoid State_Data_t::feed(std::shared_ptr<const px4_msgs::msg::VehicleStatus_<std::allocator<void> > >, rclcpp::Node::SharedPtr)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:228:114:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  228 | void State_Data_t::feed(const std::shared_ptr<const px4_msgs::msg::VehicleStatus>  pMsg, [01;35m[Krclcpp::Node::SharedPtr node[m[K)
+      |                                                                                          [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:[m[K In member function ‘[01m[Kvoid ExtendedState_Data_t::feed(std::shared_ptr<const px4_msgs::msg::VehicleLandDetected_<std::allocator<void> > >, rclcpp::Node::SharedPtr)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:237:127:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  237 | void ExtendedState_Data_t::feed(const std::shared_ptr<const px4_msgs::msg::VehicleLandDetected> pMsg, [01;35m[Krclcpp::Node::SharedPtr node[m[K) //
+      |                                                                                                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:[m[K In member function ‘[01m[Kvoid Command_Data_srv::feed(std::shared_ptr<const px4_msgs::msg::VehicleCommandAck_<std::allocator<void> > >, rclcpp::Node::SharedPtr)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/input.cpp:283:121:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Knode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  283 | void Command_Data_srv::feed(const std::shared_ptr<const px4_msgs::msg::VehicleCommandAck> pMsg, [01;35m[Krclcpp::Node::SharedPtr node[m[K)
+      |                                                                                                 [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:[m[K In member function ‘[01m[Kvoid PX4CtrlFSM::set_start_pose_for_takeoff_land(const Odom_Data_t&)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:494:69:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kodom[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  494 | id PX4CtrlFSM::set_start_pose_for_takeoff_land([01;35m[Kconst Odom_Data_t &odom[m[K)
+      |                                                [01;35m[K~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:[m[K In member function ‘[01m[Kvoid PX4CtrlFSM::publish_trigger(const VehicleOdometry&)[m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:715:27:[m[K [01;31m[Kerror: [m[K‘[01m[Kpose[m[K’ was not declared in this scope
+  715 |     msg.pose.position.x = [01;31m[Kpose[m[K.x();
+      |                           [01;31m[K^~~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:719:30:[m[K [01;31m[Kerror: [m[K‘[01m[Kqua[m[K’ was not declared in this scope
+  719 |     msg.pose.orientation.x = [01;31m[Kqua[m[K.x();
+      |                              [01;31m[K^~~[m[K
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlFSM.cpp:710:72:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kodom_msg[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  710 | lFSM::publish_trigger([01;35m[Kconst px4_msgs::msg::VehicleOdometry &odom_msg[m[K) //to egoplanner
+      |                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/px4ctrl_node.dir/build.make:104：CMakeFiles/px4ctrl_node.dir/src/PX4CtrlFSM.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/px4ctrl_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

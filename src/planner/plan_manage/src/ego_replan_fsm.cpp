@@ -3,7 +3,6 @@
 
 namespace ego_planner
 {
-
   void EGOReplanFSM::init(rclcpp::Node::SharedPtr &node)
   {
     node_ = node;
@@ -48,7 +47,7 @@ namespace ego_planner
       node_->get_parameter("fsm/waypoint" + to_string(i) + "_z", waypoints_[i][2]);
     }
 
-    /* initialize main modules */
+    /* initialize main modules ，发布话题goal_point，global_list，init_list，optimal_list，a_star_list*/
     visualization_.reset(new PlanningVisualization(node_));
 
     planner_manager_.reset(new EGOPlannerManager);
@@ -56,6 +55,7 @@ namespace ego_planner
     planner_manager_->initPlanModules(node_, visualization_);
 
     planner_manager_->deliverTrajToOptimizer(); // store trajectories
+    
     planner_manager_->setDroneIdtoOpt();
 
     /* callback*/
@@ -696,6 +696,7 @@ namespace ego_planner
     return true;
   }
 
+  //避碰
   void EGOReplanFSM::checkCollisionCallback()
   {
 
@@ -779,7 +780,7 @@ namespace ego_planner
       }
     }
   }
-
+  //重规划
   bool EGOReplanFSM::callReboundReplan(bool flag_use_poly_init, bool flag_randomPolyTraj)
   {
 
@@ -831,7 +832,7 @@ namespace ego_planner
 
     return plan_and_refine_success;
   }
-
+  //局部轨迹/缓冲轨迹是否发送全局
   void EGOReplanFSM::publishSwarmTrajs(bool startup_pub)
   {
     auto info = &planner_manager_->local_data_;
@@ -883,7 +884,7 @@ namespace ego_planner
 
     broadcast_bspline_pub_->publish(bspline);
   }
-
+  //急停
   bool EGOReplanFSM::callEmergencyStop(Eigen::Vector3d stop_pos)
   {
 

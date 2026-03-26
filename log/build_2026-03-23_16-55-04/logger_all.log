@@ -1,0 +1,450 @@
+[0.102s] DEBUG:colcon:Command line arguments: ['/home/goodfly/.local/bin/colcon', 'build', '--packages-select', 'px4ctrl', '--symlink-install']
+[0.102s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['px4ctrl'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7300603456c0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x730060344880>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x730060344880>>)
+[0.227s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.228s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.228s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/goodfly/swarm/ego-planner-swarm'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.228s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'ros'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['cmake', 'python']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'cmake'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'python'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extensions ['python_setup_py']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(shfiles) by extension 'python_setup_py'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.238s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extension 'ignore'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extension 'ignore_ament_install'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extension 'ros'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extensions ['cmake', 'python']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extension 'cmake'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extension 'python'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extensions ['python_setup_py']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu) by extension 'python_setup_py'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu/cbba_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu/cbba_interfaces) by extension 'ignore'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu/cbba_interfaces) by extension 'ignore_ament_install'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu/cbba_interfaces) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu/cbba_interfaces) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu/cbba_interfaces) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu/cbba_interfaces) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu/cbba_interfaces) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(src/haoyu/cbba_interfaces) by extension 'ros'
+[0.241s] DEBUG:colcon.colcon_core.package_identification:Package 'src/haoyu/cbba_interfaces' with type 'ros.ament_cmake' and name 'cbba_interfaces'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['ignore', 'ignore_ament_install']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'ignore'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'ignore_ament_install'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['colcon_pkg']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'colcon_pkg'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['colcon_meta']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'colcon_meta'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['ros']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'ros'
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['cmake', 'python']
+[0.241s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'cmake'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'python'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extensions ['python_setup_py']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner) by extension 'python_setup_py'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extensions ['ignore', 'ignore_ament_install']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'ignore'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'ignore_ament_install'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extensions ['colcon_pkg']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'colcon_pkg'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extensions ['colcon_meta']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'colcon_meta'
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extensions ['ros']
+[0.242s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/bspline_opt) by extension 'ros'
+[0.243s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/bspline_opt' with type 'ros.ament_cmake' and name 'bspline_opt'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/drone_detect) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/drone_detect) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/drone_detect) by extension 'ignore_ament_install'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/drone_detect) by extensions ['colcon_pkg']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/drone_detect) by extension 'colcon_pkg'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/drone_detect) by extensions ['colcon_meta']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/drone_detect) by extension 'colcon_meta'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/drone_detect) by extensions ['ros']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/drone_detect) by extension 'ros'
+[0.244s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/drone_detect' with type 'ros.ament_cmake' and name 'drone_detect'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/path_searching) by extension 'ros'
+[0.246s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/path_searching' with type 'ros.ament_cmake' and name 'path_searching'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_env) by extension 'ros'
+[0.247s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/plan_env' with type 'ros.ament_cmake' and name 'plan_env'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extensions ['ignore', 'ignore_ament_install']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'ignore'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'ignore_ament_install'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extensions ['colcon_pkg']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'colcon_pkg'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extensions ['colcon_meta']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'colcon_meta'
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extensions ['ros']
+[0.247s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/plan_manage) by extension 'ros'
+[0.248s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/plan_manage' with type 'ros.ament_cmake' and name 'ego_planner'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/rosmsg_tcp_bridge) by extensions ['ignore', 'ignore_ament_install']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/rosmsg_tcp_bridge) by extension 'ignore'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/rosmsg_tcp_bridge) by extension 'ignore_ament_install'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/rosmsg_tcp_bridge) by extensions ['colcon_pkg']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/rosmsg_tcp_bridge) by extension 'colcon_pkg'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/rosmsg_tcp_bridge) by extensions ['colcon_meta']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/rosmsg_tcp_bridge) by extension 'colcon_meta'
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/rosmsg_tcp_bridge) by extensions ['ros']
+[0.249s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/rosmsg_tcp_bridge) by extension 'ros'
+[0.250s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/rosmsg_tcp_bridge' with type 'ros.ament_cmake' and name 'rosmsg_tcp_bridge'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils) by extension 'ignore_ament_install'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/planner/traj_utils) by extension 'ros'
+[0.251s] DEBUG:colcon.colcon_core.package_identification:Package 'src/planner/traj_utils' with type 'ros.ament_cmake' and name 'traj_utils'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'colcon_meta'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extensions ['ros']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_msgs) by extension 'ros'
+[0.252s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_msgs' with type 'ros.ament_cmake' and name 'px4_msgs'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4ctrl) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4ctrl) by extension 'ignore'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4ctrl) by extension 'ignore_ament_install'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4ctrl) by extensions ['colcon_pkg']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4ctrl) by extension 'colcon_pkg'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4ctrl) by extensions ['colcon_meta']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4ctrl) by extension 'colcon_meta'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4ctrl) by extensions ['ros']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4ctrl) by extension 'ros'
+[0.253s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4ctrl' with type 'ros.ament_cmake' and name 'px4ctrl'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'ignore'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'ignore_ament_install'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['colcon_pkg']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'colcon_pkg'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['colcon_meta']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'colcon_meta'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['ros']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'ros'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['cmake', 'python']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'cmake'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'python'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extensions ['python_setup_py']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator) by extension 'python_setup_py'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'ignore_ament_install'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['colcon_pkg']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'colcon_pkg'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'ros'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['cmake', 'python']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'cmake'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'python'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extensions ['python_setup_py']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils) by extension 'python_setup_py'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/cmake_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/cmake_utils) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/cmake_utils) by extension 'ignore_ament_install'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/cmake_utils) by extensions ['colcon_pkg']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/cmake_utils) by extension 'colcon_pkg'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/cmake_utils) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/cmake_utils) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/cmake_utils) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/cmake_utils) by extension 'ros'
+[0.255s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/cmake_utils' with type 'ros.ament_cmake' and name 'cmake_utils'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/multi_map_server) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/multi_map_server) by extension 'ignore'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/multi_map_server) by extension 'ignore_ament_install'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/multi_map_server) by extensions ['colcon_pkg']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/multi_map_server) by extension 'colcon_pkg'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/multi_map_server) by extensions ['colcon_meta']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/multi_map_server) by extension 'colcon_meta'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/multi_map_server) by extensions ['ros']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/multi_map_server) by extension 'ros'
+[0.256s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/multi_map_server' with type 'ros.ament_cmake' and name 'multi_map_server'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'ignore'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'ignore_ament_install'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extensions ['colcon_pkg']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'colcon_pkg'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extensions ['colcon_meta']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'colcon_meta'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extensions ['ros']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/odom_visualization) by extension 'ros'
+[0.257s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/odom_visualization' with type 'ros.ament_cmake' and name 'odom_visualization'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'ignore'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'ignore_ament_install'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extensions ['colcon_pkg']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'colcon_pkg'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extensions ['colcon_meta']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'colcon_meta'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extensions ['ros']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/pose_utils) by extension 'ros'
+[0.258s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/pose_utils' with type 'ros.ament_cmake' and name 'pose_utils'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'ignore'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'ignore_ament_install'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extensions ['colcon_pkg']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'colcon_pkg'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extensions ['colcon_meta']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'colcon_meta'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extensions ['ros']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/quadrotor_msgs) by extension 'ros'
+[0.259s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/quadrotor_msgs' with type 'ros.ament_cmake' and name 'quadrotor_msgs'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/uav_utils) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/uav_utils) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/uav_utils) by extension 'ignore_ament_install'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/uav_utils) by extensions ['colcon_pkg']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/uav_utils) by extension 'colcon_pkg'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/uav_utils) by extensions ['colcon_meta']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/uav_utils) by extension 'colcon_meta'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/uav_utils) by extensions ['ros']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/uav_utils) by extension 'ros'
+[0.261s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/uav_utils' with type 'ros.ament_cmake' and name 'uav_utils'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/waypoint_generator) by extensions ['ignore', 'ignore_ament_install']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/waypoint_generator) by extension 'ignore'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/waypoint_generator) by extension 'ignore_ament_install'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/waypoint_generator) by extensions ['colcon_pkg']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/waypoint_generator) by extension 'colcon_pkg'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/waypoint_generator) by extensions ['colcon_meta']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/waypoint_generator) by extension 'colcon_meta'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/waypoint_generator) by extensions ['ros']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/Utils/waypoint_generator) by extension 'ros'
+[0.262s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/Utils/waypoint_generator' with type 'ros.ament_cmake' and name 'waypoint_generator'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extensions ['ignore', 'ignore_ament_install']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'ignore'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'ignore_ament_install'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extensions ['colcon_pkg']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'colcon_pkg'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extensions ['colcon_meta']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'colcon_meta'
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extensions ['ros']
+[0.262s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/fake_drone) by extension 'ros'
+[0.263s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/fake_drone' with type 'ros.ament_cmake' and name 'poscmd_2_odom'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extensions ['ignore', 'ignore_ament_install']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'ignore'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'ignore_ament_install'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extensions ['colcon_pkg']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'colcon_pkg'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extensions ['colcon_meta']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'colcon_meta'
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extensions ['ros']
+[0.263s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/local_sensing) by extension 'ros'
+[0.264s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/local_sensing' with type 'ros.ament_cmake' and name 'local_sensing'
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extensions ['ignore', 'ignore_ament_install']
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'ignore'
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'ignore_ament_install'
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extensions ['colcon_pkg']
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'colcon_pkg'
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extensions ['colcon_meta']
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'colcon_meta'
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extensions ['ros']
+[0.264s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/map_generator) by extension 'ros'
+[0.265s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/map_generator' with type 'ros.ament_cmake' and name 'map_generator'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/mockamap) by extensions ['ignore', 'ignore_ament_install']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/mockamap) by extension 'ignore'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/mockamap) by extension 'ignore_ament_install'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/mockamap) by extensions ['colcon_pkg']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/mockamap) by extension 'colcon_pkg'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/mockamap) by extensions ['colcon_meta']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/mockamap) by extension 'colcon_meta'
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/mockamap) by extensions ['ros']
+[0.265s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/mockamap) by extension 'ros'
+[0.266s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/mockamap' with type 'ros.ament_cmake' and name 'mockamap'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_control) by extensions ['ignore', 'ignore_ament_install']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_control) by extension 'ignore'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_control) by extension 'ignore_ament_install'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_control) by extensions ['colcon_pkg']
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_control) by extension 'colcon_pkg'
+[0.266s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_control) by extensions ['colcon_meta']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_control) by extension 'colcon_meta'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_control) by extensions ['ros']
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_control) by extension 'ros'
+[0.267s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/so3_control' with type 'ros.ament_cmake' and name 'so3_control'
+[0.267s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_quadrotor_simulator) by extensions ['ignore', 'ignore_ament_install']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_quadrotor_simulator) by extension 'ignore'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_quadrotor_simulator) by extension 'ignore_ament_install'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_quadrotor_simulator) by extensions ['colcon_pkg']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_quadrotor_simulator) by extension 'colcon_pkg'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_quadrotor_simulator) by extensions ['colcon_meta']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_quadrotor_simulator) by extension 'colcon_meta'
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_quadrotor_simulator) by extensions ['ros']
+[0.268s] Level 1:colcon.colcon_core.package_identification:_identify(src/uav_simulator/so3_quadrotor_simulator) by extension 'ros'
+[0.268s] DEBUG:colcon.colcon_core.package_identification:Package 'src/uav_simulator/so3_quadrotor_simulator' with type 'ros.ament_cmake' and name 'so3_quadrotor_simulator'
+[0.269s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.269s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.269s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.269s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.269s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'cbba_interfaces' in 'src/haoyu/cbba_interfaces'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'cmake_utils' in 'src/uav_simulator/Utils/cmake_utils'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'drone_detect' in 'src/planner/drone_detect'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'map_generator' in 'src/uav_simulator/map_generator'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'mockamap' in 'src/uav_simulator/mockamap'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'plan_env' in 'src/planner/plan_env'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'pose_utils' in 'src/uav_simulator/Utils/pose_utils'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'px4_msgs' in 'src/px4_msgs'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'quadrotor_msgs' in 'src/uav_simulator/Utils/quadrotor_msgs'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'traj_utils' in 'src/planner/traj_utils'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'waypoint_generator' in 'src/uav_simulator/Utils/waypoint_generator'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'local_sensing' in 'src/uav_simulator/local_sensing'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'multi_map_server' in 'src/uav_simulator/Utils/multi_map_server'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'odom_visualization' in 'src/uav_simulator/Utils/odom_visualization'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'path_searching' in 'src/planner/path_searching'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'poscmd_2_odom' in 'src/uav_simulator/fake_drone'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'rosmsg_tcp_bridge' in 'src/planner/rosmsg_tcp_bridge'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'so3_control' in 'src/uav_simulator/so3_control'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'uav_utils' in 'src/uav_simulator/Utils/uav_utils'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'bspline_opt' in 'src/planner/bspline_opt'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'so3_quadrotor_simulator' in 'src/uav_simulator/so3_quadrotor_simulator'
+[0.294s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'ego_planner' in 'src/planner/plan_manage'
+[0.294s] Level 5:colcon.colcon_core.verb:set package 'px4ctrl' build argument 'cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'px4ctrl' build argument 'cmake_target' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'px4ctrl' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'px4ctrl' build argument 'cmake_clean_cache' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'px4ctrl' build argument 'cmake_clean_first' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'px4ctrl' build argument 'cmake_force_configure' from command line to 'False'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'px4ctrl' build argument 'ament_cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'px4ctrl' build argument 'catkin_cmake_args' from command line to 'None'
+[0.295s] Level 5:colcon.colcon_core.verb:set package 'px4ctrl' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.295s] DEBUG:colcon.colcon_core.verb:Building package 'px4ctrl' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/goodfly/swarm/ego-planner-swarm/build/px4ctrl', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl', 'merge_install': False, 'path': '/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl', 'symlink_install': True, 'test_result_base': None}
+[0.295s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.295s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.296s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl' with build type 'ament_cmake'
+[0.296s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl'
+[0.298s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.298s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.298s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.310s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/px4ctrl': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/px4ctrl -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl
+[0.721s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/px4ctrl' returned '0': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake /home/goodfly/swarm/ego-planner-swarm/src/px4ctrl -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl
+[0.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/px4ctrl': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/px4ctrl -- -j16 -l16
+[4.452s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/px4ctrl' returned '0': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/px4ctrl -- -j16 -l16
+[4.458s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/px4ctrl': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/px4ctrl
+[4.576s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4ctrl)
+[4.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/px4ctrl' returned '0': CMAKE_PREFIX_PATH=/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/so3_quadrotor_simulator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/so3_control:/home/goodfly/swarm/ego-planner-swarm/install/poscmd_2_odom:/home/goodfly/swarm/ego-planner-swarm/install/odom_visualization:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server:/home/goodfly/swarm/ego-planner-swarm/install/local_sensing:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/path_searching:/home/goodfly/swarm/ego-planner-swarm/install/plan_env:/home/goodfly/swarm/ego-planner-swarm/install/mockamap:/home/goodfly/swarm/ego-planner-swarm/install/map_generator:/home/goodfly/swarm/ego-planner-swarm/install/drone_detect:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble LD_LIBRARY_PATH=/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/bspline_opt/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/so3_control/lib:/home/goodfly/swarm/ego-planner-swarm/install/multi_map_server/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/path_searching/lib:/home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/px4ctrl
+[4.578s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl' for CMake module files
+[4.578s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl' for CMake config files
+[4.579s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4ctrl', 'cmake_prefix_path')
+[4.579s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/hook/cmake_prefix_path.ps1'
+[4.579s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/hook/cmake_prefix_path.dsv'
+[4.580s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/hook/cmake_prefix_path.sh'
+[4.580s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/lib'
+[4.581s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/bin'
+[4.581s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/lib/pkgconfig/px4ctrl.pc'
+[4.582s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/lib/python3.10/site-packages'
+[4.582s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/bin'
+[4.582s] INFO:colcon.colcon_core.shell:Creating package script '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.ps1'
+[4.583s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.dsv'
+[4.583s] INFO:colcon.colcon_core.shell:Creating package script '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.sh'
+[4.584s] INFO:colcon.colcon_core.shell:Creating package script '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.bash'
+[4.584s] INFO:colcon.colcon_core.shell:Creating package script '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.zsh'
+[4.585s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/colcon-core/packages/px4ctrl)
+[4.585s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(px4ctrl)
+[4.585s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl' for CMake module files
+[4.586s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl' for CMake config files
+[4.586s] Level 1:colcon.colcon_core.shell:create_environment_hook('px4ctrl', 'cmake_prefix_path')
+[4.586s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/hook/cmake_prefix_path.ps1'
+[4.586s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/hook/cmake_prefix_path.dsv'
+[4.586s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/hook/cmake_prefix_path.sh'
+[4.587s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/lib'
+[4.587s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/bin'
+[4.587s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/lib/pkgconfig/px4ctrl.pc'
+[4.587s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/lib/python3.10/site-packages'
+[4.587s] Level 1:colcon.colcon_core.environment:checking '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/bin'
+[4.587s] INFO:colcon.colcon_core.shell:Creating package script '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.ps1'
+[4.588s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.dsv'
+[4.588s] INFO:colcon.colcon_core.shell:Creating package script '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.sh'
+[4.588s] INFO:colcon.colcon_core.shell:Creating package script '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.bash'
+[4.589s] INFO:colcon.colcon_core.shell:Creating package script '/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/px4ctrl/package.zsh'
+[4.589s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl/share/colcon-core/packages/px4ctrl)
+[4.589s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.589s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.589s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.589s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.593s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.593s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.593s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.602s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.602s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/goodfly/swarm/ego-planner-swarm/install/local_setup.ps1'
+[4.603s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/goodfly/swarm/ego-planner-swarm/install/_local_setup_util_ps1.py'
+[4.604s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/goodfly/swarm/ego-planner-swarm/install/setup.ps1'
+[4.606s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/goodfly/swarm/ego-planner-swarm/install/local_setup.sh'
+[4.606s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/goodfly/swarm/ego-planner-swarm/install/_local_setup_util_sh.py'
+[4.606s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/goodfly/swarm/ego-planner-swarm/install/setup.sh'
+[4.608s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/goodfly/swarm/ego-planner-swarm/install/local_setup.bash'
+[4.608s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/goodfly/swarm/ego-planner-swarm/install/setup.bash'
+[4.609s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/goodfly/swarm/ego-planner-swarm/install/local_setup.zsh'
+[4.610s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/goodfly/swarm/ego-planner-swarm/install/setup.zsh'

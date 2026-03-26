@@ -1,0 +1,45 @@
+/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp: In instantiation of ‘[01m[KParameter_t::config_from_node(const SharedPtr&)::<lambda(const string&, auto:40&)> [with auto:40 = double; std::string = std::__cxx11::basic_string<char>][m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp:30:23:[m[K   required from here
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp:21:33:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::has_parameter(const string&, double&)[m[K’
+   21 |         if (![01;31m[Knode->has_parameter(name, value)[m[K) {
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.h:4[m[K,
+                 from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:522:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rclcpp::Node::has_parameter(const string&) const[m[K’
+  522 |   [01;36m[Khas_parameter[m[K(const std::string & name) const;
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:522:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp: In instantiation of ‘[01m[KParameter_t::config_from_node(const SharedPtr&)::<lambda(const string&, auto:40&)> [with auto:40 = int; std::string = std::__cxx11::basic_string<char>][m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp:57:23:[m[K   required from here
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp:21:33:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::has_parameter(const string&, int&)[m[K’
+   21 |         if (![01;31m[Knode->has_parameter(name, value)[m[K) {
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.h:4[m[K,
+                 from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:522:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rclcpp::Node::has_parameter(const string&) const[m[K’
+  522 |   [01;36m[Khas_parameter[m[K(const std::string & name) const;
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:522:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp: In instantiation of ‘[01m[KParameter_t::config_from_node(const SharedPtr&)::<lambda(const string&, auto:40&)> [with auto:40 = bool; std::string = std::__cxx11::basic_string<char>][m[K’:
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp:61:23:[m[K   required from here
+[01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp:21:33:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[Krclcpp::Node::has_parameter(const string&, bool&)[m[K’
+   21 |         if (![01;31m[Knode->has_parameter(name, value)[m[K) {
+      |              [01;31m[K~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.h:4[m[K,
+                 from [01m[K/home/goodfly/swarm/ego-planner-swarm/src/px4ctrl/src/PX4CtrlParam.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:522:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Kbool rclcpp::Node::has_parameter(const string&) const[m[K’
+  522 |   [01;36m[Khas_parameter[m[K(const std::string & name) const;
+      |   [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:522:3:[m[K [01;36m[Knote: [m[K  candidate expects 1 argument, 2 provided
+gmake[2]: *** [CMakeFiles/px4ctrl_node.dir/build.make:90：CMakeFiles/px4ctrl_node.dir/src/PX4CtrlParam.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/px4ctrl_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

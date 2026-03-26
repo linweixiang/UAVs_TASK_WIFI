@@ -1,0 +1,33 @@
+[0.041s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/plan_env': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/plan_env -- -j16 -l16
+[0.135s] [ 33%] Built target obj_generator
+[0.135s] [100%] Built target plan_env
+[0.196s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/plan_env' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/ego-planner-swarm/build/plan_env -- -j16 -l16
+[0.196s] Invoking command in '/home/goodfly/swarm/ego-planner-swarm/build/plan_env': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/plan_env
+[0.221s] -- Install configuration: "Release"
+[0.221s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib/libplan_env.so
+[0.221s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/lib/plan_env/obj_generator
+[0.221s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/include/plan_env
+[0.222s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/include/plan_env/linear_obj_model.hpp
+[0.222s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/include/plan_env/obj_predictor.h
+[0.222s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/include/plan_env/grid_map.h
+[0.222s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/include/plan_env/raycast.h
+[0.222s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/environment/library_path.sh
+[0.222s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/environment/library_path.dsv
+[0.222s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/ament_index/resource_index/package_run_dependencies/plan_env
+[0.222s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/ament_index/resource_index/parent_prefix_path/plan_env
+[0.222s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/environment/ament_prefix_path.sh
+[0.223s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/environment/ament_prefix_path.dsv
+[0.223s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/environment/path.sh
+[0.224s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/environment/path.dsv
+[0.224s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/local_setup.bash
+[0.224s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/local_setup.sh
+[0.224s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/local_setup.zsh
+[0.224s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/local_setup.dsv
+[0.225s] -- Installing: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/package.dsv
+[0.225s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/ament_index/resource_index/packages/plan_env
+[0.225s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.225s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/cmake/ament_cmake_export_libraries-extras.cmake
+[0.225s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/cmake/plan_envConfig.cmake
+[0.225s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/cmake/plan_envConfig-version.cmake
+[0.225s] -- Up-to-date: /home/goodfly/swarm/ego-planner-swarm/install/plan_env/share/plan_env/package.xml
+[0.237s] Invoked command in '/home/goodfly/swarm/ego-planner-swarm/build/plan_env' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/ego-planner-swarm/build/plan_env
