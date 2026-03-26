@@ -1,0 +1,2 @@
+# UAVs_TASK_WIFI
+基于egoswarm框架构建多机通讯，增加Fast-250的realflight_module状态机，机间通讯尝试使用多播
