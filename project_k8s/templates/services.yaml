@@ -1,0 +1,16 @@
+{{- range $i := until (int .Values.replicaCount) }}
+apiVersion: v1
+kind: Service
+metadata:
+  name: drone{{ add $i 1 }}-dds
+spec:
+  type: NodePort
+  selector:
+    statefulset.kubernetes.io/pod-name: drone-swarm-{{ $i }}
+  ports:
+    - protocol: UDP
+      port: {{ add $.Values.baseDDS $i }}
+      targetPort: {{ add $.Values.baseDDS $i }}
+      nodePort: {{ add $.Values.baseNodePort $i }}
+---
+{{- end }}

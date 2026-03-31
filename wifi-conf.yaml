@@ -1,0 +1,16 @@
+apiVersion: "k8s.cni.cncf.io/v1"
+kind: NetworkAttachmentDefinition
+metadata:
+  name: drone-wifi-net
+  namespace: drone-swarm
+spec:
+  config: '{
+      "cniVersion": "0.3.1",
+      "name": "drone-wifi-net",
+      "type": "bridge",
+      "bridge": "br-wifi",
+      "ipam": {
+          "type": "host-local",
+          "subnet": "10.0.0.0/24"
+      }
+    }'

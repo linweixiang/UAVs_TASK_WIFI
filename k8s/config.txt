@@ -1,0 +1,2 @@
+# 修改通信端口（对应 K8s 里的 Agent）
+param set UXRCE_DDS_PRT 8881

@@ -1,0 +1,6 @@
+ssid: swarm-net
+count: 3  # 只需要指定无人机数量
+base_ip: 10.0.0.1  # 起始 IP
+base_position: "0,0,0"  # 起始位置，后续会自动递增
+position_step: 10  # 位置步长
+range: 50  # 通信范围

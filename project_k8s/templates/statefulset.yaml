@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: drone-swarm
+spec:
+  serviceName: "drone-swarm-svc"
+  replicas: {{ .Values.replicaCount }}
+  selector:
+    matchLabels:
+      app: drone-swarm
+
+  template:
+    metadata:
+      labels:
+        app: drone-swarm
+      annotations:
+        k8s.v1.cni.cncf.io/networks: drone-wifi-net
+
+    spec:
+      containers:
+      - name: drone-main-stack
+        image: docker.io/library/ego-planner-swarm:latest
+        imagePullPolicy: Never
+
+        command: ["/bin/bash", "/scripts/entry.sh"]
+
+        securityContext:
+          capabilities:
+            add: ["NET_ADMIN"]
+
+        env:
+        - name: POD_NAME
+          valueFrom:
+            fieldRef:
+              fieldPath: metadata.name
+
+        - name: MASTER_IP
+          value: "{{ .Values.masterIP }}"
+
+        volumeMounts:
+        - name: script-volume
+          mountPath: /scripts
+
+      volumes:
+      - name: script-volume
+        configMap:
+          name: drone-entry-script
+          defaultMode: 0755

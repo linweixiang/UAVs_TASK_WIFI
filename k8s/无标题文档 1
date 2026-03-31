@@ -1,0 +1,21 @@
+sudo brctl addbr br-wifi && sudo ifconfig br-wifi up
+
+sudo ip route add 10.0.0.0/24 dev br-wifi
+
+gnome-terminal -- bash -c "
+    # 1. 启动仿真世界 (后台运行)
+    gz sim -r empty.sdf & 
+    sleep 5;
+    # 2. 启动时钟桥接，让 ROS 2 看到仿真时间
+    ros2 run ros_gz_bridge parameter_bridge '/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock';
+    exec bash"
+
+kubectl apply -f wifi-conf.yaml
+
+kubectl apply -f drone-swarm.yaml
+
+sudo python3 wifi_swarm_bridge.py
+
+ros2 run odom_bridge odom_aggregator
+
+./start_px4_swarm.sh

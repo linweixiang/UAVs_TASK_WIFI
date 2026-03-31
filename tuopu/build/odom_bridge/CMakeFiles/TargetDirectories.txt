@@ -1,0 +1,10 @@
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/uninstall.dir
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/odom_bridge_uninstall.dir
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/odom_aggregator.dir
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/test.dir
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/edit_cache.dir
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/rebuild_cache.dir
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/list_install_components.dir
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/install.dir
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/install/local.dir
+/home/goodfly/swarm/tuopu/build/odom_bridge/CMakeFiles/install/strip.dir

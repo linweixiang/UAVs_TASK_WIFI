@@ -1,0 +1,82 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: drone-entry-script
+data:
+  entry.sh: |
+    #!/bin/bash
+ 
+    # 1. 解析 Pod 序号作为无人机 ID
+    INDEX=${POD_NAME##*-}
+    DRONE_ID=$((INDEX + 1))
+
+    # 2. 读取环境变量
+    MASTER_IP=${MASTER_IP:-"192.168.0.17"}
+    # export ROS_DOMAIN_ID=$((100 + DRONE_ID))
+    export ROS_LOCALHOST_ONLY=0
+    
+
+    echo "================================================"
+    echo "Config无人机 Pod 启动! 编号: $DRONE_ID"
+    echo "Config正在等待虚拟网卡 net1 就绪..."
+    echo "================================================"
+
+    # 3. 等待网卡并获取 IP
+    while ! ip addr show net1 > /dev/null 2>&1; do sleep 1; done
+    
+
+    # 获取 IP (加了 || true 防止 grep 失败导致脚本意外退出)
+    WIFI_IP=$(ip -4 addr show net1 | grep -oP '(?<=inet\s)\d+(\.\d+){3}' || true)
+    
+    export ROS_IP=$WIFI_IP
+    export CYCLONEDDS_URI="<CycloneDDS><Domain><General><NetworkInterfaceAddress>eth0</NetworkInterfaceAddress></General></Domain></CycloneDDS>"
+    AGENT_PORT=$((8880 + DRONE_ID))
+
+    # 加载 ROS 环境
+    source /opt/ros/humble/setup.bash
+    cd /root/ws 
+    source install/setup.bash
+
+    export LD_LIBRARY_PATH=/usr/local/lib:/opt/ros/humble/lib:$LD_LIBRARY_PATH
+    # 4. 启动 MicroXRCEAgent
+    echo "启动 MicroXRCEAgent 在端口 $AGENT_PORT ..."
+    MicroXRCEAgent udp4 -p $AGENT_PORT &
+    
+    ip route add 192.168.0.17 dev eth0 2>/dev/null || true
+
+    # 5. 探测宿主机存活
+    until ping -c 1 $MASTER_IP > /dev/null 2>&1; do
+        echo "宿主机 $MASTER_IP 尚未可达，等待中..."
+        sleep 2
+    done
+
+    echo "网络已连通！开始启动控制程序..."
+
+    # 动态错峰启动 (核心编排逻辑)
+    sleep $((DRONE_ID * 2))
+
+    # 6. 启动控制程
+    ros2 launch px4ctrl run_with_ctrl.launch.py drone_id:=${DRONE_ID} &
+    sleep 5
+    
+    until ros2 topic echo /px4_${DRONE_ID}/fmu/out/vehicle_status --once > /dev/null 2>&1; do
+        echo "Still waiting for PX4 Heartbeat (vehicle_status)..."
+        sleep 1
+    done
+    
+    until ros2 topic echo /drone_${DRONE_ID}/odom --once > /dev/null 2>&1; do
+        echo "Waiting for px4ctrl to process odom..."
+        sleep 1
+    done
+
+    ros2 topic pub --once /drone_${DRONE_ID}/takeoff_land quadrotor_msgs/msg/TakeoffLand "{takeoff_land_cmd: 1}" &
+    sleep 2
+    echo "takeofffly..."
+    
+    until ros2 topic echo /drone_${DRONE_ID}/odom --once > /dev/null 2>&1; do
+        echo "Waiting for px4ctrl to process odom..."
+        sleep 1
+    done
+    echo "启动 ego_planner..."
+    exec ros2 launch ego_planner swarm_gyf.launch.py drone_id:=${DRONE_ID} net_interface:=${ROS_IP}
+    

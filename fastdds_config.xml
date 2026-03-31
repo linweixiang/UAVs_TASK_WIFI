@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<profiles xmlns="http://www.eprosima.com/XMLSchemas/fastdds_profiles">
+    <participant profile_name="unicast_participant" is_default_profile="true">
+        <rtps>
+            <builtin>
+                <initialPeersList>
+                    <locator><udpv4><address>10.244.0.213</address></udpv4></locator>
+                </initialPeersList>
+            </builtin>
+            <defaultUnicastLocatorList>
+                <locator>
+                    <udpv4>
+                        <address>192.168.0.17</address>
+                    </udpv4>
+                </locator>
+            </defaultUnicastLocatorList>
+        </rtps>
+    </participant>
+</profiles>

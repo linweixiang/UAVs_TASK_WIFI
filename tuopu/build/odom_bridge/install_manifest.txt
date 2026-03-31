@@ -1,0 +1,16 @@
+/home/goodfly/swarm/tuopu/install/odom_bridge/lib/odom_bridge/odom_aggregator
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/ament_index/resource_index/package_run_dependencies/odom_bridge
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/ament_index/resource_index/parent_prefix_path/odom_bridge
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/environment/ament_prefix_path.sh
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/environment/ament_prefix_path.dsv
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/environment/path.sh
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/environment/path.dsv
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/local_setup.bash
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/local_setup.sh
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/local_setup.zsh
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/local_setup.dsv
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/package.dsv
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/ament_index/resource_index/packages/odom_bridge
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/cmake/odom_bridgeConfig.cmake
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/cmake/odom_bridgeConfig-version.cmake
+/home/goodfly/swarm/tuopu/install/odom_bridge/share/odom_bridge/package.xml

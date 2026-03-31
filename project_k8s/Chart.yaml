@@ -1,0 +1,5 @@
+apiVersion: v2
+name: drone-swarm
+description: drone swarm deployment
+version: 0.1.0
+appVersion: "1.0"
