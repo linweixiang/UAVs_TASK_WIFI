@@ -17,7 +17,7 @@ data:
     # ==========================
     MASTER_IP=${MASTER_IP:-"192.168.0.17"}
 
-    export ROS_DOMAIN_ID=100
+    export ROS_DOMAIN_ID=$((100 + DRONE_ID))
     export ROS_LOCALHOST_ONLY=0
 
     echo "=============================================="
@@ -39,9 +39,9 @@ data:
 
     echo "net1 IP = $NET1_IP"
 
-    # ==========================
+    # ==============================
     # 4. DDS 固定走 eth0（PX4 / ROS2）
-    # ==========================
+    # ==============================
     export CYCLONEDDS_URI="
     <CycloneDDS>
       <Domain>
@@ -73,6 +73,12 @@ data:
 
     export LD_LIBRARY_PATH=/usr/local/lib:/opt/ros/humble/lib:$LD_LIBRARY_PATH
 
+    echo "启动 Domain Bridge: Domain 0 -> Domain $ROS_DOMAIN_ID"
+
+    # 直接通过参数指定：话题名、类型、来源域、目标域
+    ros2 run domain_bridge domain_bridge --from 0 --to $ROS_DOMAIN_ID /clock rosgraph_msgs/msg/Clock &
+    
+    echo "Domain Bridge 已在后台运行"
     # ==========================
     # 7. MicroXRCEAgent
     # ==========================
@@ -120,9 +126,9 @@ data:
     # ==========================
     # 12. 起飞
     # ==========================
-    ros2 topic pub --once /drone_${DRONE_ID}/takeoff_land quadrotor_msgs/msg/TakeoffLand "{takeoff_land_cmd: 1}"
+    # ros2 topic pub --once /drone_${DRONE_ID}/takeoff_land quadrotor_msgs/msg/TakeoffLand "{takeoff_land_cmd: 1}"
 
-    sleep 2
+    # sleep 2
 
     # ==========================
     # 13. Planner（ZMQ走 net1）

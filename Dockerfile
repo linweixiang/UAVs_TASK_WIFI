@@ -106,9 +106,10 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     ros-humble-tf2 ros-humble-tf2-geometry-msgs ros-humble-tf2-ros \
     ros-humble-mavros-msgs ros-humble-image-transport ros-humble-laser-geometry \
     ros-humble-pcl-conversions ros-humble-pcl-ros \
+    ros-humble-domain-bridge \
     ros-humble-rosidl-default-generators \
     && rm -rf /var/lib/apt/lists/*
- 
+
 # 3. 编译项目 
 # ⚠️ 致命修复：彻底删除了 --symlink-install，确保生成真实文件，否则第二阶段会报 not found
 RUN . /opt/ros/humble/setup.sh && \
@@ -129,6 +130,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     iputils-ping \
     ros-humble-fastrtps ros-humble-fastcdr \
     # ROS 2 运行时基础消息支持
+    
     ros-humble-cv-bridge ros-humble-pcl-ros ros-humble-mavros-msgs \
     && rm -rf /var/lib/apt/lists/*
 

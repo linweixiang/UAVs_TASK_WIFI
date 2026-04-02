@@ -115,4 +115,15 @@ docker run -it --rm \
 # 关闭pod
 kubectl scale statefulset uav-controller --replicas=0 # uav-controller替换为drone-swarm
 
+# 查看pod日志：
+kubectl get pods -w 
+
+kubectl logs -f <pod_name>
+kubectl logs <pod_name>
+kubectl exec -it <pod_name> -- /bin/bash
+
+helm upgrade drone-swarm .
+
+export ROS_DOMAIN_ID=101
+
 
