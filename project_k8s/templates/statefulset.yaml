@@ -19,7 +19,7 @@ spec:
     spec:
       containers:
       - name: drone-main-stack
-        image: docker.io/library/ego-planner-swarm:latest
+        image: docker.io/library/ego-planner-swarm:mavo
         imagePullPolicy: Never
 
         command: ["/bin/bash", "/scripts/entry.sh"]

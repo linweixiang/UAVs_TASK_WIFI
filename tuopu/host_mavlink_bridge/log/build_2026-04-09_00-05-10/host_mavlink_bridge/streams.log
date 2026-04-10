@@ -1,0 +1,12 @@
+[0.010s] Invoking command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16
+[0.042s] [35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[0.056s] [ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[2.345s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::send_heartbeat(DroneBridge&)[m[K’:
+[2.345s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:289:73:[m[K [01;31m[Kerror: [m[K‘[01m[Ksp[m[K’ was not declared in this scope
+[2.345s]   289 |    mavlink_msg_set_position_target_local_ned_encode(255, 0, &msg, &[01;31m[Khb[m[K);
+[2.345s]       |                                                                    [01;31m[K^~[m[K
+[2.345s] 
+[2.653s] gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76: CMakeFiles/host_bridge.dir/src/mavlink.cpp.o] 中断
+[2.653s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/host_bridge.dir/all] 中断
+[2.653s] gmake: *** [Makefile:146: all] 中断
+[2.667s] Invoked command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16

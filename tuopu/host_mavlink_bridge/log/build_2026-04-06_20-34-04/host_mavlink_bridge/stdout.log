@@ -1,0 +1,23 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[100%] [32m[1mLinking CXX executable host_bridge[0m
+[100%] Built target host_bridge
+-- Install configuration: ""
+-- Installing: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/lib/host_mavlink_bridge/host_bridge
+-- Set runtime path of "/home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/lib/host_mavlink_bridge/host_bridge" to ""
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/launch
+-- Installing: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/launch/mavlink.launch.py
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/ament_index/resource_index/package_run_dependencies/host_mavlink_bridge
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/ament_index/resource_index/parent_prefix_path/host_mavlink_bridge
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/environment/ament_prefix_path.sh
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/environment/path.sh
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/environment/path.dsv
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/local_setup.bash
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/local_setup.sh
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/local_setup.zsh
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/local_setup.dsv
+-- Installing: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/package.dsv
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/ament_index/resource_index/packages/host_mavlink_bridge
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/cmake/host_mavlink_bridgeConfig.cmake
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/cmake/host_mavlink_bridgeConfig-version.cmake
+-- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/package.xml

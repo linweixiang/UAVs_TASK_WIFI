@@ -10,6 +10,15 @@ sudo systemctl start kubelet
 sudo systemctl enable kubelet   # 确保开机自启
 sudo systemctl status kubelet
 
+
+## 需要启动的终端
+第一个：goodfly@master1:~/swarm$ sudo nerdctl -n k8s.io build -t ego-planner-swarm:mav .
+第二个：goodfly@master1:~/swarm$ | sudo swapoff -a | sudo systemctl start containerd | sudo systemctl start kubelet | helm uninstall drone-swarm | helm install drone-swarm ./project_k8s |
+第二.2个 ： goodfly@master1:~/swarm/project_k8s$ | helm upgrade drone-swarm . | kubectl delete pod drone-swarm-0 drone-swarm-1 drone-swarm-2
+第三个：kubectl exec -it drone-swarm-0 -- /bin/bash | export ROS_LOCALHOST_ONLY=1 |  ros2 topic pub --once /drone_1/takeoff_land quadrotor_msgs/msg/TakeoffLand "{takeoff_land_cmd: 1}"
+	kubectl exec -it drone-swarm-1 -- /bin/bash | export ROS_LOCALHOST_ONLY=1 |  ros2 topic pub --once /drone_2/takeoff_land quadrotor_msgs/msg/TakeoffLand "{takeoff_land_cmd: 1}"
+	kubectl exec -it drone-swarm-2 -- /bin/bash | export ROS_LOCALHOST_ONLY=1 |  ros2 topic pub --once /drone_3/takeoff_land quadrotor_msgs/msg/TakeoffLand "{takeoff_land_cmd: 1}"
+	
 # 等待组件就绪（仅 master 节点）
 ## 检查所有节点状态
 ### 如果你之前已经为 goodfly 这个用户配置过权限，直接去掉 sudo 运行：
@@ -126,4 +135,23 @@ helm upgrade drone-swarm .
 
 export ROS_DOMAIN_ID=101
 
+
+# 镜像加载
+sudo nerdctl images
+sudo nerdctl save -o /home/goodfly/my-image.tar my-image:latest
+sudo nerdctl save -o /home/goodfly/all-images.tar image1:tag1 image2:tag2
+
+
+
+#mavlink
+mavlink start -u 14541 -o 15541 -t 127.0.0.1 -m onboard
+| 方向                | 端口         |
+| ----------------- | ---------- |
+| Pod → 主机 setpoint | 20000 + id |
+| 主机 → PX4          | 15540 + id |
+| PX4 → 主机          | 14540 + id |
+| 主机 → Pod odom     | 21000 + id |
+
+source install/setup.bash
+ros2 launch mav_bridge bridge.launch.py drone_id:=1
 

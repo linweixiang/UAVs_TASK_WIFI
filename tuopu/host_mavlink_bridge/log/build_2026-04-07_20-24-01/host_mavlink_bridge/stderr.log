@@ -1,0 +1,67 @@
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:451:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+  451 | }
+      |  [01;31m[K^[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:80:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+   80 | [01;36m[K{[m[K
+      | [01;36m[K^[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In constructor ‘[01m[KHostBridge::HostBridge()[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:87:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdrone_min_[m[K’ was not declared in this scope
+   87 |         [01;31m[Kdrone_min_[m[K = get_parameter("drone_min").as_int();
+      |         [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:88:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdrone_max_[m[K’ was not declared in this scope
+   88 |         [01;31m[Kdrone_max_[m[K = get_parameter("drone_max").as_int();
+      |         [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:118:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimer_t[m[K’?
+  118 |         [01;31m[Ktimer_[m[K = create_wall_timer(
+      |         [01;31m[K^~~~~~[m[K
+      |         [32m[Ktimer_t[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:120:36:[m[K [01;31m[Kerror: [m[K‘[01m[KmainLoop[m[K’ is not a member of ‘[01m[KHostBridge[m[K’
+  120 |             std::bind(&HostBridge::[01;31m[KmainLoop[m[K, this));
+      |                                    [01;31m[K^~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::initDrone(int, const string&)[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:162:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdrones_[m[K’ was not declared in this scope
+  162 |         [01;31m[Kdrones_[m[K[id] = d;
+      |         [01;31m[K^~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:1[m[K:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::send_msg(DroneBridge&, mavlink_message_t&)[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:254:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kid[m[K’ was not declared in this scope; did you mean ‘[01m[Kd[m[K’?
+  254 |                 [01;31m[Kid[m[K, current_pod_ip.c_str(), show_port);
+      |                 [01;31m[K^~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:254:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_pod_ip[m[K’ was not declared in this scope
+  254 |                 id, [01;31m[Kcurrent_pod_ip[m[K.c_str(), show_port);
+      |                     [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:254:45:[m[K [01;31m[Kerror: [m[K‘[01m[Kshow_port[m[K’ was not declared in this scope
+  254 |                 id, current_pod_ip.c_str(), [01;31m[Kshow_port[m[K);
+      |                                             [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::parse_mavlink(DroneBridge&, mavlink_message_t&)[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:390:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+  390 |     [01;31m[K{[m[K
+      |     [01;31m[K^[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:429:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+  429 |     [01;31m[K{[m[K
+      |     [01;31m[K^[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:436:1:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kprivate[m[K’
+  436 | [01;31m[Kprivate[m[K:
+      | [01;31m[K^~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kint HostBridge::main(int, char**)[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:451:1:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+  451 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K At global scope:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:451:2:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+  451 | }
+      |  [01;31m[K^[m[K
+gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76：CMakeFiles/host_bridge.dir/src/mavlink.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/host_bridge.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

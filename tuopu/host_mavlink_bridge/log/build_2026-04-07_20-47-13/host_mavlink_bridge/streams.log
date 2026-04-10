@@ -1,0 +1,11 @@
+[0.009s] Invoking command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16
+[0.040s] [35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[0.054s] [ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[2.169s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::send_setpoint(DroneBridge&)[m[K’:
+[2.169s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:223:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Ksp[m[K’
+[2.169s]   223 |         [01;31m[Ksp[m[K.x=d.last_x;
+[2.169s]       |         [01;31m[K^~[m[K
+[2.587s] gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76：CMakeFiles/host_bridge.dir/src/mavlink.cpp.o] 错误 1
+[2.587s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/host_bridge.dir/all] 错误 2
+[2.587s] gmake: *** [Makefile:146：all] 错误 2
+[2.589s] Invoked command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16

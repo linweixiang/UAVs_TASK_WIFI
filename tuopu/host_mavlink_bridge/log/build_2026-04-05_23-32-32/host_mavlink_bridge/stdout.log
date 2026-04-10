@@ -1,0 +1,7 @@
+[35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[100%] [32m[1mLinking CXX executable host_bridge[0m
+[100%] Built target host_bridge
+-- Install configuration: ""
+-- Installing: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/lib/host_mavlink_bridge/host_bridge
+-- Set runtime path of "/home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/lib/host_mavlink_bridge/host_bridge" to ""

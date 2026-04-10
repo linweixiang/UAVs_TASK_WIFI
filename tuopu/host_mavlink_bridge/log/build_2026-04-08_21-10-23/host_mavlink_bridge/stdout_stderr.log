@@ -1,0 +1,29 @@
+[35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:13:8:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kstruct ControlPacket[m[K’
+   13 | struct [01;31m[KControlPacket[m[K
+      |        [01;31m[K^~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:7[m[K:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/include/drone_bridge/mavlink.h:6:8:[m[K [01;36m[Knote: [m[Kprevious definition of ‘[01m[Kstruct ControlPacket[m[K’
+    6 | struct [01;36m[KControlPacket[m[K
+      |        [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:31:8:[m[K [01;31m[Kerror: [m[Kredefinition of ‘[01m[Kstruct TelemetryPacket[m[K’
+   31 | struct [01;31m[KTelemetryPacket[m[K
+      |        [01;31m[K^~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:7[m[K:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/include/drone_bridge/mavlink.h:31:8:[m[K [01;36m[Knote: [m[Kprevious definition of ‘[01m[Kstruct TelemetryPacket[m[K’
+   31 | struct [01;36m[KTelemetryPacket[m[K
+      |        [01;36m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::handle_control(DroneBridge&, const ControlPacket&)[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:188:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst struct ControlPacket[m[K’ has no member named ‘[01m[Kposition[m[K’
+  188 |             d.offboard_position=pkt.[01;31m[Kposition[m[K;
+      |                                     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:189:37:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst struct ControlPacket[m[K’ has no member named ‘[01m[Kvelocity[m[K’
+  189 |             d.offboard_velocity=pkt.[01;31m[Kvelocity[m[K;
+      |                                     [01;31m[K^~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:190:41:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst struct ControlPacket[m[K’ has no member named ‘[01m[Kacceleration[m[K’
+  190 |             d.offboard_acceleration=pkt.[01;31m[Kacceleration[m[K;
+      |                                         [01;31m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76：CMakeFiles/host_bridge.dir/src/mavlink.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/host_bridge.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

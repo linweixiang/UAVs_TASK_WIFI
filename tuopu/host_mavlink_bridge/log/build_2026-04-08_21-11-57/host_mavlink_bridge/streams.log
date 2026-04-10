@@ -1,0 +1,16 @@
+[0.009s] Invoking command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16
+[0.037s] [35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[0.049s] [ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[1.944s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::handle_control(DroneBridge&, const ControlPacket&)[m[K’:
+[1.944s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:189:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct DroneBridge[m[K’ has no member named ‘[01m[Klast_mask[m[K’; did you mean ‘[01m[Klast_yaw[m[K’?
+[1.944s]   189 |             d.[01;31m[Klast_mask[m[K
+[1.944s]       |               [01;31m[K^~~~~~~~~[m[K
+[1.944s]       |               [32m[Klast_yaw[m[K
+[1.944s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::send_setpoint(DroneBridge&)[m[K’:
+[1.944s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:215:15:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct DroneBridge[m[K’ has no member named ‘[01m[Koffboard_position[m[K’
+[1.944s]   215 |         if(!d.[01;31m[Koffboard_position[m[K) return;
+[1.944s]       |               [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[2.308s] gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76：CMakeFiles/host_bridge.dir/src/mavlink.cpp.o] 错误 1
+[2.308s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/host_bridge.dir/all] 错误 2
+[2.308s] gmake: *** [Makefile:146：all] 错误 2
+[2.310s] Invoked command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16

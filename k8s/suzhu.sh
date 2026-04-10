@@ -16,7 +16,7 @@ echo "================================================"
 echo "正在清理旧进程..."
 killall -9 px4 gz-sim ruby MicroXRCEAgent ros_gz_bridge 2>/dev/null
 sleep 2
- 
+
 
 echo "清理历史 instance 缓存..."
 rm -rf $PX4_DIR/build/px4_sitl_default/instance_*
@@ -25,8 +25,7 @@ rm -rf $PX4_DIR/build/px4_sitl_default/instance_*
 # ==========================================
 for (( i=0; i<$NUM_DRONES; i++ ))
 do
-    DRONE_ID=$((i + 1))
-    AGENT_PORT=$((30880 + DRONE_ID))
+
     # POD_NAME="${POD_PREFIX}-${i}"
 
     # echo "------------------------------------------------"
@@ -56,37 +55,35 @@ do
     # echo "   [√] 目标 Agent IP: $TARGET_IP"
     # =========== 结束 ==============
     # 计算位置 (排成一排)
+    DRONE_ID=$((i + 1))
+    AGENT_PORT=$((30880 + DRONE_ID))
     Y_POS=$(echo "scale=1; $DRONE_ID * 2.0" | bc)
  
-    # 核心逻辑：所有机型都使用 PX4_GZ_STANDALONE=1 
-    # 这样它们就不会尝试启动新世界，而是寻找现有的仿真环境PX4_UXRCE_DDS_HOST=$TARGET_IP \
     echo "   [*] 注入模型 $DRONE_ID 到 Gazebo..."
    
     if [ $DRONE_ID -eq 1 ]; then
         gnome-terminal -- bash -c "export RMW_IMPLEMENTATION=rmw_fastrtps_cpp && \
         cd $PX4_DIR && \
         export PX4_SYS_AUTOSTART=4001 && \
-        export PX4_GZ_STANDALONE=1 && \
-        export PX4_GZ_WORLD=$WORLD_NAME && \
-        export PX4_GZ_MODEL=x500 && \
-        export PX4_GZ_MODEL_POSE=\"0.0,${Y_POS},0.2\" && \
-        export PX4_UXRCE_DDS_NS=px4_${DRONE_ID} && \
-        export PX4_UXRCE_DDS_PORT=$AGENT_PORT && \
-        export PX4_UXRCE_DDS_HOST=192.168.0.17 && \
-        ./build/px4_sitl_default/bin/px4 -i ${DRONE_ID}; \
-        exec bash" &
-        sleep 12
-    else
-        gnome-terminal -- bash -c "export RMW_IMPLEMENTATION=rmw_fastrtps_cpp && \
-        cd $PX4_DIR && \
-        export GZ_VERSION=harmonic && \
-        export PX4_SYS_AUTOSTART=4001 && \
         export PX4_GZ_STANDALONE=0 && \
         export PX4_GZ_WORLD=$WORLD_NAME && \
         export PX4_GZ_MODEL=x500 && \
         export PX4_GZ_MODEL_POSE=\"0.0,${Y_POS},0.2\" && \
         export PX4_UXRCE_DDS_NS=px4_${DRONE_ID} && \
-        export PX4_UXRCE_DDS_PORT=$AGENT_PORT && \
+        export PX4_UXRCE_DDS_HOST=192.168.0.17 && \
+        ./build/px4_sitl_default/bin/px4 -i ${DRONE_ID}; \
+        exec bash" &
+        sleep 30
+    else
+        gnome-terminal -- bash -c "export RMW_IMPLEMENTATION=rmw_fastrtps_cpp && \
+        cd $PX4_DIR && \
+        export GZ_VERSION=harmonic && \
+        export PX4_SYS_AUTOSTART=4001 && \
+        export PX4_GZ_STANDALONE=1 && \
+        export PX4_GZ_WORLD=$WORLD_NAME && \
+        export PX4_GZ_MODEL=x500 && \
+        export PX4_GZ_MODEL_POSE=\"0.0,${Y_POS},0.2\" && \
+        export PX4_UXRCE_DDS_NS=px4_${DRONE_ID} && \ 
         export PX4_UXRCE_DDS_HOST=192.168.0.17 && \
         ./build/px4_sitl_default/bin/px4 -i $DRONE_ID; \
         exec bash" &
@@ -103,6 +100,11 @@ source ~/ros_gz_ws/install/setup.bash && \
 ros2 run ros_gz_bridge parameter_bridge '/clock@rosgraph_msgs/msg/Clock[gz.msgs.Clock'; exec bash"
 sleep 3
 
+echo "步骤 3: 启动mavlink数据转换代码..."
+gnome-terminal -- bash -c "
+source ~/swarm/tuopu/host_mavlink_bridge/install/setup.bash && \
+ros2 launch host_mavlink_bridge mavlink.launch.py ; exec bash"
+sleep 3
 echo "================================================"
 echo "🎉 全自动链路已建立：Gazebo -> 时钟 -> PX4集群"
 echo "================================================"

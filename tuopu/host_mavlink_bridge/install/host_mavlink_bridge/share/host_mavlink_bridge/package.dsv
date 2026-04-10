@@ -1,0 +1,8 @@
+source;share/host_mavlink_bridge/hook/cmake_prefix_path.ps1
+source;share/host_mavlink_bridge/hook/cmake_prefix_path.dsv
+source;share/host_mavlink_bridge/hook/cmake_prefix_path.sh
+source;share/host_mavlink_bridge/local_setup.bash
+source;share/host_mavlink_bridge/local_setup.dsv
+source;share/host_mavlink_bridge/local_setup.ps1
+source;share/host_mavlink_bridge/local_setup.sh
+source;share/host_mavlink_bridge/local_setup.zsh

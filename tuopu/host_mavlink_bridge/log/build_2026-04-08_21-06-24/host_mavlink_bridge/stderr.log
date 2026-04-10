@@ -1,0 +1,13 @@
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::parse_mavlink(DroneBridge&, mavlink_message_t&)[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:328:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct TelemetryPacket[m[K’ has no member named ‘[01m[Ksystem_status[m[K’
+  328 |             pkt.[01;31m[Ksystem_status[m[K = hb.system_status;
+      |                 [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:329:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct TelemetryPacket[m[K’ has no member named ‘[01m[Kbase_mode[m[K’
+  329 |             pkt.[01;31m[Kbase_mode[m[K = hb.base_mode;
+      |                 [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:330:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct TelemetryPacket[m[K’ has no member named ‘[01m[Kcustom_mode[m[K’
+  330 |             pkt.[01;31m[Kcustom_mode[m[K = hb.custom_mode;
+      |                 [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76：CMakeFiles/host_bridge.dir/src/mavlink.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/host_bridge.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

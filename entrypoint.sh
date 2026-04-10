@@ -21,7 +21,7 @@ export CYCLONEDDS_URI="<CycloneDDS><Domain><General><NetworkInterfaceAddress>eth
 
 export ROS_DOMAIN_ID=$((100 + DRONE_ID))  
 export ROS_LOCALHOST_ONLY=0
-export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
+# export RMW_IMPLEMENTATION=rmw_cyclonedds_cpp
 
 echo "------------------------------------------------"
 echo "Drone ID: $DRONE_ID"
@@ -36,9 +36,9 @@ cd /root/ws
 source install/setup.bash
 
 
-MicroXRCEAgent udp4 -p $AGENT_PORT &
-AGENT_PID=$!
-sleep 3
+# MicroXRCEAgent udp4 -p $AGENT_PORT &
+# AGENT_PID=$!
+# sleep 3
 
 
 until ping -c 1 $MASTER_IP > /dev/null 2>&1; do

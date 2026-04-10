@@ -1,0 +1,885 @@
+[0.000000] (-) TimerEvent: {}
+[0.000397] (micro_ros_msgs) JobQueued: {'identifier': 'micro_ros_msgs', 'dependencies': OrderedDict()}
+[0.000436] (micro_ros_agent) JobQueued: {'identifier': 'micro_ros_agent', 'dependencies': OrderedDict([('micro_ros_msgs', '/home/goodfly/swarm/micro/install/micro_ros_msgs')])}
+[0.000458] (micro_ros_msgs) JobStarted: {'identifier': 'micro_ros_msgs'}
+[0.013422] (micro_ros_msgs) JobProgress: {'identifier': 'micro_ros_msgs', 'progress': 'cmake'}
+[0.013749] (micro_ros_msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/goodfly/swarm/micro/src/micro_ros_msgs', '-DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/micro/install/micro_ros_msgs'], 'cwd': '/home/goodfly/swarm/micro/build/micro_ros_msgs', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/goodfly/PX4-Autopilot/build/px4_sitl_default/build_gz:'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:10808'), ('GZ_SIM_RESOURCE_PATH', '/home/goodfly/PX4-Autopilot/Tools/simulation/gz/worlds:/home/goodfly/PX4-Autopilot/Tools/simulation/gz/models'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'goodfly'), ('all_proxy', 'socks5://127.0.0.1:10808'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/goodfly'), ('OLDPWD', '/home/goodfly/swarm/micro/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2350'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:10808'), ('COLCON_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'goodfly'), ('ALL_PROXY', 'socks5://127.0.0.1:10808'), ('http_proxy', 'http://127.0.0.1:10808'), ('_', '/home/goodfly/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'goodfly'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/goodfly/.local/bin:/opt/ros/humble/bin:/home/goodfly/PX4-Autopilot/Tools/simulation/gz:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/goodfly/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/master1:@/tmp/.ICE-unix/2350,unix/master1:/tmp/.ICE-unix/2350'), ('XDG_MENU_PREFIX', 'gnome-'), ('ftp_proxy', 'http://127.0.0.1:10808/'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ce65eb92_9b3f_46d9_8763_f6ed972cc2ad'), ('GNOME_SETUP_DISPLAY', ':1'), ('KUBECONFIG', '/home/goodfly/.kube/config'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PX4_DIR', '/home/goodfly/PX4-Autopilot'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KDANM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/goodfly/swarm/micro/build/micro_ros_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('FTP_PROXY', 'http://127.0.0.1:10808/'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:10808'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble')]), 'shell': False}
+[0.060561] (micro_ros_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.099768] (-) TimerEvent: {}
+[0.101604] (micro_ros_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.107412] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.158087] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.166349] (micro_ros_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.166741] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.167139] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.169443] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.199866] (-) TimerEvent: {}
+[0.225991] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.236101] (micro_ros_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.236320] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.236655] (micro_ros_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.238569] (micro_ros_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.299940] (-) TimerEvent: {}
+[0.355080] (micro_ros_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[0.400026] (-) TimerEvent: {}
+[0.437180] (micro_ros_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[0.440740] (micro_ros_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.446340] (micro_ros_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.480694] (micro_ros_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.500109] (-) TimerEvent: {}
+[0.509795] (micro_ros_msgs) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[0.600213] (-) TimerEvent: {}
+[0.700440] (-) TimerEvent: {}
+[0.734274] (micro_ros_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[0.800545] (-) TimerEvent: {}
+[0.878814] (micro_ros_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.900654] (-) TimerEvent: {}
+[1.000883] (-) TimerEvent: {}
+[1.063532] (micro_ros_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.081170] (micro_ros_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[1.083480] (micro_ros_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[1.100968] (-) TimerEvent: {}
+[1.105756] (micro_ros_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[1.105950] (micro_ros_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[1.106028] (micro_ros_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[1.106097] (micro_ros_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[1.122660] (micro_ros_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[1.152652] (micro_ros_msgs) StdoutLine: {'line': b"-- Added test 'copyright' to check source files copyright and LICENSE\n"}
+[1.157622] (micro_ros_msgs) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.161817] (micro_ros_msgs) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.168777] (micro_ros_msgs) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.192787] (micro_ros_msgs) StdoutLine: {'line': b'-- Generating done\n'}
+[1.200520] (micro_ros_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/goodfly/swarm/micro/build/micro_ros_msgs\n'}
+[1.201075] (-) TimerEvent: {}
+[1.205153] (micro_ros_msgs) CommandEnded: {'returncode': 0}
+[1.205608] (micro_ros_msgs) JobProgress: {'identifier': 'micro_ros_msgs', 'progress': 'build'}
+[1.206526] (micro_ros_msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/goodfly/swarm/micro/build/micro_ros_msgs', '--', '-j16', '-l16'], 'cwd': '/home/goodfly/swarm/micro/build/micro_ros_msgs', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/goodfly/PX4-Autopilot/build/px4_sitl_default/build_gz:'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:10808'), ('GZ_SIM_RESOURCE_PATH', '/home/goodfly/PX4-Autopilot/Tools/simulation/gz/worlds:/home/goodfly/PX4-Autopilot/Tools/simulation/gz/models'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'goodfly'), ('all_proxy', 'socks5://127.0.0.1:10808'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/goodfly'), ('OLDPWD', '/home/goodfly/swarm/micro/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2350'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:10808'), ('COLCON_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'goodfly'), ('ALL_PROXY', 'socks5://127.0.0.1:10808'), ('http_proxy', 'http://127.0.0.1:10808'), ('_', '/home/goodfly/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'goodfly'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/goodfly/.local/bin:/opt/ros/humble/bin:/home/goodfly/PX4-Autopilot/Tools/simulation/gz:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/goodfly/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/master1:@/tmp/.ICE-unix/2350,unix/master1:/tmp/.ICE-unix/2350'), ('XDG_MENU_PREFIX', 'gnome-'), ('ftp_proxy', 'http://127.0.0.1:10808/'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ce65eb92_9b3f_46d9_8763_f6ed972cc2ad'), ('GNOME_SETUP_DISPLAY', ':1'), ('KUBECONFIG', '/home/goodfly/.kube/config'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PX4_DIR', '/home/goodfly/PX4-Autopilot'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KDANM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/goodfly/swarm/micro/build/micro_ros_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('FTP_PROXY', 'http://127.0.0.1:10808/'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:10808'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble')]), 'shell': False}
+[1.235816] (micro_ros_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[1.242642] (micro_ros_msgs) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[1.248913] (micro_ros_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_copy_micro_ros_msgs\n'}
+[1.301170] (-) TimerEvent: {}
+[1.401413] (-) TimerEvent: {}
+[1.462764] (micro_ros_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[1.463215] (micro_ros_msgs) StdoutLine: {'line': b'creating micro_ros_msgs.egg-info\n'}
+[1.463332] (micro_ros_msgs) StdoutLine: {'line': b'writing micro_ros_msgs.egg-info/PKG-INFO\n'}
+[1.463492] (micro_ros_msgs) StdoutLine: {'line': b'writing dependency_links to micro_ros_msgs.egg-info/dependency_links.txt\n'}
+[1.463657] (micro_ros_msgs) StdoutLine: {'line': b'writing top-level names to micro_ros_msgs.egg-info/top_level.txt\n'}
+[1.463781] (micro_ros_msgs) StdoutLine: {'line': b"writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'\n"}
+[1.465750] (micro_ros_msgs) StdoutLine: {'line': b"reading manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'\n"}
+[1.466101] (micro_ros_msgs) StdoutLine: {'line': b"writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'\n"}
+[1.485565] (micro_ros_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_micro_ros_msgs_egg\n'}
+[1.501526] (-) TimerEvent: {}
+[1.536210] (micro_ros_msgs) StdoutLine: {'line': b'[  4%] Built target micro_ros_msgs__cpp\n'}
+[1.544168] (micro_ros_msgs) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.544386] (micro_ros_msgs) StdoutLine: {'line': b'[  8%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.545373] (micro_ros_msgs) StdoutLine: {'line': b'[ 10%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[1.577903] (micro_ros_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__functions.c.o\x1b[0m\n'}
+[1.578139] (micro_ros_msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__functions.c.o\x1b[0m\n'}
+[1.578240] (micro_ros_msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__functions.c.o\x1b[0m\n'}
+[1.601607] (-) TimerEvent: {}
+[1.625559] (micro_ros_msgs) StdoutLine: {'line': b'[ 19%] \x1b[32m\x1b[1mLinking C shared library libmicro_ros_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[1.655355] (micro_ros_msgs) StdoutLine: {'line': b'[ 19%] Built target micro_ros_msgs__rosidl_generator_c\n'}
+[1.663053] (micro_ros_msgs) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[1.663927] (micro_ros_msgs) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[1.664073] (micro_ros_msgs) StdoutLine: {'line': b'[ 25%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[1.701698] (-) TimerEvent: {}
+[1.801964] (-) TimerEvent: {}
+[1.835569] (micro_ros_msgs) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/node__type_support.cpp.o\x1b[0m\n'}
+[1.836054] (micro_ros_msgs) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/entity__type_support.cpp.o\x1b[0m\n'}
+[1.836166] (micro_ros_msgs) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/micro_ros_msgs/msg/detail/graph__type_support.cpp.o\x1b[0m\n'}
+[1.869288] (micro_ros_msgs) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/graph__type_support.cpp.o\x1b[0m\n'}
+[1.870846] (micro_ros_msgs) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/entity__type_support.cpp.o\x1b[0m\n'}
+[1.871069] (micro_ros_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/micro_ros_msgs/msg/detail/dds_fastrtps/node__type_support.cpp.o\x1b[0m\n'}
+[1.880107] (micro_ros_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/node__type_support.cpp.o\x1b[0m\n'}
+[1.880296] (micro_ros_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/graph__type_support.cpp.o\x1b[0m\n'}
+[1.881149] (micro_ros_msgs) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/micro_ros_msgs/msg/entity__type_support.cpp.o\x1b[0m\n'}
+[1.902064] (-) TimerEvent: {}
+[2.002465] (-) TimerEvent: {}
+[2.022806] (micro_ros_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/graph__type_support.cpp.o\x1b[0m\n'}
+[2.033079] (micro_ros_msgs) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/node__type_support.cpp.o\x1b[0m\n'}
+[2.038156] (micro_ros_msgs) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/micro_ros_msgs/msg/entity__type_support.cpp.o\x1b[0m\n'}
+[2.057335] (micro_ros_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/node__type_support.c.o\x1b[0m\n'}
+[2.064003] (micro_ros_msgs) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/graph__type_support.c.o\x1b[0m\n'}
+[2.064283] (micro_ros_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/micro_ros_msgs/msg/detail/entity__type_support.c.o\x1b[0m\n'}
+[2.083152] (micro_ros_msgs) StdoutLine: {'line': b'[ 59%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[2.102598] (-) TimerEvent: {}
+[2.128082] (micro_ros_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32m\x1b[1mLinking C shared library libmicro_ros_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[2.147604] (micro_ros_msgs) StdoutLine: {'line': b'[ 61%] Built target micro_ros_msgs__rosidl_typesupport_c\n'}
+[2.165976] (micro_ros_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/node__type_support_c.cpp.o\x1b[0m\n'}
+[2.166222] (micro_ros_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/graph__type_support_c.cpp.o\x1b[0m\n'}
+[2.167133] (micro_ros_msgs) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/micro_ros_msgs/msg/detail/entity__type_support_c.cpp.o\x1b[0m\n'}
+[2.170670] (micro_ros_msgs) StdoutLine: {'line': b'[ 68%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c\n'}
+[2.204923] (-) TimerEvent: {}
+[2.264386] (micro_ros_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[2.305763] (-) TimerEvent: {}
+[2.313193] (micro_ros_msgs) StdoutLine: {'line': b'[ 70%] Built target micro_ros_msgs__rosidl_typesupport_cpp\n'}
+[2.405843] (-) TimerEvent: {}
+[2.435088] (micro_ros_msgs) StdoutLine: {'line': b'[ 72%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[2.445220] (micro_ros_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[2.505953] (-) TimerEvent: {}
+[2.516542] (micro_ros_msgs) StdoutLine: {'line': b'[ 74%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[2.528835] (micro_ros_msgs) StdoutLine: {'line': b'[ 74%] Built target micro_ros_msgs__rosidl_typesupport_introspection_cpp\n'}
+[2.552269] (micro_ros_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32m\x1b[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[2.606078] (-) TimerEvent: {}
+[2.622400] (micro_ros_msgs) StdoutLine: {'line': b'[ 76%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c\n'}
+[2.636301] (micro_ros_msgs) StdoutLine: {'line': b'[ 76%] Built target micro_ros_msgs\n'}
+[2.650081] (micro_ros_msgs) StdoutLine: {'line': b'[ 78%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[2.706114] (-) TimerEvent: {}
+[2.806326] (-) TimerEvent: {}
+[2.906568] (-) TimerEvent: {}
+[3.006804] (-) TimerEvent: {}
+[3.051862] (micro_ros_msgs) StdoutLine: {'line': b'[ 78%] Built target micro_ros_msgs__py\n'}
+[3.066841] (micro_ros_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_graph_s.c.o\x1b[0m\n'}
+[3.067042] (micro_ros_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_entity_s.c.o\x1b[0m\n'}
+[3.067141] (micro_ros_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_node_s.c.o\x1b[0m\n'}
+[3.106924] (-) TimerEvent: {}
+[3.172047] (micro_ros_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/libmicro_ros_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[3.200864] (micro_ros_msgs) StdoutLine: {'line': b'[ 87%] Built target micro_ros_msgs__rosidl_generator_py\n'}
+[3.207052] (-) TimerEvent: {}
+[3.216299] (micro_ros_msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[3.217310] (micro_ros_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[3.219676] (micro_ros_msgs) StdoutLine: {'line': b'[ 93%] \x1b[32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[3.290374] (micro_ros_msgs) StdoutLine: {'line': b'[ 95%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.291815] (micro_ros_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.301848] (micro_ros_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[3.307173] (-) TimerEvent: {}
+[3.315296] (micro_ros_msgs) StdoutLine: {'line': b'[100%] Built target micro_ros_msgs__rosidl_typesupport_c__pyext\n'}
+[3.316405] (micro_ros_msgs) StdoutLine: {'line': b'[100%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[3.325786] (micro_ros_msgs) StdoutLine: {'line': b'[100%] Built target micro_ros_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[3.334766] (micro_ros_msgs) CommandEnded: {'returncode': 0}
+[3.335339] (micro_ros_msgs) JobProgress: {'identifier': 'micro_ros_msgs', 'progress': 'install'}
+[3.341371] (micro_ros_msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/goodfly/swarm/micro/build/micro_ros_msgs'], 'cwd': '/home/goodfly/swarm/micro/build/micro_ros_msgs', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/goodfly/PX4-Autopilot/build/px4_sitl_default/build_gz:'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:10808'), ('GZ_SIM_RESOURCE_PATH', '/home/goodfly/PX4-Autopilot/Tools/simulation/gz/worlds:/home/goodfly/PX4-Autopilot/Tools/simulation/gz/models'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'goodfly'), ('all_proxy', 'socks5://127.0.0.1:10808'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/goodfly'), ('OLDPWD', '/home/goodfly/swarm/micro/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2350'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:10808'), ('COLCON_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'goodfly'), ('ALL_PROXY', 'socks5://127.0.0.1:10808'), ('http_proxy', 'http://127.0.0.1:10808'), ('_', '/home/goodfly/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'goodfly'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/goodfly/.local/bin:/opt/ros/humble/bin:/home/goodfly/PX4-Autopilot/Tools/simulation/gz:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/goodfly/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/master1:@/tmp/.ICE-unix/2350,unix/master1:/tmp/.ICE-unix/2350'), ('XDG_MENU_PREFIX', 'gnome-'), ('ftp_proxy', 'http://127.0.0.1:10808/'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ce65eb92_9b3f_46d9_8763_f6ed972cc2ad'), ('GNOME_SETUP_DISPLAY', ':1'), ('KUBECONFIG', '/home/goodfly/.kube/config'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PX4_DIR', '/home/goodfly/PX4-Autopilot'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KDANM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/goodfly/swarm/micro/build/micro_ros_msgs'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('FTP_PROXY', 'http://127.0.0.1:10808/'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:10808'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble')]), 'shell': False}
+[3.348103] (micro_ros_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[3.348340] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/ament_index/resource_index/rosidl_interfaces/micro_ros_msgs\n'}
+[3.348484] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs\n'}
+[3.348538] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg\n'}
+[3.348586] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[3.348634] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.h\n'}
+[3.348700] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail\n'}
+[3.348778] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.c\n'}
+[3.348825] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.c\n'}
+[3.348870] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.h\n'}
+[3.348914] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__functions.h\n'}
+[3.348977] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.h\n'}
+[3.349064] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.h\n'}
+[3.349147] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__functions.h\n'}
+[3.349229] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.h\n'}
+[3.349305] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.c\n'}
+[3.349367] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.h\n'}
+[3.349414] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__functions.h\n'}
+[3.349493] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.h\n'}
+[3.349537] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.h\n'}
+[3.349582] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.h\n'}
+[3.349627] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.sh\n'}
+[3.349689] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/environment/library_path.dsv\n'}
+[3.349751] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so\n'}
+[3.349853] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so" to ""\n'}
+[3.349915] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs\n'}
+[3.349977] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg\n'}
+[3.350057] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[3.350109] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail\n'}
+[3.350154] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_c.h\n'}
+[3.350219] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_c.h\n'}
+[3.350264] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_c.h\n'}
+[3.350321] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[3.350420] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[3.350483] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs\n'}
+[3.350546] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg\n'}
+[3.350623] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[3.350677] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail\n'}
+[3.350722] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_c.h\n'}
+[3.350768] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_c.h\n'}
+[3.350836] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.c\n'}
+[3.350885] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.c\n'}
+[3.350947] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.c\n'}
+[3.351020] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_c.h\n'}
+[3.351086] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so\n'}
+[3.351284] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[3.351346] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so\n'}
+[3.351481] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_c.so" to ""\n'}
+[3.351552] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs\n'}
+[3.351597] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg\n'}
+[3.351658] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[3.351704] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/node.hpp\n'}
+[3.351768] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/graph.hpp\n'}
+[3.351813] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail\n'}
+[3.351873] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.hpp\n'}
+[3.351946] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__struct.hpp\n'}
+[3.351993] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__struct.hpp\n'}
+[3.352065] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__traits.hpp\n'}
+[3.352112] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__builder.hpp\n'}
+[3.352173] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__builder.hpp\n'}
+[3.352247] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__traits.hpp\n'}
+[3.352306] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__traits.hpp\n'}
+[3.352353] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.hpp\n'}
+[3.352399] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.hpp\n'}
+[3.352459] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__builder.hpp\n'}
+[3.352526] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__struct.hpp\n'}
+[3.352573] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/entity.hpp\n'}
+[3.352633] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs\n'}
+[3.352710] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg\n'}
+[3.352757] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail\n'}
+[3.352801] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.352846] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.352906] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/dds_fastrtps\n'}
+[3.352978] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[3.353036] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[3.353082] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[3.353162] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[3.353225] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs\n'}
+[3.353286] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg\n'}
+[3.353364] (micro_ros_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail\n'}
+[3.353415] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.353469] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/graph__type_support.cpp\n'}
+[3.353556] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__type_support.cpp\n'}
+[3.353612] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__type_support.cpp\n'}
+[3.353666] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/entity__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.353725] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/include/micro_ros_msgs/micro_ros_msgs/msg/detail/node__rosidl_typesupport_introspection_cpp.hpp\n'}
+[3.353828] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[3.354095] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[3.354161] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so\n'}
+[3.354322] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[3.354407] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.sh\n'}
+[3.354504] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/environment/pythonpath.dsv\n'}
+[3.354605] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-6.0.0-py3.10.egg-info\n'}
+[3.354673] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-6.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[3.354738] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-6.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[3.354794] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-6.0.0-py3.10.egg-info/PKG-INFO\n'}
+[3.354854] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs-6.0.0-py3.10.egg-info/top_level.txt\n'}
+[3.354911] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs\n'}
+[3.354967] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/__init__.py\n'}
+[3.355061] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg\n'}
+[3.355114] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph_s.c\n'}
+[3.355189] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph.py\n'}
+[3.355252] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/__init__.py\n'}
+[3.355378] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity.py\n'}
+[3.355425] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node_s.c\n'}
+[3.355491] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node.py\n'}
+[3.355549] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity_s.c\n'}
+[3.355606] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/libmicro_ros_msgs__rosidl_generator_py.so\n'}
+[3.355777] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.355870] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.355958] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[3.356109] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[3.356201] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[3.356273] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.385048] (micro_ros_msgs) StdoutLine: {'line': b"Listing '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs'...\n"}
+[3.385187] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/__init__.py'...\n"}
+[3.385246] (micro_ros_msgs) StdoutLine: {'line': b"Listing '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg'...\n"}
+[3.385296] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/__init__.py'...\n"}
+[3.385341] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_entity.py'...\n"}
+[3.385394] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_graph.py'...\n"}
+[3.385438] (micro_ros_msgs) StdoutLine: {'line': b"Compiling '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/msg/_node.py'...\n"}
+[3.388895] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.389239] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.389422] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.389699] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.389879] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[3.390123] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages/micro_ros_msgs/micro_ros_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[3.390220] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so\n'}
+[3.390514] (micro_ros_msgs) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_py.so" to ""\n'}
+[3.390650] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.idl\n'}
+[3.390768] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.idl\n'}
+[3.390879] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.idl\n'}
+[3.390988] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/msg/Graph.msg\n'}
+[3.391116] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/msg/Node.msg\n'}
+[3.391229] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/msg/Entity.msg\n'}
+[3.391394] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/ament_index/resource_index/package_run_dependencies/micro_ros_msgs\n'}
+[3.391560] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/ament_index/resource_index/parent_prefix_path/micro_ros_msgs\n'}
+[3.391687] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.sh\n'}
+[3.391809] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/environment/ament_prefix_path.dsv\n'}
+[3.391935] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.sh\n'}
+[3.392070] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/environment/path.dsv\n'}
+[3.392201] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.bash\n'}
+[3.392322] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.sh\n'}
+[3.392446] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.zsh\n'}
+[3.392573] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/local_setup.dsv\n'}
+[3.392694] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/package.dsv\n'}
+[3.392856] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/ament_index/resource_index/packages/micro_ros_msgs\n'}
+[3.393025] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport.cmake\n'}
+[3.393161] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[3.393304] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[3.393443] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[3.393598] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[3.393760] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[3.393872] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport.cmake\n'}
+[3.394033] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[3.394178] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_cppExport.cmake\n'}
+[3.394311] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[3.394444] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[3.394604] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[3.394723] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[3.394895] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[3.395044] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[3.395171] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport.cmake\n'}
+[3.395292] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/export_micro_ros_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[3.395414] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[3.395537] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[3.395659] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[3.395793] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[3.395923] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[3.396057] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[3.396194] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[3.396340] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig.cmake\n'}
+[3.396630] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake/micro_ros_msgsConfig-version.cmake\n'}
+[3.396720] (micro_ros_msgs) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/package.xml\n'}
+[3.398792] (micro_ros_msgs) CommandEnded: {'returncode': 0}
+[3.409618] (-) TimerEvent: {}
+[3.424026] (micro_ros_msgs) JobEnded: {'identifier': 'micro_ros_msgs', 'rc': 0}
+[3.424573] (micro_ros_agent) JobStarted: {'identifier': 'micro_ros_agent'}
+[3.431271] (micro_ros_agent) JobProgress: {'identifier': 'micro_ros_agent', 'progress': 'cmake'}
+[3.431644] (micro_ros_agent) Command: {'cmd': ['/usr/bin/cmake', '/home/goodfly/swarm/micro/src/micro_ros_agent/micro_ros_agent', '-DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/micro/install/micro_ros_agent'], 'cwd': '/home/goodfly/swarm/micro/build/micro_ros_agent', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/goodfly/PX4-Autopilot/build/px4_sitl_default/build_gz:'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:10808'), ('GZ_SIM_RESOURCE_PATH', '/home/goodfly/PX4-Autopilot/Tools/simulation/gz/worlds:/home/goodfly/PX4-Autopilot/Tools/simulation/gz/models'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'goodfly'), ('all_proxy', 'socks5://127.0.0.1:10808'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/goodfly'), ('OLDPWD', '/home/goodfly/swarm/micro/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2350'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:10808'), ('COLCON_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'goodfly'), ('ALL_PROXY', 'socks5://127.0.0.1:10808'), ('http_proxy', 'http://127.0.0.1:10808'), ('_', '/home/goodfly/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'goodfly'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/goodfly/.local/bin:/opt/ros/humble/bin:/home/goodfly/PX4-Autopilot/Tools/simulation/gz:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/goodfly/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/master1:@/tmp/.ICE-unix/2350,unix/master1:/tmp/.ICE-unix/2350'), ('XDG_MENU_PREFIX', 'gnome-'), ('ftp_proxy', 'http://127.0.0.1:10808/'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ce65eb92_9b3f_46d9_8763_f6ed972cc2ad'), ('GNOME_SETUP_DISPLAY', ':1'), ('KUBECONFIG', '/home/goodfly/.kube/config'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PX4_DIR', '/home/goodfly/PX4-Autopilot'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KDANM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/goodfly/swarm/micro/build/micro_ros_agent'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('FTP_PROXY', 'http://127.0.0.1:10808/'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:10808'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble')]), 'shell': False}
+[3.475085] (micro_ros_agent) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[3.479839] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[3.509716] (-) TimerEvent: {}
+[3.526405] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[3.532249] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[3.532450] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[3.532632] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[3.569413] (micro_ros_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[3.574139] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[3.609802] (-) TimerEvent: {}
+[3.629843] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.636687] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.636842] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.637175] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.664079] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[3.666403] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[3.667311] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/goodfly/swarm/micro/build/micro_ros_agent\n'}
+[3.671071] (micro_ros_agent) CommandEnded: {'returncode': 0}
+[3.671699] (micro_ros_agent) JobProgress: {'identifier': 'micro_ros_agent', 'progress': 'build'}
+[3.671732] (micro_ros_agent) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/goodfly/swarm/micro/build/micro_ros_agent', '--', '-j16', '-l16'], 'cwd': '/home/goodfly/swarm/micro/build/micro_ros_agent', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/goodfly/PX4-Autopilot/build/px4_sitl_default/build_gz:'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:10808'), ('GZ_SIM_RESOURCE_PATH', '/home/goodfly/PX4-Autopilot/Tools/simulation/gz/worlds:/home/goodfly/PX4-Autopilot/Tools/simulation/gz/models'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'goodfly'), ('all_proxy', 'socks5://127.0.0.1:10808'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/goodfly'), ('OLDPWD', '/home/goodfly/swarm/micro/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2350'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:10808'), ('COLCON_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'goodfly'), ('ALL_PROXY', 'socks5://127.0.0.1:10808'), ('http_proxy', 'http://127.0.0.1:10808'), ('_', '/home/goodfly/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'goodfly'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/goodfly/.local/bin:/opt/ros/humble/bin:/home/goodfly/PX4-Autopilot/Tools/simulation/gz:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/goodfly/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/master1:@/tmp/.ICE-unix/2350,unix/master1:/tmp/.ICE-unix/2350'), ('XDG_MENU_PREFIX', 'gnome-'), ('ftp_proxy', 'http://127.0.0.1:10808/'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ce65eb92_9b3f_46d9_8763_f6ed972cc2ad'), ('GNOME_SETUP_DISPLAY', ':1'), ('KUBECONFIG', '/home/goodfly/.kube/config'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PX4_DIR', '/home/goodfly/PX4-Autopilot'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KDANM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/goodfly/swarm/micro/build/micro_ros_agent'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('FTP_PROXY', 'http://127.0.0.1:10808/'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:10808'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble')]), 'shell': False}
+[3.703369] (micro_ros_agent) StdoutLine: {'line': b"[  6%] \x1b[34m\x1b[1mCreating directories for 'xrceagent'\x1b[0m\n"}
+[3.709881] (-) TimerEvent: {}
+[3.753399] (micro_ros_agent) StdoutLine: {'line': b"[ 12%] \x1b[34m\x1b[1mPerforming download step (git clone) for 'xrceagent'\x1b[0m\n"}
+[3.766946] (micro_ros_agent) StderrLine: {'line': b"\xe6\xad\xa3\xe5\x85\x8b\xe9\x9a\x86\xe5\x88\xb0 'xrceagent'...\n"}
+[3.809973] (-) TimerEvent: {}
+[3.910197] (-) TimerEvent: {}
+[4.010403] (-) TimerEvent: {}
+[4.110666] (-) TimerEvent: {}
+[4.210939] (-) TimerEvent: {}
+[4.311279] (-) TimerEvent: {}
+[4.411521] (-) TimerEvent: {}
+[4.511781] (-) TimerEvent: {}
+[4.612009] (-) TimerEvent: {}
+[4.712251] (-) TimerEvent: {}
+[4.812461] (-) TimerEvent: {}
+[4.912716] (-) TimerEvent: {}
+[5.012952] (-) TimerEvent: {}
+[5.113211] (-) TimerEvent: {}
+[5.213457] (-) TimerEvent: {}
+[5.313685] (-) TimerEvent: {}
+[5.413932] (-) TimerEvent: {}
+[5.514196] (-) TimerEvent: {}
+[5.614449] (-) TimerEvent: {}
+[5.714719] (-) TimerEvent: {}
+[5.814984] (-) TimerEvent: {}
+[5.915210] (-) TimerEvent: {}
+[6.015458] (-) TimerEvent: {}
+[6.115687] (-) TimerEvent: {}
+[6.216025] (-) TimerEvent: {}
+[6.290871] (micro_ros_agent) StderrLine: {'line': b'HEAD \xe7\x9b\xae\xe5\x89\x8d\xe4\xbd\x8d\xe4\xba\x8e 57d0862 Release v2.4.2\n'}
+[6.316061] (-) TimerEvent: {}
+[6.325385] (micro_ros_agent) StdoutLine: {'line': b"[ 18%] \x1b[34m\x1b[1mPerforming update step for 'xrceagent'\x1b[0m\n"}
+[6.340916] (micro_ros_agent) StdoutLine: {'line': b"[ 25%] \x1b[34m\x1b[1mNo patch step for 'xrceagent'\x1b[0m\n"}
+[6.357642] (micro_ros_agent) StdoutLine: {'line': b"[ 31%] \x1b[34m\x1b[1mPerforming configure step for 'xrceagent'\x1b[0m\n"}
+[6.363377] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/goodfly/swarm/micro/build/micro_ros_agent/agent/tmp/xrceagent-cache-.cmake\n'}
+[6.399028] (micro_ros_agent) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[6.403749] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[6.416151] (-) TimerEvent: {}
+[6.449871] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[6.456218] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[6.456397] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[6.456706] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[6.494725] (micro_ros_agent) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[6.499473] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[6.516235] (-) TimerEvent: {}
+[6.557444] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[6.564033] (micro_ros_agent) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[6.564265] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[6.564620] (micro_ros_agent) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[6.568463] (micro_ros_agent) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[6.616323] (-) TimerEvent: {}
+[6.616803] (micro_ros_agent) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[6.616966] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[6.667567] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[6.668191] (micro_ros_agent) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[6.677046] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.678586] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[6.678982] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/goodfly/swarm/micro/build/micro_ros_agent/agent/src/xrceagent-build\n'}
+[6.692921] (micro_ros_agent) StdoutLine: {'line': b"[ 37%] \x1b[34m\x1b[1mPerforming build step for 'xrceagent'\x1b[0m\n"}
+[6.716420] (-) TimerEvent: {}
+[6.720744] (micro_ros_agent) StdoutLine: {'line': b"[ 12%] \x1b[34m\x1b[1mCreating directories for 'uagent'\x1b[0m\n"}
+[6.775547] (micro_ros_agent) StdoutLine: {'line': b"[ 25%] \x1b[34m\x1b[1mNo download step for 'uagent'\x1b[0m\n"}
+[6.792287] (micro_ros_agent) StdoutLine: {'line': b"[ 37%] \x1b[34m\x1b[1mNo update step for 'uagent'\x1b[0m\n"}
+[6.809674] (micro_ros_agent) StdoutLine: {'line': b"[ 50%] \x1b[34m\x1b[1mNo patch step for 'uagent'\x1b[0m\n"}
+[6.816517] (-) TimerEvent: {}
+[6.828326] (micro_ros_agent) StdoutLine: {'line': b"[ 62%] \x1b[34m\x1b[1mPerforming configure step for 'uagent'\x1b[0m\n"}
+[6.834223] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/goodfly/swarm/micro/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/tmp/uagent-cache-.cmake\n'}
+[6.837838] (micro_ros_agent) StdoutLine: {'line': b"-- Setting build type to 'Release' as none was specified.\n"}
+[6.858593] (micro_ros_agent) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /usr/share/cmake-3.22/Modules/FindPackageHandleStandardArgs.cmake:438 (message):\n'}
+[6.858727] (micro_ros_agent) StderrLine: {'line': b'  The package name passed to `find_package_handle_standard_args` (tinyxml2)\n'}
+[6.858779] (micro_ros_agent) StderrLine: {'line': b'  does not match the name of the calling package (TinyXML2).  This can lead\n'}
+[6.858826] (micro_ros_agent) StderrLine: {'line': b'  to problems in calling code that expects `find_package` result variables\n'}
+[6.858871] (micro_ros_agent) StderrLine: {'line': b'  (e.g., `_FOUND`) to follow a certain pattern.\n'}
+[6.858919] (micro_ros_agent) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[6.858965] (micro_ros_agent) StderrLine: {'line': b'  cmake/modules/FindTinyXML2.cmake:40 (find_package_handle_standard_args)\n'}
+[6.859009] (micro_ros_agent) StderrLine: {'line': b'  /opt/ros/humble/share/fastrtps/cmake/fastrtps-config.cmake:51 (find_package)\n'}
+[6.859131] (micro_ros_agent) StderrLine: {'line': b'  CMakeLists.txt:153 (find_package)\n'}
+[6.859197] (micro_ros_agent) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.859244] (micro_ros_agent) StderrLine: {'line': b'\x1b[0m\n'}
+[6.859287] (micro_ros_agent) StdoutLine: {'line': b'-- Found tinyxml2: /usr/lib/x86_64-linux-gnu/libtinyxml2.so  \n'}
+[6.891303] (micro_ros_agent) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[6.898358] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[6.906730] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[6.907154] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/goodfly/swarm/micro/build/micro_ros_agent/agent/src/xrceagent-build\n'}
+[6.916631] (-) TimerEvent: {}
+[6.920674] (micro_ros_agent) StdoutLine: {'line': b"[ 75%] \x1b[34m\x1b[1mPerforming build step for 'uagent'\x1b[0m\n"}
+[6.958227] (micro_ros_agent) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o\x1b[0m\n'}
+[6.958487] (micro_ros_agent) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o\x1b[0m\n'}
+[6.959346] (micro_ros_agent) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o\x1b[0m\n'}
+[6.959450] (micro_ros_agent) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o\x1b[0m\n'}
+[6.959539] (micro_ros_agent) StdoutLine: {'line': b'[ 11%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o\x1b[0m\n'}
+[6.959616] (micro_ros_agent) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o\x1b[0m\n'}
+[6.959693] (micro_ros_agent) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o\x1b[0m\n'}
+[6.959780] (micro_ros_agent) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o\x1b[0m\n'}
+[6.959859] (micro_ros_agent) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o\x1b[0m\n'}
+[6.959935] (micro_ros_agent) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o\x1b[0m\n'}
+[6.960715] (micro_ros_agent) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o\x1b[0m\n'}
+[6.960852] (micro_ros_agent) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o\x1b[0m\n'}
+[6.962001] (micro_ros_agent) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o\x1b[0m\n'}
+[6.962141] (micro_ros_agent) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o\x1b[0m\n'}
+[6.967044] (micro_ros_agent) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o\x1b[0m\n'}
+[6.972175] (micro_ros_agent) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o\x1b[0m\n'}
+[7.016735] (-) TimerEvent: {}
+[7.120727] (-) TimerEvent: {}
+[7.221066] (-) TimerEvent: {}
+[7.321413] (-) TimerEvent: {}
+[7.421770] (-) TimerEvent: {}
+[7.524088] (-) TimerEvent: {}
+[7.624434] (-) TimerEvent: {}
+[7.725046] (-) TimerEvent: {}
+[7.725930] (micro_ros_agent) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o\x1b[0m\n'}
+[7.825355] (-) TimerEvent: {}
+[7.868136] (micro_ros_agent) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o\x1b[0m\n'}
+[7.928095] (-) TimerEvent: {}
+[8.028495] (-) TimerEvent: {}
+[8.128870] (-) TimerEvent: {}
+[8.229510] (-) TimerEvent: {}
+[8.330092] (-) TimerEvent: {}
+[8.343125] (micro_ros_agent) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o\x1b[0m\n'}
+[8.393133] (micro_ros_agent) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o\x1b[0m\n'}
+[8.430201] (-) TimerEvent: {}
+[8.530679] (-) TimerEvent: {}
+[8.567834] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o\x1b[0m\n'}
+[8.605647] (micro_ros_agent) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o\x1b[0m\n'}
+[8.630786] (-) TimerEvent: {}
+[8.661213] (micro_ros_agent) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o\x1b[0m\n'}
+[8.730893] (-) TimerEvent: {}
+[8.831957] (-) TimerEvent: {}
+[8.880081] (micro_ros_agent) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o\x1b[0m\n'}
+[8.932071] (-) TimerEvent: {}
+[9.032424] (-) TimerEvent: {}
+[9.134217] (-) TimerEvent: {}
+[9.234580] (-) TimerEvent: {}
+[9.337094] (-) TimerEvent: {}
+[9.437466] (-) TimerEvent: {}
+[9.537825] (-) TimerEvent: {}
+[9.638208] (-) TimerEvent: {}
+[9.740401] (-) TimerEvent: {}
+[9.840774] (-) TimerEvent: {}
+[9.944207] (-) TimerEvent: {}
+[10.048408] (-) TimerEvent: {}
+[10.149989] (-) TimerEvent: {}
+[10.256090] (-) TimerEvent: {}
+[10.364093] (-) TimerEvent: {}
+[10.464459] (-) TimerEvent: {}
+[10.567319] (-) TimerEvent: {}
+[10.679342] (-) TimerEvent: {}
+[10.779899] (-) TimerEvent: {}
+[10.883309] (-) TimerEvent: {}
+[10.985738] (-) TimerEvent: {}
+[10.990161] (micro_ros_agent) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o\x1b[0m\n'}
+[11.084685] (-) TimerEvent: {}
+[11.185086] (-) TimerEvent: {}
+[11.288574] (-) TimerEvent: {}
+[11.388890] (-) TimerEvent: {}
+[11.481580] (micro_ros_agent) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o\x1b[0m\n'}
+[11.489002] (-) TimerEvent: {}
+[11.591093] (-) TimerEvent: {}
+[11.691454] (-) TimerEvent: {}
+[11.757522] (micro_ros_agent) StdoutLine: {'line': b'[ 64%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o\x1b[0m\n'}
+[11.791897] (-) TimerEvent: {}
+[11.866712] (micro_ros_agent) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o\x1b[0m\n'}
+[11.894219] (-) TimerEvent: {}
+[11.998251] (-) TimerEvent: {}
+[12.098786] (-) TimerEvent: {}
+[12.099237] (micro_ros_agent) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o\x1b[0m\n'}
+[12.178077] (micro_ros_agent) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o\x1b[0m\n'}
+[12.199097] (-) TimerEvent: {}
+[12.215265] (micro_ros_agent) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o\x1b[0m\n'}
+[12.299203] (-) TimerEvent: {}
+[12.399545] (-) TimerEvent: {}
+[12.499900] (-) TimerEvent: {}
+[12.603098] (-) TimerEvent: {}
+[12.609919] (micro_ros_agent) StdoutLine: {'line': b'[ 76%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o\x1b[0m\n'}
+[12.703204] (-) TimerEvent: {}
+[12.803674] (-) TimerEvent: {}
+[12.904191] (-) TimerEvent: {}
+[13.006874] (-) TimerEvent: {}
+[13.120096] (-) TimerEvent: {}
+[13.220451] (-) TimerEvent: {}
+[13.320815] (-) TimerEvent: {}
+[13.421197] (-) TimerEvent: {}
+[13.521718] (-) TimerEvent: {}
+[13.625087] (-) TimerEvent: {}
+[13.712563] (micro_ros_agent) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o\x1b[0m\n'}
+[13.719282] (micro_ros_agent) StdoutLine: {'line': b'[ 80%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o\x1b[0m\n'}
+[13.727088] (-) TimerEvent: {}
+[13.827745] (-) TimerEvent: {}
+[13.928111] (-) TimerEvent: {}
+[14.030928] (-) TimerEvent: {}
+[14.131279] (-) TimerEvent: {}
+[14.231601] (-) TimerEvent: {}
+[14.332085] (-) TimerEvent: {}
+[14.382558] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o\x1b[0m\n'}
+[14.433551] (-) TimerEvent: {}
+[14.533925] (-) TimerEvent: {}
+[14.578140] (micro_ros_agent) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o\x1b[0m\n'}
+[14.634025] (-) TimerEvent: {}
+[14.738205] (-) TimerEvent: {}
+[14.838527] (-) TimerEvent: {}
+[14.938859] (-) TimerEvent: {}
+[15.039359] (-) TimerEvent: {}
+[15.139830] (-) TimerEvent: {}
+[15.243077] (-) TimerEvent: {}
+[15.331008] (micro_ros_agent) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o\x1b[0m\n'}
+[15.343192] (-) TimerEvent: {}
+[15.443688] (-) TimerEvent: {}
+[15.544183] (-) TimerEvent: {}
+[15.644650] (-) TimerEvent: {}
+[15.748432] (-) TimerEvent: {}
+[15.848961] (-) TimerEvent: {}
+[15.949351] (-) TimerEvent: {}
+[16.049856] (-) TimerEvent: {}
+[16.150224] (-) TimerEvent: {}
+[16.183152] (micro_ros_agent) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o\x1b[0m\n'}
+[16.236038] (micro_ros_agent) StdoutLine: {'line': b'[ 92%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o\x1b[0m\n'}
+[16.250342] (-) TimerEvent: {}
+[16.269148] (micro_ros_agent) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o\x1b[0m\n'}
+[16.350280] (micro_ros_agent) StdoutLine: {'line': b'[ 97%] \x1b[32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o\x1b[0m\n'}
+[16.350506] (-) TimerEvent: {}
+[16.450752] (-) TimerEvent: {}
+[16.551072] (-) TimerEvent: {}
+[16.651528] (-) TimerEvent: {}
+[16.751925] (-) TimerEvent: {}
+[16.852440] (-) TimerEvent: {}
+[16.952920] (-) TimerEvent: {}
+[17.053409] (-) TimerEvent: {}
+[17.153720] (-) TimerEvent: {}
+[17.254061] (-) TimerEvent: {}
+[17.354336] (-) TimerEvent: {}
+[17.455081] (-) TimerEvent: {}
+[17.555403] (-) TimerEvent: {}
+[17.655644] (-) TimerEvent: {}
+[17.755950] (-) TimerEvent: {}
+[17.856266] (-) TimerEvent: {}
+[17.956554] (-) TimerEvent: {}
+[18.056831] (-) TimerEvent: {}
+[18.157092] (-) TimerEvent: {}
+[18.257411] (-) TimerEvent: {}
+[18.357701] (-) TimerEvent: {}
+[18.457984] (-) TimerEvent: {}
+[18.558279] (-) TimerEvent: {}
+[18.658575] (-) TimerEvent: {}
+[18.758865] (-) TimerEvent: {}
+[18.859139] (-) TimerEvent: {}
+[18.959420] (-) TimerEvent: {}
+[19.059690] (-) TimerEvent: {}
+[19.159968] (-) TimerEvent: {}
+[19.260260] (-) TimerEvent: {}
+[19.360552] (-) TimerEvent: {}
+[19.460827] (-) TimerEvent: {}
+[19.561064] (-) TimerEvent: {}
+[19.661287] (-) TimerEvent: {}
+[19.761518] (-) TimerEvent: {}
+[19.861852] (-) TimerEvent: {}
+[19.962101] (-) TimerEvent: {}
+[20.062336] (-) TimerEvent: {}
+[20.162584] (-) TimerEvent: {}
+[20.262836] (-) TimerEvent: {}
+[20.363093] (-) TimerEvent: {}
+[20.463366] (-) TimerEvent: {}
+[20.563627] (-) TimerEvent: {}
+[20.663873] (-) TimerEvent: {}
+[20.764106] (-) TimerEvent: {}
+[20.864335] (-) TimerEvent: {}
+[20.964585] (-) TimerEvent: {}
+[21.064788] (-) TimerEvent: {}
+[21.165031] (-) TimerEvent: {}
+[21.265246] (-) TimerEvent: {}
+[21.365487] (-) TimerEvent: {}
+[21.465729] (-) TimerEvent: {}
+[21.565961] (-) TimerEvent: {}
+[21.666172] (-) TimerEvent: {}
+[21.766403] (-) TimerEvent: {}
+[21.866625] (-) TimerEvent: {}
+[21.966834] (-) TimerEvent: {}
+[21.996251] (micro_ros_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libmicroxrcedds_agent.so\x1b[0m\n'}
+[22.066962] (-) TimerEvent: {}
+[22.167199] (-) TimerEvent: {}
+[22.222633] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target microxrcedds_agent\n'}
+[22.238463] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mNo install step for 'uagent'\x1b[0m\n"}
+[22.254056] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mCompleted 'uagent'\x1b[0m\n"}
+[22.267284] (-) TimerEvent: {}
+[22.274150] (micro_ros_agent) StdoutLine: {'line': b'Built target uagent\n'}
+[22.290955] (micro_ros_agent) StdoutLine: {'line': b"[ 43%] \x1b[34m\x1b[1mPerforming install step for 'xrceagent'\x1b[0m\n"}
+[22.322879] (micro_ros_agent) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target microxrcedds_agent\x1b[0m\n'}
+[22.356818] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target microxrcedds_agent\n'}
+[22.367390] (-) TimerEvent: {}
+[22.368705] (micro_ros_agent) StdoutLine: {'line': b'\x1b[36mInstall the project...\x1b[0m\n'}
+[22.374119] (micro_ros_agent) StdoutLine: {'line': b'-- Install configuration: "Release"\n'}
+[22.374343] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.2\n'}
+[22.376311] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4\n'}
+[22.376477] (micro_ros_agent) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.2" to ""\n'}
+[22.376598] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/lib/libmicroxrcedds_agent.so\n'}
+[22.376719] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent\n'}
+[22.376858] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/reader\n'}
+[22.377000] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/reader/Reader.hpp\n'}
+[22.377151] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/replier\n'}
+[22.377266] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/replier/Replier.hpp\n'}
+[22.377376] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/scheduler\n'}
+[22.377499] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/scheduler/Scheduler.hpp\n'}
+[22.377592] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/scheduler/PacketScheduler.hpp\n'}
+[22.377722] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/AgentInstance.hpp\n'}
+[22.377821] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/subscriber\n'}
+[22.377926] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/subscriber/Subscriber.hpp\n'}
+[22.378023] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/requester\n'}
+[22.378148] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/requester/Requester.hpp\n'}
+[22.378227] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/Agent.hpp\n'}
+[22.378304] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware\n'}
+[22.378389] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/ced\n'}
+[22.378478] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp\n'}
+[22.378577] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedEntities.hpp\n'}
+[22.378675] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/fast\n'}
+[22.378775] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp\n'}
+[22.378873] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastEntities.hpp\n'}
+[22.378974] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/fastdds\n'}
+[22.379070] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp\n'}
+[22.379178] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp\n'}
+[22.379299] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/utils\n'}
+[22.379398] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/utils/Callbacks.hpp\n'}
+[22.379500] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/middleware/Middleware.hpp\n'}
+[22.379584] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/types\n'}
+[22.379643] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/types/TopicPubSubType.hpp\n'}
+[22.379691] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/types/XRCETypes.hpp\n'}
+[22.379764] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/types/Optional.hpp\n'}
+[22.379812] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/types/SubMessageHeader.hpp\n'}
+[22.379861] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/types/MessageHeader.hpp\n'}
+[22.379911] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/participant\n'}
+[22.379980] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/participant/Participant.hpp\n'}
+[22.380041] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/topic\n'}
+[22.380087] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/topic/Topic.hpp\n'}
+[22.380134] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/datawriter\n'}
+[22.380194] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/datawriter/DataWriter.hpp\n'}
+[22.380244] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils\n'}
+[22.380291] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils/SeqNum.hpp\n'}
+[22.380367] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils/SharedMutexPriority.hpp\n'}
+[22.380416] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils/Color.hpp\n'}
+[22.380464] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils/SharedMutex.hpp\n'}
+[22.380536] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils/ArgumentParser.hpp\n'}
+[22.380593] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils/Time.hpp\n'}
+[22.380649] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils/Functions.hpp\n'}
+[22.380698] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils/TokenBucket.hpp\n'}
+[22.380748] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/utils/Conversion.hpp\n'}
+[22.380810] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/Root.hpp\n'}
+[22.380867] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/processor\n'}
+[22.380924] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/processor/Processor.hpp\n'}
+[22.380983] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/p2p\n'}
+[22.381048] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/p2p/InternalClient.hpp\n'}
+[22.381108] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/p2p/InternalClientManager.hpp\n'}
+[22.381160] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/visibility.hpp\n'}
+[22.381225] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport\n'}
+[22.381276] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/serial\n'}
+[22.381326] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp\n'}
+[22.381374] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h\n'}
+[22.381445] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp\n'}
+[22.381505] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp\n'}
+[22.381552] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp\n'}
+[22.381599] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp\n'}
+[22.381663] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/can\n'}
+[22.381719] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp\n'}
+[22.381773] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/Server.hpp\n'}
+[22.381832] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/stream_framing\n'}
+[22.381888] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp\n'}
+[22.381946] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/TransportRc.hpp\n'}
+[22.382003] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/SessionManager.hpp\n'}
+[22.382084] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/custom\n'}
+[22.382141] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/custom/CustomAgent.hpp\n'}
+[22.382190] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/util\n'}
+[22.382239] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp\n'}
+[22.382286] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp\n'}
+[22.382333] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/p2p\n'}
+[22.382396] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp\n'}
+[22.382453] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp\n'}
+[22.382520] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/udp\n'}
+[22.382579] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp\n'}
+[22.382636] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp\n'}
+[22.382703] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp\n'}
+[22.382751] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp\n'}
+[22.382797] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/endpoint\n'}
+[22.382845] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp\n'}
+[22.382906] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp\n'}
+[22.382965] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp\n'}
+[22.383033] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp\n'}
+[22.383101] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp\n'}
+[22.383157] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp\n'}
+[22.383204] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/discovery\n'}
+[22.383252] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp\n'}
+[22.383302] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp\n'}
+[22.383355] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp\n'}
+[22.383417] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/tcp\n'}
+[22.383460] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp\n'}
+[22.383501] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp\n'}
+[22.383549] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp\n'}
+[22.383594] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp\n'}
+[22.383653] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp\n'}
+[22.383698] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp\n'}
+[22.383749] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/publisher\n'}
+[22.383806] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/publisher/Publisher.hpp\n'}
+[22.383850] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/client\n'}
+[22.383898] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/client/session\n'}
+[22.383947] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/client/session/SessionInfo.hpp\n'}
+[22.383992] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/client/session/stream\n'}
+[22.384065] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/client/session/stream/InputStream.hpp\n'}
+[22.384116] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/client/session/stream/OutputStream.hpp\n'}
+[22.384159] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/client/session/Session.hpp\n'}
+[22.384201] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/client/ProxyClient.hpp\n'}
+[22.384244] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/object\n'}
+[22.384286] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/object/XRCEObject.hpp\n'}
+[22.384327] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/message\n'}
+[22.384368] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/message/InputMessage.hpp\n'}
+[22.384415] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/message/OutputMessage.hpp\n'}
+[22.384457] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/message/Packet.hpp\n'}
+[22.384498] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/datareader\n'}
+[22.384540] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/datareader/DataReader.hpp\n'}
+[22.384582] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/logger\n'}
+[22.384625] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/logger/Logger.hpp\n'}
+[22.384667] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake\n'}
+[22.384709] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake\n'}
+[22.384750] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/include/uxr/agent/config.hpp\n'}
+[22.384792] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/microxrcedds_agent/LICENSE\n'}
+[22.384834] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake\n'}
+[22.384880] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake\n'}
+[22.396538] (micro_ros_agent) StdoutLine: {'line': b"[ 50%] \x1b[34m\x1b[1mCompleted 'xrceagent'\x1b[0m\n"}
+[22.417368] (micro_ros_agent) StdoutLine: {'line': b'[ 50%] Built target xrceagent\n'}
+[22.431917] (micro_ros_agent) StdoutLine: {'line': b"[ 56%] \x1b[34m\x1b[1mCreating directories for 'micro_ros_agent'\x1b[0m\n"}
+[22.467503] (-) TimerEvent: {}
+[22.475940] (micro_ros_agent) StdoutLine: {'line': b"[ 62%] \x1b[34m\x1b[1mNo download step for 'micro_ros_agent'\x1b[0m\n"}
+[22.491073] (micro_ros_agent) StdoutLine: {'line': b"[ 68%] \x1b[34m\x1b[1mNo update step for 'micro_ros_agent'\x1b[0m\n"}
+[22.507383] (micro_ros_agent) StdoutLine: {'line': b"[ 75%] \x1b[34m\x1b[1mNo patch step for 'micro_ros_agent'\x1b[0m\n"}
+[22.522505] (micro_ros_agent) StdoutLine: {'line': b"[ 81%] \x1b[34m\x1b[1mPerforming configure step for 'micro_ros_agent'\x1b[0m\n"}
+[22.528052] (micro_ros_agent) StdoutLine: {'line': b'loading initial cache file /home/goodfly/swarm/micro/build/micro_ros_agent/micro_ros_agent-prefix/tmp/micro_ros_agent-cache-.cmake\n'}
+[22.532401] (micro_ros_agent) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[22.567578] (-) TimerEvent: {}
+[22.645639] (micro_ros_agent) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[22.667657] (-) TimerEvent: {}
+[22.767892] (-) TimerEvent: {}
+[22.768190] (micro_ros_agent) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[22.771280] (micro_ros_agent) StdoutLine: {'line': b'-- Looking for C++ include pthread.h\n'}
+[22.829511] (micro_ros_agent) StdoutLine: {'line': b'-- Looking for C++ include pthread.h - found\n'}
+[22.829693] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[22.868006] (-) TimerEvent: {}
+[22.889476] (micro_ros_agent) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[22.890140] (micro_ros_agent) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[22.894918] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_cmake: 3.1.8 (/opt/ros/humble/share/rosidl_cmake/cmake)\n'}
+[22.896433] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[22.912393] (micro_ros_agent) StdoutLine: {'line': b'-- Found fastrtps_cmake_module: 2.2.4 (/opt/ros/humble/share/fastrtps_cmake_module/cmake)\n'}
+[22.913809] (micro_ros_agent) StdoutLine: {'line': b'-- Found rmw_dds_common: 1.6.0 (/opt/ros/humble/share/rmw_dds_common/cmake)\n'}
+[22.938320] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[22.945964] (micro_ros_agent) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[22.952738] (micro_ros_agent) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[22.962998] (micro_ros_agent) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[22.968030] (-) TimerEvent: {}
+[22.976578] (micro_ros_agent) StdoutLine: {'line': b'-- Found rmw_fastrtps_shared_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_shared_cpp/cmake)\n'}
+[23.017179] (micro_ros_agent) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[23.018719] (micro_ros_agent) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[23.021085] (micro_ros_agent) StdoutLine: {'line': b'-- Found ament_cmake_gtest: 1.3.12 (/opt/ros/humble/share/ament_cmake_gtest/cmake)\n'}
+[23.021606] (micro_ros_agent) StdoutLine: {'line': b'-- Found micro_ros_msgs: 6.0.0 (/home/goodfly/swarm/micro/install/micro_ros_msgs/share/micro_ros_msgs/cmake)\n'}
+[23.068103] (-) TimerEvent: {}
+[23.080319] (micro_ros_agent) StdoutLine: {'line': b'-- Configuring done\n'}
+[23.085705] (micro_ros_agent) StdoutLine: {'line': b'-- Generating done\n'}
+[23.088099] (micro_ros_agent) StdoutLine: {'line': b'-- Build files have been written to: /home/goodfly/swarm/micro/build/micro_ros_agent\n'}
+[23.103473] (micro_ros_agent) StdoutLine: {'line': b"[ 87%] \x1b[34m\x1b[1mPerforming build step for 'micro_ros_agent'\x1b[0m\n"}
+[23.130917] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/utils/demangle.cpp.o\x1b[0m\n'}
+[23.131075] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_typesupport.cpp.o\x1b[0m\n'}
+[23.131133] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/main.cpp.o\x1b[0m\n'}
+[23.131182] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_manager.cpp.o\x1b[0m\n'}
+[23.131227] (micro_ros_agent) StdoutLine: {'line': b'[ 83%] \x1b[32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/Agent.cpp.o\x1b[0m\n'}
+[23.168202] (-) TimerEvent: {}
+[23.268462] (-) TimerEvent: {}
+[23.368732] (-) TimerEvent: {}
+[23.469045] (-) TimerEvent: {}
+[23.569317] (-) TimerEvent: {}
+[23.669612] (-) TimerEvent: {}
+[23.769886] (-) TimerEvent: {}
+[23.870116] (-) TimerEvent: {}
+[23.970360] (-) TimerEvent: {}
+[24.070606] (-) TimerEvent: {}
+[24.170883] (-) TimerEvent: {}
+[24.271105] (-) TimerEvent: {}
+[24.371382] (-) TimerEvent: {}
+[24.471653] (-) TimerEvent: {}
+[24.571953] (-) TimerEvent: {}
+[24.672211] (-) TimerEvent: {}
+[24.772517] (-) TimerEvent: {}
+[24.872787] (-) TimerEvent: {}
+[24.973040] (-) TimerEvent: {}
+[25.073256] (-) TimerEvent: {}
+[25.173478] (-) TimerEvent: {}
+[25.273713] (-) TimerEvent: {}
+[25.373962] (-) TimerEvent: {}
+[25.474179] (-) TimerEvent: {}
+[25.574419] (-) TimerEvent: {}
+[25.674624] (-) TimerEvent: {}
+[25.774862] (-) TimerEvent: {}
+[25.875119] (-) TimerEvent: {}
+[25.975345] (-) TimerEvent: {}
+[26.075579] (-) TimerEvent: {}
+[26.087003] (micro_ros_agent) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable micro_ros_agent\x1b[0m\n'}
+[26.175697] (-) TimerEvent: {}
+[26.198410] (micro_ros_agent) StderrLine: {'line': b'/usr/bin/ld: warning: libfastrtps.so.2.6, needed by /opt/ros/humble/lib/librmw_fastrtps_shared_cpp.so, may conflict with libfastrtps.so.2.12.2\n'}
+[26.209533] (micro_ros_agent) StderrLine: {'line': b'/usr/bin/ld: warning: libfastcdr.so.1, needed by /opt/ros/humble/lib/librmw_fastrtps_shared_cpp.so, may conflict with libfastcdr.so.1.1.1\n'}
+[26.275817] (-) TimerEvent: {}
+[26.323068] (micro_ros_agent) StdoutLine: {'line': b'[100%] Built target micro_ros_agent\n'}
+[26.339315] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mNo install step for 'micro_ros_agent'\x1b[0m\n"}
+[26.355242] (micro_ros_agent) StdoutLine: {'line': b"\x1b[34m\x1b[1mCompleted 'micro_ros_agent'\x1b[0m\n"}
+[26.375230] (micro_ros_agent) StdoutLine: {'line': b'Built target micro_ros_agent\n'}
+[26.375944] (-) TimerEvent: {}
+[26.382487] (micro_ros_agent) CommandEnded: {'returncode': 0}
+[26.383004] (micro_ros_agent) JobProgress: {'identifier': 'micro_ros_agent', 'progress': 'install'}
+[26.383604] (micro_ros_agent) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/goodfly/swarm/micro/build/micro_ros_agent'], 'cwd': '/home/goodfly/swarm/micro/build/micro_ros_agent', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/goodfly/PX4-Autopilot/build/px4_sitl_default/build_gz:'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:10808'), ('GZ_SIM_RESOURCE_PATH', '/home/goodfly/PX4-Autopilot/Tools/simulation/gz/worlds:/home/goodfly/PX4-Autopilot/Tools/simulation/gz/models'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'goodfly'), ('all_proxy', 'socks5://127.0.0.1:10808'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/goodfly'), ('OLDPWD', '/home/goodfly/swarm/micro/src'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '2350'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:10808'), ('COLCON_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'goodfly'), ('ALL_PROXY', 'socks5://127.0.0.1:10808'), ('http_proxy', 'http://127.0.0.1:10808'), ('_', '/home/goodfly/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'goodfly'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/goodfly/.local/bin:/opt/ros/humble/bin:/home/goodfly/PX4-Autopilot/Tools/simulation/gz:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/goodfly/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/master1:@/tmp/.ICE-unix/2350,unix/master1:/tmp/.ICE-unix/2350'), ('XDG_MENU_PREFIX', 'gnome-'), ('ftp_proxy', 'http://127.0.0.1:10808/'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/ce65eb92_9b3f_46d9_8763_f6ed972cc2ad'), ('GNOME_SETUP_DISPLAY', ':1'), ('KUBECONFIG', '/home/goodfly/.kube/config'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PX4_DIR', '/home/goodfly/PX4-Autopilot'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.KDANM3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.148'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/goodfly/swarm/micro/build/micro_ros_agent'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('FTP_PROXY', 'http://127.0.0.1:10808/'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=da8ad27401eb9b32750fdcfb69cce740'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:10808'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/goodfly/swarm/micro/install/micro_ros_msgs:/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble')]), 'shell': False}
+[26.388480] (micro_ros_agent) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[26.388652] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/ament_index/resource_index/package_run_dependencies/micro_ros_agent\n'}
+[26.388777] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/ament_index/resource_index/parent_prefix_path/micro_ros_agent\n'}
+[26.388829] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.sh\n'}
+[26.388892] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.dsv\n'}
+[26.388957] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/environment/path.sh\n'}
+[26.389033] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/environment/path.dsv\n'}
+[26.389086] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/local_setup.bash\n'}
+[26.389153] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/local_setup.sh\n'}
+[26.389212] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/local_setup.zsh\n'}
+[26.389285] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/local_setup.dsv\n'}
+[26.389391] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/package.dsv\n'}
+[26.389499] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/ament_index/resource_index/packages/micro_ros_agent\n'}
+[26.389585] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[26.389675] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig.cmake\n'}
+[26.389737] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig-version.cmake\n'}
+[26.389799] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/package.xml\n'}
+[26.389874] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent\n'}
+[26.390609] (micro_ros_agent) StdoutLine: {'line': b'-- Set runtime path of "/home/goodfly/swarm/micro/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent" to ""\n'}
+[26.390671] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/launch\n'}
+[26.390733] (micro_ros_agent) StdoutLine: {'line': b'-- Installing: /home/goodfly/swarm/micro/install/micro_ros_agent/share/micro_ros_agent/launch/micro_ros_agent_launch.py\n'}
+[26.392383] (micro_ros_agent) CommandEnded: {'returncode': 0}
+[26.410623] (micro_ros_agent) JobEnded: {'identifier': 'micro_ros_agent', 'rc': 0}
+[26.411062] (-) EventReactorShutdown: {}

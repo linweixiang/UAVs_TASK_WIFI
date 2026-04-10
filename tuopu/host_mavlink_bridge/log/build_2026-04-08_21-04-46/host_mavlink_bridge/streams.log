@@ -1,0 +1,17 @@
+[0.009s] Invoking command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16
+[0.041s] [35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[0.054s] [ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[1.937s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::parse_mavlink(DroneBridge&, mavlink_message_t&)[m[K’:
+[1.937s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:328:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct TelemetryPacket[m[K’ has no member named ‘[01m[Ksystem_status[m[K’
+[1.937s]   328 |             pkt.[01;31m[Ksystem_status[m[K = hb.system_status;
+[1.937s]       |                 [01;31m[K^~~~~~~~~~~~~[m[K
+[1.938s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:329:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct TelemetryPacket[m[K’ has no member named ‘[01m[Kbase_mode[m[K’
+[1.938s]   329 |             pkt.[01;31m[Kbase_mode[m[K = hb.base_mode;
+[1.938s]       |                 [01;31m[K^~~~~~~~~[m[K
+[1.938s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:330:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kstruct TelemetryPacket[m[K’ has no member named ‘[01m[Kcustom_mode[m[K’
+[1.938s]   330 |             pkt.[01;31m[Kcustom_mode[m[K = hb.custom_mode;
+[1.938s]       |                 [01;31m[K^~~~~~~~~~~[m[K
+[2.313s] gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76：CMakeFiles/host_bridge.dir/src/mavlink.cpp.o] 错误 1
+[2.313s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/host_bridge.dir/all] 错误 2
+[2.313s] gmake: *** [Makefile:146：all] 错误 2
+[2.315s] Invoked command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16

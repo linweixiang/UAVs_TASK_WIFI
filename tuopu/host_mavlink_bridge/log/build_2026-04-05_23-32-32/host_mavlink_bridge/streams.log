@@ -1,0 +1,17 @@
+[0.007s] Invoking command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16
+[0.034s] [35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[0.047s] [ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[2.610s] [100%] [32m[1mLinking CXX executable host_bridge[0m
+[2.708s] [100%] Built target host_bridge
+[2.715s] Invoked command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16
+[2.721s] Invoking command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge
+[2.726s] -- Install configuration: ""
+[2.726s] -- Installing: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/lib/host_mavlink_bridge/host_bridge
+[2.726s] -- Set runtime path of "/home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/lib/host_mavlink_bridge/host_bridge" to ""
+[2.726s] [31mCMake Error at cmake_install.cmake:66 (file):
+[2.726s]   file INSTALL cannot find
+[2.726s]   "/home/goodfly/swarm/tuopu/host_mavlink_bridge/launch": No such file or
+[2.726s]   directory.
+[2.726s] 
+[2.726s] [0m
+[2.727s] Invoked command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge

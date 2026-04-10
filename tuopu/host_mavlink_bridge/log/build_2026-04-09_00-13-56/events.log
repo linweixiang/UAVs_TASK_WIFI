@@ -1,0 +1,84 @@
+[0.000000] (-) TimerEvent: {}
+[0.000167] (host_mavlink_bridge) JobQueued: {'identifier': 'host_mavlink_bridge', 'dependencies': OrderedDict()}
+[0.000202] (host_mavlink_bridge) JobStarted: {'identifier': 'host_mavlink_bridge'}
+[0.008277] (host_mavlink_bridge) JobProgress: {'identifier': 'host_mavlink_bridge', 'progress': 'cmake'}
+[0.009032] (host_mavlink_bridge) JobProgress: {'identifier': 'host_mavlink_bridge', 'progress': 'build'}
+[0.009581] (host_mavlink_bridge) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge', '--', '-j16', '-l16'], 'cwd': '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge', 'env': OrderedDict([('GZ_SIM_SYSTEM_PLUGIN_PATH', '/home/goodfly/PX4-Autopilot/build/px4_sitl_default/build_gz:'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('HTTPS_PROXY', 'http://127.0.0.1:10808'), ('GZ_SIM_RESOURCE_PATH', '/home/goodfly/PX4-Autopilot/Tools/simulation/gz/worlds:/home/goodfly/PX4-Autopilot/Tools/simulation/gz/models'), ('no_proxy', 'localhost,127.0.0.0/8,::1'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'goodfly'), ('all_proxy', 'socks5://127.0.0.1:10808'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/lib:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils/lib:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/goodfly'), ('DESKTOP_SESSION', 'ubuntu'), ('NO_PROXY', 'localhost,127.0.0.0/8,::1'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('DBUS_STARTER_BUS_TYPE', 'session'), ('SYSTEMD_EXEC_PID', '4138'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus,guid=412f7fc7e15776cb0e0c81e469d608af'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('https_proxy', 'http://127.0.0.1:10808'), ('COLCON_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'goodfly'), ('ALL_PROXY', 'socks5://127.0.0.1:10808'), ('http_proxy', 'http://127.0.0.1:10808'), ('_', '/home/goodfly/.local/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'goodfly'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/home/goodfly/.local/bin:/opt/ros/humble/bin:/home/goodfly/PX4-Autopilot/Tools/simulation/gz:/opt/gcc-arm-none-eabi-9-2020-q2-update/bin:/home/goodfly/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/opt/xtensa-esp-elf/bin/'), ('SESSION_MANAGER', 'local/master1:@/tmp/.ICE-unix/4138,unix/master1:/tmp/.ICE-unix/4138'), ('XDG_MENU_PREFIX', 'gnome-'), ('ftp_proxy', 'http://127.0.0.1:10808/'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/6901df51_27c6_483f_bc4e_ba8d7f6e2489'), ('GNOME_SETUP_DISPLAY', ':1'), ('KUBECONFIG', '/home/goodfly/.kube/config'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('PX4_DIR', '/home/goodfly/PX4-Autopilot'), ('RMW_IMPLEMENTATION', 'rmw_cyclonedds_cpp'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.K12LN3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.451'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('AMENT_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/mav_bridge:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GZ_VERSION', 'fortress'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('FTP_PROXY', 'http://127.0.0.1:10808/'), ('DBUS_STARTER_ADDRESS', 'unix:path=/run/user/1000/bus,guid=412f7fc7e15776cb0e0c81e469d608af'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/goodfly/swarm/ego-planner-swarm/install/traj_utils/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs/local/lib/python3.10/dist-packages:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('HTTP_PROXY', 'http://127.0.0.1:10808'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/goodfly/swarm/ego-planner-swarm/install/waypoint_generator:/home/goodfly/swarm/ego-planner-swarm/install/px4ctrl:/home/goodfly/swarm/ego-planner-swarm/install/uav_utils:/home/goodfly/swarm/ego-planner-swarm/install/rosmsg_tcp_bridge:/home/goodfly/swarm/ego-planner-swarm/install/ego_planner:/home/goodfly/swarm/ego-planner-swarm/install/traj_utils:/home/goodfly/swarm/ego-planner-swarm/install/quadrotor_msgs:/home/goodfly/swarm/ego-planner-swarm/install/mav_bridge:/home/goodfly/swarm/ego-planner-swarm/install/px4_msgs:/home/goodfly/swarm/ego-planner-swarm/install/pose_utils:/home/goodfly/swarm/ego-planner-swarm/install/cmake_utils:/home/goodfly/swarm/ego-planner-swarm/install/cbba_interfaces:/opt/ros/humble')]), 'shell': False}
+[0.045694] (host_mavlink_bridge) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target host_bridge\x1b[0m\n'}
+[0.060116] (host_mavlink_bridge) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o\x1b[0m\n'}
+[0.099500] (-) TimerEvent: {}
+[0.199727] (-) TimerEvent: {}
+[0.299915] (-) TimerEvent: {}
+[0.400153] (-) TimerEvent: {}
+[0.500398] (-) TimerEvent: {}
+[0.600611] (-) TimerEvent: {}
+[0.700842] (-) TimerEvent: {}
+[0.801053] (-) TimerEvent: {}
+[0.901303] (-) TimerEvent: {}
+[1.001474] (-) TimerEvent: {}
+[1.101710] (-) TimerEvent: {}
+[1.201954] (-) TimerEvent: {}
+[1.302190] (-) TimerEvent: {}
+[1.402432] (-) TimerEvent: {}
+[1.502653] (-) TimerEvent: {}
+[1.602898] (-) TimerEvent: {}
+[1.703142] (-) TimerEvent: {}
+[1.803389] (-) TimerEvent: {}
+[1.903603] (-) TimerEvent: {}
+[2.003846] (-) TimerEvent: {}
+[2.104053] (-) TimerEvent: {}
+[2.165142] (host_mavlink_bridge) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24\x1b[m\x1b[K,\n'}
+[2.165284] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40\x1b[m\x1b[K,\n'}
+[2.165338] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24\x1b[m\x1b[K,\n'}
+[2.165401] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20\x1b[m\x1b[K,\n'}
+[2.165450] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25\x1b[m\x1b[K,\n'}
+[2.165495] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18\x1b[m\x1b[K,\n'}
+[2.165540] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20\x1b[m\x1b[K,\n'}
+[2.165584] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37\x1b[m\x1b[K,\n'}
+[2.165629] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25\x1b[m\x1b[K,\n'}
+[2.165674] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21\x1b[m\x1b[K,\n'}
+[2.165717] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155\x1b[m\x1b[K,\n'}
+[2.165761] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:1\x1b[m\x1b[K:\n'}
+[2.165804] (host_mavlink_bridge) StderrLine: {'line': b'\x1b[01m\x1b[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid HostBridge::send_command(DroneBridge&, const ControlPacket&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.165849] (host_mavlink_bridge) StderrLine: {'line': b'\x1b[01m\x1b[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:252:9:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[Ktoo many arguments for format [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args\x07-Wformat-extra-args\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[2.165895] (host_mavlink_bridge) StderrLine: {'line': b'  252 |         \x1b[01;35m\x1b[K"\xf0\x9f\x94\xa5 [PodSender] \xe5\x8f\x91\xe9\x80\x81\xe6\x8e\xa7\xe5\x88\xb6\xe6\x8c\x87\xe4\xbb\xa4 -> \xe5\x91\xbd\xe4\xbb\xa4ID: %u, P1: %.1f, P2: %.1f"\x1b[m\x1b[K, pkt.command, pkt.param1, pkt.param2, pkt.param4, pkt.param5, pkt.param6, pkt.param7);\n'}
+[2.165940] (host_mavlink_bridge) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.166111] (host_mavlink_bridge) StderrLine: {'line': b'\x1b[01m\x1b[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid HostBridge::send_heartbeat(DroneBridge&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[2.166184] (host_mavlink_bridge) StderrLine: {'line': b'\x1b[01m\x1b[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:290:72:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kcannot convert \xe2\x80\x98\x1b[01m\x1b[Kmavlink_heartbeat_t*\x1b[m\x1b[K\xe2\x80\x99 to \xe2\x80\x98\x1b[01m\x1b[Kconst mavlink_set_position_target_local_ned_t*\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.166240] (host_mavlink_bridge) StderrLine: {'line': b'  290 |    mavlink_msg_set_position_target_local_ned_encode(255, 0, &msg, \x1b[01;31m\x1b[K&hb\x1b[m\x1b[K);\n'}
+[2.166285] (host_mavlink_bridge) StderrLine: {'line': b'      |                                                                   \x1b[01;31m\x1b[K^~~\x1b[m\x1b[K\n'}
+[2.166328] (host_mavlink_bridge) StderrLine: {'line': b'      |                                                                   \x1b[01;31m\x1b[K|\x1b[m\x1b[K\n'}
+[2.166377] (host_mavlink_bridge) StderrLine: {'line': b'      |                                                                   \x1b[01;31m\x1b[Kmavlink_heartbeat_t*\x1b[m\x1b[K\n'}
+[2.166426] (host_mavlink_bridge) StderrLine: {'line': b'\n'}
+[2.166468] (host_mavlink_bridge) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/usr/local/include/mavlink/common/common.h:3007\x1b[m\x1b[K,\n'}
+[2.166510] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/usr/local/include/mavlink/common/mavlink.h:32\x1b[m\x1b[K,\n'}
+[2.166552] (host_mavlink_bridge) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:10\x1b[m\x1b[K:\n'}
+[2.166594] (host_mavlink_bridge) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/local/include/mavlink/common/mavlink_msg_set_position_target_local_ned.h:316:185:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  initializing argument 4 of \xe2\x80\x98\x1b[01m\x1b[Kuint16_t mavlink_msg_set_position_target_local_ned_encode(uint8_t, uint8_t, mavlink_message_t*, const mavlink_set_position_target_local_ned_t*)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[2.166638] (host_mavlink_bridge) StderrLine: {'line': b'  316 | sage_t* msg, \x1b[01;36m\x1b[Kconst mavlink_set_position_target_local_ned_t* set_position_target_local_ned\x1b[m\x1b[K)\n'}
+[2.166684] (host_mavlink_bridge) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[2.166726] (host_mavlink_bridge) StderrLine: {'line': b'\n'}
+[2.204139] (-) TimerEvent: {}
+[2.304394] (-) TimerEvent: {}
+[2.404605] (-) TimerEvent: {}
+[2.504813] (-) TimerEvent: {}
+[2.605046] (-) TimerEvent: {}
+[2.705258] (-) TimerEvent: {}
+[2.805454] (-) TimerEvent: {}
+[2.905670] (-) TimerEvent: {}
+[3.005920] (-) TimerEvent: {}
+[3.106164] (-) TimerEvent: {}
+[3.206416] (-) TimerEvent: {}
+[3.306641] (-) TimerEvent: {}
+[3.406892] (-) TimerEvent: {}
+[3.507155] (-) TimerEvent: {}
+[3.607322] (-) TimerEvent: {}
+[3.707568] (-) TimerEvent: {}
+[3.807798] (-) TimerEvent: {}
+[3.908036] (-) TimerEvent: {}
+[4.008289] (-) TimerEvent: {}
+[4.018463] (host_mavlink_bridge) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76\xef\xbc\x9aCMakeFiles/host_bridge.dir/src/mavlink.cpp.o] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[4.018646] (host_mavlink_bridge) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137\xef\xbc\x9aCMakeFiles/host_bridge.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[4.018776] (host_mavlink_bridge) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[4.020279] (host_mavlink_bridge) CommandEnded: {'returncode': 2}
+[4.033175] (host_mavlink_bridge) JobEnded: {'identifier': 'host_mavlink_bridge', 'rc': 2}
+[4.043681] (-) EventReactorShutdown: {}

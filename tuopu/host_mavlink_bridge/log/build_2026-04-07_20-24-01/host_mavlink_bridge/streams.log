@@ -1,0 +1,71 @@
+[0.009s] Invoking command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16
+[0.038s] [35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[0.051s] [ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[2.053s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:451:2:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K}[m[K’ at end of input
+[2.053s]   451 | }
+[2.053s]       |  [01;31m[K^[m[K
+[2.053s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:80:1:[m[K [01;36m[Knote: [m[Kto match this ‘[01m[K{[m[K’
+[2.053s]    80 | [01;36m[K{[m[K
+[2.053s]       | [01;36m[K^[m[K
+[2.064s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In constructor ‘[01m[KHostBridge::HostBridge()[m[K’:
+[2.064s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:87:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdrone_min_[m[K’ was not declared in this scope
+[2.064s]    87 |         [01;31m[Kdrone_min_[m[K = get_parameter("drone_min").as_int();
+[2.065s]       |         [01;31m[K^~~~~~~~~~[m[K
+[2.075s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:88:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdrone_max_[m[K’ was not declared in this scope
+[2.075s]    88 |         [01;31m[Kdrone_max_[m[K = get_parameter("drone_max").as_int();
+[2.075s]       |         [01;31m[K^~~~~~~~~~[m[K
+[2.085s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:118:9:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimer_t[m[K’?
+[2.085s]   118 |         [01;31m[Ktimer_[m[K = create_wall_timer(
+[2.085s]       |         [01;31m[K^~~~~~[m[K
+[2.085s]       |         [32m[Ktimer_t[m[K
+[2.085s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:120:36:[m[K [01;31m[Kerror: [m[K‘[01m[KmainLoop[m[K’ is not a member of ‘[01m[KHostBridge[m[K’
+[2.085s]   120 |             std::bind(&HostBridge::[01;31m[KmainLoop[m[K, this));
+[2.085s]       |                                    [01;31m[K^~~~~~~~[m[K
+[2.095s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::initDrone(int, const string&)[m[K’:
+[2.095s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:162:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kdrones_[m[K’ was not declared in this scope
+[2.095s]   162 |         [01;31m[Kdrones_[m[K[id] = d;
+[2.095s]       |         [01;31m[K^~~~~~~[m[K
+[2.103s] In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[2.103s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[2.103s]                  from [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:1[m[K:
+[2.103s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::send_msg(DroneBridge&, mavlink_message_t&)[m[K’:
+[2.103s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:254:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kid[m[K’ was not declared in this scope; did you mean ‘[01m[Kd[m[K’?
+[2.103s]   254 |                 [01;31m[Kid[m[K, current_pod_ip.c_str(), show_port);
+[2.104s]       |                 [01;31m[K^~[m[K
+[2.119s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:254:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_pod_ip[m[K’ was not declared in this scope
+[2.119s]   254 |                 id, [01;31m[Kcurrent_pod_ip[m[K.c_str(), show_port);
+[2.119s]       |                     [01;31m[K^~~~~~~~~~~~~~[m[K
+[2.127s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:254:45:[m[K [01;31m[Kerror: [m[K‘[01m[Kshow_port[m[K’ was not declared in this scope
+[2.128s]   254 |                 id, current_pod_ip.c_str(), [01;31m[Kshow_port[m[K);
+[2.128s]       |                                             [01;31m[K^~~~~~~~~[m[K
+[2.130s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::parse_mavlink(DroneBridge&, mavlink_message_t&)[m[K’:
+[2.130s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:390:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[2.130s]   390 |     [01;31m[K{[m[K
+[2.130s]       |     [01;31m[K^[m[K
+[2.130s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:429:5:[m[K [01;31m[Kerror: [m[Ka function-definition is not allowed here before ‘[01m[K{[m[K’ token
+[2.130s]   429 |     [01;31m[K{[m[K
+[2.130s]       |     [01;31m[K^[m[K
+[2.130s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:436:1:[m[K [01;31m[Kerror: [m[Kexpected primary-expression before ‘[01m[Kprivate[m[K’
+[2.131s]   436 | [01;31m[Kprivate[m[K:
+[2.131s]       | [01;31m[K^~~~~~~[m[K
+[2.138s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kint HostBridge::main(int, char**)[m[K’:
+[2.138s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:451:1:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+[2.138s]   451 | [01;35m[K}[m[K
+[2.138s]       | [01;35m[K^[m[K
+[2.138s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K At global scope:
+[2.138s] [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:451:2:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id at end of input
+[2.138s]   451 | }
+[2.138s]       |  [01;31m[K^[m[K
+[2.475s] gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76：CMakeFiles/host_bridge.dir/src/mavlink.cpp.o] 错误 1
+[2.475s] gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/host_bridge.dir/all] 错误 2
+[2.475s] gmake: *** [Makefile:146：all] 错误 2
+[2.477s] Invoked command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16

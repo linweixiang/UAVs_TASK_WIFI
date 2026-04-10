@@ -34,3 +34,5 @@ kubectl apply -f https://github.com/k8snetworkplumbingwg/multus-cni/raw/master/d
 
 
 kubectl logs -f drone-brain-0
+
+g++ -g -std=c++17 src/hightuopu.cpp -o odom_bridge

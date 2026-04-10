@@ -1,0 +1,215 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: drone-entry-script
+data:
+  entry.sh: |
+    #!/bin/bash
+
+    # ==========================
+    # 1. Pod序号 -> DRONE_ID
+    # ==========================
+    INDEX=${POD_NAME##*-}
+    DRONE_ID=$((INDEX + 1))
+    # ROS_DOMAIN_ID=$((100 + DRONE_ID)) #ros隔离
+    # ==========================
+    # 2. 基础参数
+    # ==========================
+    MASTER_IP=${MASTER_IP:-"192.168.0.17"}
+    
+    # echo "启动 Domain Bridge: Domain 0 -> Domain $ROS_DOMAIN_ID"
+
+    # =============================================================
+    # 直接通过参数指定：话题名、类型、来源域、目标域
+    # source /opt/ros/humble/setup.bash
+    # cd /root/ws
+    # source install/setup.bash
+    # cat > /tmp/domain_bridge.yaml <<EOF
+    # topics:
+    #   /clock:
+    #     type: rosgraph_msgs/msg/Clock
+
+    #   /px4_${DRONE_ID}/fmu/out/vehicle_odometry:
+    #     type: px4_msgs/msg/VehicleOdometry
+
+    #   /px4_${DRONE_ID}/fmu/out/vehicle_status:
+    #     type: px4_msgs/msg/VehicleStatus
+
+    #   /px4_${DRONE_ID}/fmu/out/sensor_combined:
+    #     type: px4_msgs/msg/SensorCombined
+
+    #   /px4_${DRONE_ID}/fmu/out/vehicle_local_position:
+    #     type: px4_msgs/msg/VehicleLocalPosition
+
+    #   /px4_${DRONE_ID}/fmu/in/offboard_control_mode:
+    #     type: px4_msgs/msg/OffboardControlMode
+
+    #   /px4_${DRONE_ID}/fmu/in/trajectory_setpoint:
+    #     type: px4_msgs/msg/TrajectorySetpoint
+
+    #   /px4_${DRONE_ID}/fmu/in/vehicle_command:
+    #     type: px4_msgs/msg/VehicleCommand
+
+    #   /px4_${DRONE_ID}/fmu/out/vehicle_command_ack:
+    #     type: px4_msgs/msg/VehicleCommandAck
+
+    #   /px4_${DRONE_ID}/fmu/out/battery_status:
+    #     type: px4_msgs/msg/BatteryStatus
+    # EOF
+
+    # ros2 run domain_bridge domain_bridge /tmp/domain_bridge.yaml \
+    #   --from 0 --to $ROS_DOMAIN_ID &
+    # ===================================================================
+
+
+    echo "Domain Bridge 已在后台运行"
+
+    # export ROS_DOMAIN_ID=$((100 + DRONE_ID)) 
+    export ROS_LOCALHOST_ONLY=0
+
+    echo "=============================================="
+    echo "Pod启动: DRONE_ID=$DRONE_ID"
+    echo "POD_NAME=$POD_NAME"
+    echo "MASTER_IP=$MASTER_IP"
+    echo "=============================================="
+
+    # ==========================
+    # 3. 等待 net1 就绪（ZMQ网卡）
+    # ==========================
+    echo "等待 net1 ..."
+    while ! ip addr show net1 > /dev/null 2>&1; do
+        sleep 1
+    done
+
+    # 获取 net1 IP（供 ZMQ 使用）
+    NET1_IP=$(ip -4 addr show net1 | grep -oP '(?<=inet\s)\d+(\.\d+){3}' || true)
+
+    echo "net1 IP = $NET1_IP"
+
+    # ==============================
+    # 4. DDS 固定走 eth0（PX4 / ROS2）
+    # ==============================
+    # export CYCLONEDDS_URI="
+    # <CycloneDDS>
+    #   <Domain>
+    #     <General>
+    #       <Interfaces>
+    #         <NetworkInterface name='eth0' priority='20'/>
+    #       </Interfaces>
+    #     </General>
+    #   </Domain>
+    # </CycloneDDS>"
+    export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+    # ==========================
+    # 5. ZMQ 专用接口
+    # ==========================
+    export ZMQ_IP=$NET1_IP
+
+    # 如果 swarm 子网是 10.0.0.0/24，按实际改
+    ip route add 10.0.0.0/24 dev net1 2>/dev/null || true
+
+    # PX4 主机走 eth0
+    ip route add $MASTER_IP dev eth0 2>/dev/null || true
+
+    # ==========================
+    # 6. ROS环境
+    # ==========================
+    source /opt/ros/humble/setup.bash
+    cd /root/ws
+    source install/setup.bash
+
+    export LD_LIBRARY_PATH=/usr/local/lib:/opt/ros/humble/lib:$LD_LIBRARY_PATH
+
+
+
+    # ==========================
+    # 7. MicroXRCEAgent
+    # ==========================
+
+    # AGENT_PORT=$((8880 + DRONE_ID))
+
+    # echo "启动 MicroXRCEAgent: $AGENT_PORT"
+
+    # # MicroXRCEAgent udp4 -p $AGENT_PORT &
+
+    # export RMW_IMPLEMENTATION=rmw_fastrtps_cpp
+
+
+    # cat > /tmp/fastdds.xml <<EOF
+    # <profiles xmlns="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+    #     <participant profile_name="participant_profile" is_default_profile="true">
+    #         <rtps>
+    #             <builtin>
+    #                 <metatrafficUnicastLocatorList>
+    #                     <locator/>
+    #                 </metatrafficUnicastLocatorList>
+                    
+    #                 <initialPeersList>
+    #                     <locator>
+    #                         <udpv4><address>127.0.0.1</address></udpv4>
+    #                     </locator>
+    #                     <locator>
+    #                         <udpv4><address>192.168.0.17</address></udpv4>
+    #                     </locator>
+    #                 </initialPeersList>
+    #             </builtin>
+    #         </rtps>
+    #     </participant>
+    # </profiles>
+    # EOF
+
+    # export FASTRTPS_DEFAULT_PROFILES_FILE=/tmp/fastdds.xml
+
+    # ros2 run micro_ros_agent micro_ros_agent udp4 --port $AGENT_PORT &
+    # ros2 run micro_ros_agent micro_ros_agent udp4 --port $AGENT_PORT -d $ROS_DOMAIN_ID &
+
+
+    # ==========================
+    # 8. 等待宿主机
+    # ==========================
+
+    until ping -c 1 $MASTER_IP > /dev/null 2>&1; do
+        echo "等待宿主机..."
+        sleep 2
+    done
+
+    echo "宿主机可达"
+
+    # ==========================
+    # 9. 错峰启动
+    # ==========================
+    sleep $((DRONE_ID * 2))
+
+    # ==========================
+    # 10. PX4CTRL
+    # ==========================
+    ros2 launch px4ctrl run_with_ctrl.launch.py drone_id:=${DRONE_ID} &
+
+    sleep 5
+
+    # ==========================
+    # 11. 等待 PX4 topic
+    # ==========================
+    until ros2 topic list | grep "/px4_${DRONE_ID}/fmu/out/vehicle_status" > /dev/null; do
+        echo "等待 vehicle_status..."
+        sleep 1
+    done
+ 
+    until ros2 topic list | grep "/drone_${DRONE_ID}/odom" > /dev/null; do
+        echo "等待 odom..."
+        sleep 1
+    done
+
+    # ==========================
+    # 12. 起飞
+    # ==========================
+    # ros2 topic pub --once /drone_${DRONE_ID}/takeoff_land quadrotor_msgs/msg/TakeoffLand "{takeoff_land_cmd: 1}"
+
+    # sleep 2
+
+    # ==========================
+    # 13. Planner（ZMQ走 net1）
+    # ==========================
+    exec ros2 launch ego_planner swarm_gyf.launch.py \
+      drone_id:=${DRONE_ID} \
+      net_interface:=${ZMQ_IP}

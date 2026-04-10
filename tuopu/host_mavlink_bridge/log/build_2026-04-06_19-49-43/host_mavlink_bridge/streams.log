@@ -1,0 +1,28 @@
+[0.013s] Invoking command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16
+[0.050s] [35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[0.064s] [ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[2.925s] [100%] [32m[1mLinking CXX executable host_bridge[0m
+[3.021s] [100%] Built target host_bridge
+[3.028s] Invoked command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge -- -j16 -l16
+[3.036s] Invoking command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge
+[3.042s] -- Install configuration: ""
+[3.042s] -- Installing: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/lib/host_mavlink_bridge/host_bridge
+[3.043s] -- Set runtime path of "/home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/lib/host_mavlink_bridge/host_bridge" to ""
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/launch
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/launch/mavlink.launch.py
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/ament_index/resource_index/package_run_dependencies/host_mavlink_bridge
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/ament_index/resource_index/parent_prefix_path/host_mavlink_bridge
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/environment/ament_prefix_path.sh
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/environment/ament_prefix_path.dsv
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/environment/path.sh
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/environment/path.dsv
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/local_setup.bash
+[3.043s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/local_setup.sh
+[3.044s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/local_setup.zsh
+[3.044s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/local_setup.dsv
+[3.044s] -- Installing: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/package.dsv
+[3.044s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/ament_index/resource_index/packages/host_mavlink_bridge
+[3.044s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/cmake/host_mavlink_bridgeConfig.cmake
+[3.044s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/cmake/host_mavlink_bridgeConfig-version.cmake
+[3.044s] -- Up-to-date: /home/goodfly/swarm/tuopu/host_mavlink_bridge/install/host_mavlink_bridge/share/host_mavlink_bridge/package.xml
+[3.045s] Invoked command in '/home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/tuopu/host_mavlink_bridge/build/host_mavlink_bridge
