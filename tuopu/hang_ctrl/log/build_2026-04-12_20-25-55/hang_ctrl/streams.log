@@ -1,0 +1,66 @@
+[0.008s] Invoking command in '/home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/tuopu/hang_ctrl -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl
+[0.045s] -- The C compiler identification is GNU 11.4.0
+[0.084s] -- The CXX compiler identification is GNU 11.4.0
+[0.089s] -- Detecting C compiler ABI info
+[0.139s] -- Detecting C compiler ABI info - done
+[0.146s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.146s] -- Detecting C compile features
+[0.146s] -- Detecting C compile features - done
+[0.149s] -- Detecting CXX compiler ABI info
+[0.215s] -- Detecting CXX compiler ABI info - done
+[0.230s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.230s] -- Detecting CXX compile features
+[0.231s] -- Detecting CXX compile features - done
+[0.234s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.357s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.434s] -- Found rclcpp: 16.0.17 (/opt/ros/humble/share/rclcpp/cmake)
+[0.469s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.474s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.480s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.490s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.503s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.540s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.542s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[0.562s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[0.569s] -- Looking for pthread.h
+[0.619s] -- Looking for pthread.h - found
+[0.619s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.671s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.672s] -- Found Threads: TRUE  
+[0.721s] -- Found ZeroMQ: /usr/lib/x86_64-linux-gnu/libzmq.so  
+[0.767s] -- Configuring done
+[0.777s] -- Generating done
+[0.782s] -- Build files have been written to: /home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl
+[0.790s] Invoked command in '/home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/goodfly/swarm/tuopu/hang_ctrl -DCMAKE_INSTALL_PREFIX=/home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl
+[0.791s] Invoking command in '/home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl -- -j16 -l16
+[0.822s] [ 50%] [32mBuilding CXX object CMakeFiles/zmq_receiver.dir/src/test_ljh.cpp.o[0m
+[0.822s] [ 50%] [32mBuilding CXX object CMakeFiles/zmq_sender.dir/src/test.cpp.o[0m
+[1.304s] [ 75%] [32m[1mLinking CXX executable zmq_receiver[0m
+[1.370s] [ 75%] Built target zmq_receiver
+[2.368s] [100%] [32m[1mLinking CXX executable zmq_sender[0m
+[2.440s] [100%] Built target zmq_sender
+[2.448s] Invoked command in '/home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl -- -j16 -l16
+[2.455s] Invoking command in '/home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl
+[2.459s] -- Install configuration: ""
+[2.459s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/lib/hang_ctrl/zmq_sender
+[2.460s] -- Set runtime path of "/home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/lib/hang_ctrl/zmq_sender" to ""
+[2.460s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/lib/hang_ctrl/zmq_receiver
+[2.460s] -- Set runtime path of "/home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/lib/hang_ctrl/zmq_receiver" to ""
+[2.460s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/launch
+[2.460s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/launch/hang_ctrl.launch.py
+[2.460s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/ament_index/resource_index/package_run_dependencies/hang_ctrl
+[2.460s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/ament_index/resource_index/parent_prefix_path/hang_ctrl
+[2.460s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/environment/ament_prefix_path.sh
+[2.460s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/environment/ament_prefix_path.dsv
+[2.460s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/environment/path.sh
+[2.460s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/environment/path.dsv
+[2.461s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/local_setup.bash
+[2.461s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/local_setup.sh
+[2.461s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/local_setup.zsh
+[2.461s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/local_setup.dsv
+[2.461s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/package.dsv
+[2.461s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/ament_index/resource_index/packages/hang_ctrl
+[2.461s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/cmake/hang_ctrlConfig.cmake
+[2.461s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/cmake/hang_ctrlConfig-version.cmake
+[2.461s] -- Installing: /home/goodfly/swarm/tuopu/hang_ctrl/install/hang_ctrl/share/hang_ctrl/package.xml
+[2.462s] Invoked command in '/home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl

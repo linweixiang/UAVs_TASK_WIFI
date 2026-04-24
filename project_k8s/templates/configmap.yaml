@@ -17,15 +17,20 @@ data:
     done
 
     # pod参数 IP 
-    # 获取 net1 IP（供 ZMQ 使用） 
+    # 获取 net1 IP(供 ZMQ 使用） 
     NET1_IP=$(ip -4 addr show net1 | grep -oP '(?<=inet\s)\d+(\.\d+){3}' || true)
 
-    echo "net1 IP = $NET1_IP"
-    export ZMQ_IP=$NET1_IP
+  
+
 
     # PX4 主机走 eth0
     ip route add $MASTER_IP dev eth0 2>/dev/null || true
- 
+
+    # PX4 主机走 net2
+    echo "为 ZMQ 组播添加 net2 路由..."
+    ip route add 224.0.0.0/4 dev net2 2>/dev/null || true
+
+
     source /opt/ros/humble/setup.bash
     cd /root/ws
     source install/setup.bash
@@ -38,8 +43,6 @@ data:
     done
 
     echo "宿主机可达"
-
- 
     sleep $((DRONE_ID * 2))
  
     ros2 launch px4ctrl run_with_ctrl.launch.py drone_id:=${DRONE_ID} &
@@ -55,11 +58,23 @@ data:
         echo "等待 odom..."
         sleep 1
     done
- 
+
+    echo "等待 net2 (无线仿真网卡) ..."
+    while ! ip addr show net2 > /dev/null 2>&1; do
+        sleep 1
+    done
+    
+    # 获取 net2 IP
+    NET2_IP=$(ip -4 addr show net2 | grep -oP '(?<=inet\s)\d+(\.\d+){3}' || true)
+    echo "net2 IP = $NET2_IP"
+
+    #起飞
     ros2 topic pub --once /drone_${DRONE_ID}/takeoff_land quadrotor_msgs/msg/TakeoffLand "{takeoff_land_cmd: 1}"
 
     # sleep 2
- 
+
+    ros2 launch rosmsg_tcp_bridge zmq.launch.py drone_id:=${DRONE_ID} 
+
     # exec ros2 launch ego_planner swarm_gyf.launch.py \
     #   drone_id:=${DRONE_ID} \
     #   net_interface:=${ZMQ_IP}

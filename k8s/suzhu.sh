@@ -105,6 +105,26 @@ gnome-terminal -- bash -c "
 source ~/swarm/tuopu/host_mavlink_bridge/install/setup.bash && \
 ros2 launch host_mavlink_bridge mavlink.launch.py ; exec bash"
 sleep 3
+
+gnome-terminal -- bash -c "
+source ~/swarm/tuopu/hang_ctrl/install/setup.bash&& \
+ros2 launch hang_ctrl hang_ctrl.launch.py ; exec bash"
+sleep 3
+
+gnome-terminal -- bash -c "
+cd ~/swarm/tuopu && \
+sudo python3 mininet_wifi.py ; exec bash"
+sleep 3
+
+gnome-terminal -- bash -c "
+cd ~/swarm/tuopu/odom_bridge && \
+source install/setup.bash
+ros2 run odom_bridge odom_aggregator ; exec bash"
+sleep 3
+
 echo "================================================"
 echo "🎉 全自动链路已建立：Gazebo -> 时钟 -> PX4集群"
 echo "================================================"
+
+# kubectl scale statefulset drone-swarm --replicas=0 暂停pod
+# kubectl scale statefulset drone-swarm --replicas=3 开始

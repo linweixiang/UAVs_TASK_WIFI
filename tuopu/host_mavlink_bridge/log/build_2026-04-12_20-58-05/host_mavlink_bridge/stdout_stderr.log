@@ -1,0 +1,120 @@
+[35m[1mConsolidate compiler generated dependencies of target host_bridge[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/host_bridge.dir/src/mavlink.cpp.o[0m
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In constructor ‘[01m[KHostBridge::HostBridge()[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:121:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kextern_udp_sock_[m[K’ was not declared in this scope
+  121 |         [01;31m[Kextern_udp_sock_[m[K = socket(AF_INET, SOCK_DGRAM, 0);
+      |         [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:122:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kextern_target_addr_[m[K’ was not declared in this scope
+  122 |         [01;31m[Kextern_target_addr_[m[K.sin_family = AF_INET;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:1[m[K:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::send_command(DroneBridge&, const ControlPacket&)[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:271:9:[m[K [01;35m[Kwarning: [m[Ktoo many arguments for format [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat-extra-args-Wformat-extra-args]8;;[m[K]
+  271 |         [01;35m[K"🔥 [PodSender] 发送控制指令 -> 命令ID: %u, P1: %.1f, P2: %.1f"[m[K, pkt.command, pkt.param1, pkt.param2, pkt.param4, pkt.param5, pkt.param6, pkt.param7);
+      |         [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::send_setpoint(DroneBridge&)[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:297:9:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ before ‘[01m[Kmavlink_msg_set_position_target_local_ned_encode_chan[m[K’
+  297 |         [01;31m[Kmavlink_msg_set_position_target_local_ned_encode_chan[m[K(255, 0, d.drone_id, &msg, &sp);
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:1[m[K:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:[m[K In member function ‘[01m[Kvoid HostBridge::parse_mavlink(DroneBridge&, mavlink_message_t&)[m[K’:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:411:17:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 6 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  411 |                 [01;35m[K"💖 [PX4 -> Pod] Drone %d 收到姿态 | qx: %d, qy: %d, qw: %d"[m[K,
+      |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+  412 |                 d.drone_id, [32m[Katt_q.q2[m[K, att_q.q3, att_q.q1);
+      |                             [32m[K~~~~~~~~[m[K
+      |                                   [32m[K|[m[K
+      |                                   [32m[Kdouble[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:411:59:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  411 |                 "💖 [PX4 -> Pod] Drone %d 收到姿态 | qx: [01;36m[K%d[m[K, qy: %d, qw: %d",
+      |                                                          [01;36m[K~^[m[K
+      |                                                           [01;36m[K|[m[K
+      |                                                           [01;36m[Kint[m[K
+      |                                                          [32m[K%f[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:1[m[K:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:411:17:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 7 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  411 |                 [01;35m[K"💖 [PX4 -> Pod] Drone %d 收到姿态 | qx: %d, qy: %d, qw: %d"[m[K,
+      |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+  412 |                 d.drone_id, att_q.q2, [32m[Katt_q.q3[m[K, att_q.q1);
+      |                                       [32m[K~~~~~~~~[m[K
+      |                                             [32m[K|[m[K
+      |                                             [32m[Kdouble[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:411:67:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  411 |           "💖 [PX4 -> Pod] Drone %d 收到姿态 | qx: %d, qy: [01;36m[K%d[m[K, qw: %d",
+      |                                                            [01;36m[K~^[m[K
+      |                                                             [01;36m[K|[m[K
+      |                                                             [01;36m[Kint[m[K
+      |                                                            [32m[K%f[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:1[m[K:
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:411:17:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 8 has type ‘[01m[Kdouble[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  411 |                 [01;35m[K"💖 [PX4 -> Pod] Drone %d 收到姿态 | qx: %d, qy: %d, qw: %d"[m[K,
+      |                 [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+  412 |                 d.drone_id, att_q.q2, att_q.q3, [32m[Katt_q.q1[m[K);
+      |                                                 [32m[K~~~~~~~~[m[K
+      |                                                       [32m[K|[m[K
+      |                                                       [32m[Kdouble[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:411:75:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  411 |           "💖 [PX4 -> Pod] Drone %d 收到姿态 | qx: %d, qy: %d, qw: [01;36m[K%d[m[K",
+      |                                                                    [01;36m[K~^[m[K
+      |                                                                     [01;36m[K|[m[K
+      |                                                                     [01;36m[Kint[m[K
+      |                                                                    [32m[K%f[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:414:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kextern_udp_sock_[m[K’ was not declared in this scope
+  414 |             if ([01;31m[Kextern_udp_sock_[m[K != -1) {
+      |                 [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:419:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kextern_target_addr_[m[K’ was not declared in this scope
+  419 |                        (sockaddr*)&[01;31m[Kextern_target_addr_[m[K, sizeof(extern_target_addr_));
+      |                                    [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:435:17:[m[K [01;31m[Kerror: [m[K‘[01m[Kextern_udp_sock_[m[K’ was not declared in this scope
+  435 |             if ([01;31m[Kextern_udp_sock_[m[K != -1) {
+      |                 [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/goodfly/swarm/tuopu/host_mavlink_bridge/src/mavlink.cpp:443:36:[m[K [01;31m[Kerror: [m[K‘[01m[Kextern_target_addr_[m[K’ was not declared in this scope
+  443 |                        (sockaddr*)&[01;31m[Kextern_target_addr_[m[K, sizeof(extern_target_addr_));
+      |                                    [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/host_bridge.dir/build.make:76：CMakeFiles/host_bridge.dir/src/mavlink.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/host_bridge.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

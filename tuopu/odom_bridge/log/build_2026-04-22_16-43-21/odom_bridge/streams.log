@@ -1,0 +1,23 @@
+[0.013s] Invoking command in '/home/goodfly/swarm/tuopu/odom_bridge/build/odom_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/odom_bridge/build/odom_bridge -- -j16 -l16
+[0.048s] [35m[1mConsolidate compiler generated dependencies of target odom_aggregator[0m
+[0.061s] [100%] Built target odom_aggregator
+[0.070s] Invoked command in '/home/goodfly/swarm/tuopu/odom_bridge/build/odom_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/goodfly/swarm/tuopu/odom_bridge/build/odom_bridge -- -j16 -l16
+[0.078s] Invoking command in '/home/goodfly/swarm/tuopu/odom_bridge/build/odom_bridge': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/tuopu/odom_bridge/build/odom_bridge
+[0.084s] -- Install configuration: ""
+[0.084s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/lib/odom_bridge/odom_aggregator
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/ament_index/resource_index/package_run_dependencies/odom_bridge
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/ament_index/resource_index/parent_prefix_path/odom_bridge
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/environment/ament_prefix_path.sh
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/environment/ament_prefix_path.dsv
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/environment/path.sh
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/environment/path.dsv
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/local_setup.bash
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/local_setup.sh
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/local_setup.zsh
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/local_setup.dsv
+[0.085s] -- Installing: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/package.dsv
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/ament_index/resource_index/packages/odom_bridge
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/cmake/odom_bridgeConfig.cmake
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/cmake/odom_bridgeConfig-version.cmake
+[0.085s] -- Up-to-date: /home/goodfly/swarm/tuopu/odom_bridge/install/odom_bridge/share/odom_bridge/package.xml
+[0.087s] Invoked command in '/home/goodfly/swarm/tuopu/odom_bridge/build/odom_bridge' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/goodfly/swarm/tuopu/odom_bridge/build/odom_bridge

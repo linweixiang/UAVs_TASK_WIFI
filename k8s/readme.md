@@ -130,6 +130,18 @@ kubectl delete cm drone-entry-script
 kubectl delete pod drone-swarm-0 drone-swarm-1 drone-swarm-2
 kubectl delete pods -l app=drone-swarm
 
-    
+# 内存清理用
+cd ~/PX4-Autopilot
+rm -rf build/
+rm -rf ~/.gazebo
+rm -rf ~/.ignition
+rm -rf ~/.cache/*
+
+# mininet看数据：宿主机
+ ps -ef | grep 'mininet:sta0' | grep -v grep
+：：：：：：root     2143005 2142746  0 20:21 pts/21   00:00:00 bash --norc --noediting -is mininet:sta0
+sudo nsenter -t 2143005 -n tcpdump -i veth-h0 -n host 239.192.1.1 -v
+
+
 
 

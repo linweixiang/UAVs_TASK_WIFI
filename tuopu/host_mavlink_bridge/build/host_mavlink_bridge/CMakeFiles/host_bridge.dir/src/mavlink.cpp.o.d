@@ -637,6 +637,7 @@ CMakeFiles/host_bridge.dir/src/mavlink.cpp.o: \
  /usr/include/asm-generic/sockios.h \
  /usr/include/x86_64-linux-gnu/bits/types/struct_osockaddr.h \
  /usr/include/x86_64-linux-gnu/bits/in.h \
+ /usr/include/x86_64-linux-gnu/sys/un.h \
  /opt/ros/humble/include/rosgraph_msgs/rosgraph_msgs/msg/clock.hpp \
  /opt/ros/humble/include/rosgraph_msgs/rosgraph_msgs/msg/detail/clock__struct.hpp \
  /opt/ros/humble/include/rosgraph_msgs/rosgraph_msgs/msg/detail/clock__builder.hpp \

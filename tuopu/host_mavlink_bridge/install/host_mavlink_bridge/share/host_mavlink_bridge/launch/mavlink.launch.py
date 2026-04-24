@@ -1,6 +1,8 @@
 import subprocess
 from launch import LaunchDescription
 from launch_ros.actions import Node
+from launch.actions import DeclareLaunchArgument
+from launch.substitutions import LaunchConfiguration
 
 def get_pod_ips():
     """
@@ -31,6 +33,24 @@ def get_pod_ips():
     return pod_dict
 
 def generate_launch_description():
+    
+    extern_ip_arg = DeclareLaunchArgument(
+        'extern_target_ip', 
+        default_value='127.0.0.1', 
+        description='接收原生 MAVLink 透传数据的目标 IP'
+    )
+    
+    extern_port_arg = DeclareLaunchArgument(
+        'extern_target_port', 
+        default_value='9020', 
+        description='接收原生 MAVLink 透传数据的目标端口'
+    )
+    
+    mn_socket_arg = DeclareLaunchArgument(
+        'mn_socket_path', 
+        default_value='/tmp/mn_wifi.sock', 
+        description='Mininet-WiFi 监听的 Unix Socket 路径'
+    )
     # 1. 动态获取所有存活 Pod 的 IP
     pod_ips_map = get_pod_ips()
     
@@ -40,7 +60,10 @@ def generate_launch_description():
     # 2. 准备传给 C++ 的参数字典
     node_params = {
         'drone_min': drone_min,
-        'drone_max': drone_max
+        'drone_max': drone_max,
+        'extern_target_ip': LaunchConfiguration('extern_target_ip'),
+        'extern_target_port': LaunchConfiguration('extern_target_port'),
+        'mn_socket_path': LaunchConfiguration('mn_socket_path')
     }
     
     # 动态生成 pod_ip_1, pod_ip_2, pod_ip_3 等参数
@@ -50,6 +73,9 @@ def generate_launch_description():
         print(f"[Launch] 发现 Drone {drone_id} 对应的 IP: {ip}")
 
     return LaunchDescription([
+        extern_ip_arg,
+        extern_port_arg,
+        mn_socket_arg,
         Node(
             package='host_mavlink_bridge',
             executable='host_bridge',
@@ -58,3 +84,4 @@ def generate_launch_description():
             output='screen'
         )
     ])
+ 

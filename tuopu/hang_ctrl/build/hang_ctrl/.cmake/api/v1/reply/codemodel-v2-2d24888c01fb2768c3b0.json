@@ -1,0 +1,88 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-f1fa8c3fcec40403b048.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "hang_ctrl",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "hang_ctrl_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-hang_ctrl_uninstall-47c32fd89267d42d4d2e.json",
+					"name" : "hang_ctrl_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-35b9c1e6b4553277eb54.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zmq_receiver::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zmq_receiver-1a77d32d13324eb915a2.json",
+					"name" : "zmq_receiver",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "zmq_sender::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-zmq_sender-df6660fdb3c289da2dad.json",
+					"name" : "zmq_sender",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/goodfly/swarm/tuopu/hang_ctrl/build/hang_ctrl",
+		"source" : "/home/goodfly/swarm/tuopu/hang_ctrl"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

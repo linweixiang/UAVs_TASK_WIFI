@@ -3,6 +3,8 @@
 #include <unistd.h>
 #include <vector>
 #include <map>
+#include <sys/un.h> // wifi
+#include <cmath>    //wifi
 #include <cstring>
 #include <rosgraph_msgs/msg/clock.hpp>
 // #include "drone_bridge/mavlink.h"
@@ -53,7 +55,11 @@ struct TelemetryPacket
     float vy;
     float vz;
 
-    float q[4];
+    float qx;
+    float qy;
+    float qz;
+    float qw;
+
 
     uint16_t ack_command;
     uint8_t ack_result;
@@ -103,37 +109,53 @@ public:
         
         drone_min_ = get_parameter("drone_min").as_int();
         drone_max_ = get_parameter("drone_max").as_int();
+        declare_parameter("extern_target_ip", "127.0.0.1");
+        declare_parameter("extern_target_port", 8888);
+        declare_parameter("mn_socket_path", "/tmp/mn_wifi.sock");
+
+        std::string extern_ip = get_parameter("extern_target_ip").as_string();
+        int extern_port = get_parameter("extern_target_port").as_int();
+        std::string mn_path = get_parameter("mn_socket_path").as_string();
+
+        // ================= 3. 初始化 UDP Socket (发给另一个C++) =================
+        extern_udp_sock_ = socket(AF_INET, SOCK_DGRAM, 0);
+        extern_target_addr_.sin_family = AF_INET;
+        extern_target_addr_.sin_port = htons(extern_port);
+        inet_pton(AF_INET, extern_ip.c_str(), &extern_target_addr_.sin_addr);
+        
+        
+        RCLCPP_INFO(this->get_logger(), "配置透传 MAVLink 目标 => %s:%d", extern_ip.c_str(), extern_port);
+
+        // ================= 4. 初始化 Unix Socket 地址 (发给Mininet) =================
+        mn_addr_.sun_family = AF_UNIX;
+        strncpy(mn_addr_.sun_path, mn_path.c_str(), sizeof(mn_addr_.sun_path) - 1);
+
         clock_sub_ = this->create_subscription<rosgraph_msgs::msg::Clock>(
             "/clock", 
             rclcpp::QoS(1).best_effort(), 
             [this](const rosgraph_msgs::msg::Clock::SharedPtr msg) {
-                
-                 
-                // 组装独立的时钟包
+
                 Clock clo{};
                 clo.msg_type = 14; 
                 clo.clock_sec = msg->clock.sec;
                 clo.clock_nanosec = msg->clock.nanosec;
                 
-                // 遍历广播给所有的 Pod 容器
                 for (auto const& [id, d] : drones_) {
-                    if (d.telem_send_sock > 0 && d.pod_addr.sin_port != 0) {
-                        // 修复笔误：这里是 &clo 和 sizeof(clo)
+                    if (d.telem_send_sock > 0 && d.pod_addr.sin_port != 0) { 
                         sendto(d.telem_send_sock, &clo, sizeof(clo), 0, 
                             (sockaddr*)&d.pod_addr, sizeof(d.pod_addr));
                     }
                 }
             }
         );
-        // 遍历所有需要的无人机
+        
         for(int id = drone_min_; id <= drone_max_; id++)
         {
-            // 1. 动态声明和获取对应 ID 的 IP 参数
+            
             std::string param_name = "pod_ip_" + std::to_string(id);
             declare_parameter(param_name, "");
             std::string current_pod_ip = get_parameter(param_name).as_string();
-
-            // 2. 核心校验：没有 IP 或者获取失败，直接报错并终止程序
+    
             if(current_pod_ip.empty() || current_pod_ip == "0.0.0.0")
             {
                 RCLCPP_FATAL(this->get_logger(), 
@@ -271,7 +293,7 @@ void initDrone(int id, const std::string& current_pod_ip)
         sp.vy=d.last_vy;
         sp.vz=d.last_vz;
         sp.yaw=d.last_yaw;
- 
+        
         mavlink_msg_set_position_target_local_ned_encode_chan(255, 0, d.drone_id, &msg, &sp);
         // mavlink_msg_set_position_target_local_ned_encode(
         //     1,200,&msg,&sp);
@@ -381,13 +403,50 @@ void initDrone(int id, const std::string& current_pod_ip)
             pkt.custom_mode = hb.custom_mode; 
         }
 
+        if (msg.msgid == MAVLINK_MSG_ID_ATTITUDE_QUATERNION) 
+        {
+            mavlink_attitude_quaternion_t att_q;
+            mavlink_msg_attitude_quaternion_decode(&msg, &att_q);
+            RCLCPP_INFO_THROTTLE(this->get_logger(), *this->get_clock(), 5000, 
+                "💖 [PX4 -> Pod] Drone %d 收到姿态 | qx: %f, qy: %f, qw: %f",
+                d.drone_id, att_q.q2, att_q.q3, att_q.q1);
+            
+            if (extern_udp_sock_ != -1) {
+                uint8_t raw_buf[MAVLINK_MAX_PACKET_LEN];
+                
+            int len = mavlink_msg_to_send_buffer(raw_buf, &msg);
+            sendto(extern_udp_sock_, raw_buf, len, MSG_DONTWAIT, 
+                       (sockaddr*)&extern_target_addr_, sizeof(extern_target_addr_));
+
+            pkt.qx=att_q.q2;
+            pkt.qy=att_q.q3;
+            pkt.qz=att_q.q3;
+            pkt.qw=att_q.q1; 
+            // double roll_v  = att_q.rollspeed;
+            // double pitch_v = att_q.pitchspeed;
+            // double yaw_v   = att_q.yawspeed; 
+            }
+        }
+
         if(msg.msgid==MAVLINK_MSG_ID_LOCAL_POSITION_NED)
         {
             mavlink_local_position_ned_t lp;
             mavlink_msg_local_position_ned_decode(&msg,&lp);
+            if (extern_udp_sock_ != -1) {
+                uint8_t raw_buf[MAVLINK_MAX_PACKET_LEN];
+                
+                // 黑魔法：将解析好的单一 MAVLink 消息，重新转换为底层的原生二进制字节流
+                int len = mavlink_msg_to_send_buffer(raw_buf, &msg);
+
+                // 直接把这几十个字节的纯净流透传出去
+                sendto(extern_udp_sock_, raw_buf, len, MSG_DONTWAIT, 
+                       (sockaddr*)&extern_target_addr_, sizeof(extern_target_addr_));
+            }
+            
             RCLCPP_INFO_THROTTLE(this->get_logger(), *this->get_clock(), 2000, 
-                "📍 [PX4 -> Pod] Drone %d 真实物理里程计 => 位置: [X:%.2f, Y:%.2f, Z:%.2f] | 速度: [Vx:%.2f, Vy:%.2f, Vz:%.2f]", 
-                d.drone_id, lp.x, lp.y, lp.z, lp.vx, lp.vy, lp.vz);
+                "📍 [PX4 -> Pod] Drone %d 真实物理里程计 => 位置: [X:%.2f, Y:%.2f, Z:%.2f]  ", 
+                d.drone_id, lp.x, lp.y, lp.z );
+
             pkt.msg_type=11;
             pkt.x=lp.x;
             pkt.y=lp.y;
@@ -395,6 +454,39 @@ void initDrone(int id, const std::string& current_pod_ip)
             pkt.vx=lp.vx;
             pkt.vy=lp.vy;
             pkt.vz=lp.vz;
+
+            double dist = std::sqrt(std::pow(lp.x - mn_last_pos_[d.drone_id].first, 2) + 
+                                    std::pow(lp.y - mn_last_pos_[d.drone_id].second, 2));
+            if (dist > 0.1) {
+                // 2. 懒加载连接：如果还没连接，尝试连一下
+                if (mn_sock_ == -1) {
+                    mn_sock_ = socket(AF_UNIX, SOCK_STREAM, 0);
+                    if (connect(mn_sock_, (struct sockaddr*)&mn_addr_, sizeof(mn_addr_)) < 0) {
+                        close(mn_sock_);
+                        mn_sock_ = -1; // 连不上就静默放弃，下一次再试
+                    } else {
+                        RCLCPP_INFO(this->get_logger(), "🔌 成功连接到 Mininet-WiFi Socket!");
+                    }
+                }
+                
+                // 3. 发送数据
+                if (mn_sock_ != -1) {
+                    // 注意：这里按你的逻辑传入 ID, X, Y
+                    std::string mn_data = std::to_string(d.drone_id) + "," + 
+                                          std::to_string(lp.x) + "," + 
+                                          std::to_string(lp.y) + "\n";
+                    
+                    // MSG_NOSIGNAL 非常重要！如果 Python 端突然关闭，C++ 不会被强制 kill
+                    if (send(mn_sock_, mn_data.c_str(), mn_data.length(), MSG_NOSIGNAL) < 0) {
+                        RCLCPP_WARN(this->get_logger(), "⚠️ Mininet-WiFi 连接断开，准备自动重连...");
+                        close(mn_sock_);
+                        mn_sock_ = -1;
+                    } else {
+                        mn_last_pos_[d.drone_id] = {lp.x, lp.y}; // 更新记录
+                    }
+                }
+            }
+            // ===================================================================
         }
 
         if(msg.msgid==MAVLINK_MSG_ID_EXTENDED_SYS_STATE)
@@ -499,6 +591,13 @@ private:
     std::map<int,DroneBridge> drones_;
     rclcpp::Subscription<rosgraph_msgs::msg::Clock>::SharedPtr clock_sub_;
     rclcpp::TimerBase::SharedPtr timer_;
+    int extern_udp_sock_;
+    struct sockaddr_in extern_target_addr_;
+    // wifi
+    int mn_sock_ = -1;
+    struct sockaddr_un mn_addr_{};
+    std::map<int, std::pair<float, float>> mn_last_pos_;
+    // wifi
 };
 
 int main(int argc,char** argv)

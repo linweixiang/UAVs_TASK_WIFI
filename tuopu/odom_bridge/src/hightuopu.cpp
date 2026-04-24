@@ -3,6 +3,7 @@
 #include <sys/socket.h>
 #include <sys/un.h>
 #include <cmath>
+#include <thread>
 
 class HighFreqOdomBridge : public rclcpp::Node {
 public:
